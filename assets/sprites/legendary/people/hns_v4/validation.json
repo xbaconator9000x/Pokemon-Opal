@@ -1,0 +1,372 @@
+{
+  "native_assets": {
+    "anim_front": {
+      "dimensions": [
+        64,
+        128
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 14,
+      "raw_bytes": 4096,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "back": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 2048,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "overworld": {
+      "dimensions": [
+        192,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 3072,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "icon": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 8,
+      "raw_bytes": 1024,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "footprint": {
+      "dimensions": [
+        16,
+        16
+      ],
+      "indexed_depth": 1,
+      "used_visible_colours": 1,
+      "raw_bytes": 32,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "anim_front_shiny": {
+      "dimensions": [
+        64,
+        128
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 14,
+      "raw_bytes": 4096,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "back_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 2048,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "overworld_shiny": {
+      "dimensions": [
+        192,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 3072,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "front_1": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 14,
+      "raw_bytes": 2048,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "front_1_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 14,
+      "raw_bytes": 2048,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "icon_1": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 8,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "front_2": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 14,
+      "raw_bytes": 2048,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "front_2_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 14,
+      "raw_bytes": 2048,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "icon_2": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 8,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "south_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 11,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "south_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 11,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "south_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 11,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "south_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 11,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "north_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 8,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "north_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 8,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "north_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 8,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "north_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 8,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "west_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "west_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "west_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    },
+    "west_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "indexed_depth": 4,
+      "used_visible_colours": 12,
+      "raw_bytes": 512,
+      "roundtrip": true,
+      "upstream_byte_match": true
+    }
+  },
+  "palette_checks": {
+    "normal.pal": {
+      "bytes": 32,
+      "upstream_byte_match": true
+    },
+    "shiny.pal": {
+      "bytes": 32,
+      "upstream_byte_match": true
+    },
+    "overworld_shiny.pal": {
+      "bytes": 32,
+      "upstream_byte_match": true
+    },
+    "overworld_normal.pal": {
+      "bytes": 32,
+      "upstream_byte_match": true
+    },
+    "icon_shared_pal0.pal": {
+      "bytes": 32,
+      "upstream_byte_match": true
+    }
+  },
+  "upstream_conversion_core_checks": 31,
+  "upstream_reference_commit": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "upstream_icon_shared_pal_index": 0,
+  "normal_shiny_index_identity": true,
+  "unchanged_v3_files": [
+    "footprint.png",
+    "shiny.pal",
+    "overworld_shiny.pal"
+  ],
+  "follower_frame_order": [
+    "south_idle",
+    "south_step",
+    "north_idle",
+    "north_step",
+    "west_idle",
+    "west_step"
+  ],
+  "follower_heights": [
+    27,
+    27,
+    27,
+    27,
+    27,
+    27
+  ],
+  "follower_anchor_rows": [
+    29,
+    29,
+    29,
+    29,
+    29,
+    29
+  ],
+  "follower_idle_step_changed_pixels": [
+    22,
+    25,
+    45
+  ],
+  "follower_first_23_rows_unchanged": true,
+  "art_diagnostics": {
+    "v3": {
+      "front_frame_changed_pixels": 1864,
+      "opal_cluster_diagnostic": {
+        "pixels": 609,
+        "isolated_same_colour": 107,
+        "fraction": 0.1757
+      }
+    },
+    "v4": {
+      "front_frame_changed_pixels": 1863,
+      "opal_cluster_diagnostic": {
+        "pixels": 609,
+        "isolated_same_colour": 80,
+        "fraction": 0.1314
+      }
+    }
+  },
+  "full_rom_emulator_integration": "not performed",
+  "full_png_cli": "not compiled (missing libpng development headers); exact upstream WriteTileImage and WriteGbaPalette compiled and exercised; independently decoded PNG indices",
+  "artistic_review": "Direct reference inspection at native and integer magnification: clearer grouped opal flashes, cropped asymmetric rear, foreshortened head-dominant followers with visible crown/shoulder tops, true lateral direction and staggered feet. Qualitative assessment, subject to owner approval."
+}
