@@ -1,0 +1,422 @@
+[
+  {
+    "id": "0x280",
+    "asset": "pandanus",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x281",
+    "asset": "pandanus",
+    "x": 1,
+    "y": 0,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x282",
+    "asset": "pandanus",
+    "x": 0,
+    "y": 1,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x283",
+    "asset": "pandanus",
+    "x": 1,
+    "y": 1,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x284",
+    "asset": "mangroves",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x285",
+    "asset": "mangroves",
+    "x": 1,
+    "y": 0,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x286",
+    "asset": "mangroves",
+    "x": 2,
+    "y": 0,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x287",
+    "asset": "mangroves",
+    "x": 0,
+    "y": 1,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x288",
+    "asset": "mangroves",
+    "x": 1,
+    "y": 1,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x289",
+    "asset": "mangroves",
+    "x": 2,
+    "y": 1,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28A",
+    "asset": "mangrove_water",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x28B",
+    "asset": "mangrove_water",
+    "x": 1,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x28C",
+    "asset": "mangrove_water",
+    "x": 2,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x28D",
+    "asset": "mangrove_water",
+    "x": 0,
+    "y": 1,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28E",
+    "asset": "mangrove_water",
+    "x": 1,
+    "y": 1,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28F",
+    "asset": "mangrove_water",
+    "x": 2,
+    "y": 1,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x290",
+    "asset": "reef_shallows",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x291",
+    "asset": "staghorn_coral",
+    "x": 0,
+    "y": 0,
+    "palette": 12,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable decorative"
+  },
+  {
+    "id": "0x292",
+    "asset": "brain_coral",
+    "x": 0,
+    "y": 0,
+    "palette": 12,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable decorative"
+  },
+  {
+    "id": "0x293",
+    "asset": "plate_coral",
+    "x": 0,
+    "y": 0,
+    "palette": 12,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable decorative"
+  },
+  {
+    "id": "0x294",
+    "asset": "shell",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable decor"
+  },
+  {
+    "id": "0x295",
+    "asset": "reef_sandbar",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable decor"
+  },
+  {
+    "id": "0x296",
+    "asset": "coastal_tussock",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable decor"
+  },
+  {
+    "id": "0x297",
+    "asset": "reef_NW",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x298",
+    "asset": "reef_N",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x299",
+    "asset": "reef_NE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x29A",
+    "asset": "reef_W",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x29B",
+    "asset": "reef_E",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x29C",
+    "asset": "reef_SW",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x29D",
+    "asset": "reef_S",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x29E",
+    "asset": "reef_SE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x29F",
+    "asset": "reef_NS",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A0",
+    "asset": "reef_WE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A1",
+    "asset": "reef_NWE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A2",
+    "asset": "reef_SWE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A3",
+    "asset": "reef_NSW",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A4",
+    "asset": "reef_NSE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A5",
+    "asset": "reef_NSWE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A6",
+    "asset": "reef_inset_NW",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A7",
+    "asset": "reef_inset_NE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A8",
+    "asset": "reef_inset_SW",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  },
+  {
+    "id": "0x2A9",
+    "asset": "reef_inset_SE",
+    "x": 0,
+    "y": 0,
+    "palette": 10,
+    "behavior": 21,
+    "layer": 1,
+    "collision_hint": "surfable"
+  }
+]

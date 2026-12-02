@@ -1,0 +1,30 @@
+[
+  {
+    "bank": "opal_bushland",
+    "raw_unique_8x8": 116,
+    "raw_capacity": 384,
+    "metatiles": 33,
+    "palette_banks": 6
+  },
+  {
+    "bank": "opal_red_centre",
+    "raw_unique_8x8": 94,
+    "raw_capacity": 384,
+    "metatiles": 40,
+    "palette_banks": 6
+  },
+  {
+    "bank": "opal_tropical_coast",
+    "raw_unique_8x8": 104,
+    "raw_capacity": 384,
+    "metatiles": 42,
+    "palette_banks": 6
+  },
+  {
+    "bank": "opal_country_town",
+    "raw_unique_8x8": 152,
+    "raw_capacity": 384,
+    "metatiles": 46,
+    "palette_banks": 6
+  }
+]

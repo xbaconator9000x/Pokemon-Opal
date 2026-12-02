@@ -1,0 +1,38 @@
+[
+  {
+    "bank": "opal_bushland",
+    "metatiles": 33,
+    "valid": true,
+    "png_bits": 4,
+    "raw_bytes": 12288,
+    "raw_sha256": "b320b1521c5b3ad9d289da5dfa2f06c15245ab735eb746025405a98d0c548899",
+    "native_gbagfx": true
+  },
+  {
+    "bank": "opal_country_town",
+    "metatiles": 46,
+    "valid": true,
+    "png_bits": 4,
+    "raw_bytes": 12288,
+    "raw_sha256": "923c6f78de48389c4dfbe2e7c8d3784e58b0cec17cb1f1da276fc21966ffdbc6",
+    "native_gbagfx": true
+  },
+  {
+    "bank": "opal_red_centre",
+    "metatiles": 40,
+    "valid": true,
+    "png_bits": 4,
+    "raw_bytes": 12288,
+    "raw_sha256": "c68d96ade448545a977327c4de2ca8b25714535a574d706adb56a22776fb5e96",
+    "native_gbagfx": true
+  },
+  {
+    "bank": "opal_tropical_coast",
+    "metatiles": 42,
+    "valid": true,
+    "png_bits": 4,
+    "raw_bytes": 12288,
+    "raw_sha256": "c935b6fc406a085ec1c5815df7c72b739677e07afd42ce32859f8d39a595eca8",
+    "native_gbagfx": true
+  }
+]

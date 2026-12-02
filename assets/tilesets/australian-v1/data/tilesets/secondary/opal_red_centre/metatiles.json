@@ -1,0 +1,402 @@
+[
+  {
+    "id": "0x280",
+    "asset": "red_NW",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x281",
+    "asset": "red_N",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x282",
+    "asset": "red_NE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x283",
+    "asset": "red_W",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x284",
+    "asset": "red_center",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x285",
+    "asset": "red_E",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x286",
+    "asset": "red_SW",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x287",
+    "asset": "red_S",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x288",
+    "asset": "red_SE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x289",
+    "asset": "red_NS",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x28A",
+    "asset": "red_WE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x28B",
+    "asset": "red_NWE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x28C",
+    "asset": "red_SWE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x28D",
+    "asset": "red_NSW",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x28E",
+    "asset": "red_NSE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x28F",
+    "asset": "red_NSWE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x290",
+    "asset": "inset_NW",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x291",
+    "asset": "inset_NE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x292",
+    "asset": "inset_SW",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x293",
+    "asset": "inset_SE",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x294",
+    "asset": "red_dirt_alt",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable"
+  },
+  {
+    "id": "0x295",
+    "asset": "spinifex",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 2,
+    "layer": 0,
+    "collision_hint": "passable encounter; place over red ground using editor"
+  },
+  {
+    "id": "0x296",
+    "asset": "red_boulder",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x297",
+    "asset": "red_boulder",
+    "x": 1,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x298",
+    "asset": "monolith",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x299",
+    "asset": "monolith",
+    "x": 1,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29A",
+    "asset": "monolith",
+    "x": 2,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29B",
+    "asset": "monolith",
+    "x": 3,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29C",
+    "asset": "monolith",
+    "x": 0,
+    "y": 1,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29D",
+    "asset": "monolith",
+    "x": 1,
+    "y": 1,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29E",
+    "asset": "monolith",
+    "x": 2,
+    "y": 1,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29F",
+    "asset": "monolith",
+    "x": 3,
+    "y": 1,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A0",
+    "asset": "monolith",
+    "x": 0,
+    "y": 2,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A1",
+    "asset": "monolith",
+    "x": 1,
+    "y": 2,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A2",
+    "asset": "monolith",
+    "x": 2,
+    "y": 2,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A3",
+    "asset": "monolith",
+    "x": 3,
+    "y": 2,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A4",
+    "asset": "cliff_left",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A5",
+    "asset": "cliff_middle",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A6",
+    "asset": "cliff_right",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A7",
+    "asset": "dry_shrub",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  }
+]

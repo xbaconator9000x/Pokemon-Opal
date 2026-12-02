@@ -1,0 +1,332 @@
+[
+  {
+    "id": "0x280",
+    "asset": "ghost_gum",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x281",
+    "asset": "ghost_gum",
+    "x": 1,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x282",
+    "asset": "ghost_gum",
+    "x": 0,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x283",
+    "asset": "ghost_gum",
+    "x": 1,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x284",
+    "asset": "ghost_gum",
+    "x": 0,
+    "y": 2,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x285",
+    "asset": "ghost_gum",
+    "x": 1,
+    "y": 2,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x286",
+    "asset": "river_red_gum",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x287",
+    "asset": "river_red_gum",
+    "x": 1,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x288",
+    "asset": "river_red_gum",
+    "x": 2,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x289",
+    "asset": "river_red_gum",
+    "x": 0,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x28A",
+    "asset": "river_red_gum",
+    "x": 1,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x28B",
+    "asset": "river_red_gum",
+    "x": 2,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x28C",
+    "asset": "river_red_gum",
+    "x": 0,
+    "y": 2,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28D",
+    "asset": "river_red_gum",
+    "x": 1,
+    "y": 2,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28E",
+    "asset": "river_red_gum",
+    "x": 2,
+    "y": 2,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28F",
+    "asset": "golden_wattle",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x290",
+    "asset": "golden_wattle",
+    "x": 1,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x291",
+    "asset": "golden_wattle",
+    "x": 0,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x292",
+    "asset": "golden_wattle",
+    "x": 1,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x293",
+    "asset": "grass_tree",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x294",
+    "asset": "grass_tree",
+    "x": 1,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x295",
+    "asset": "grass_tree",
+    "x": 0,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x296",
+    "asset": "grass_tree",
+    "x": 1,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x297",
+    "asset": "native_scrub",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x298",
+    "asset": "native_scrub_alt",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x299",
+    "asset": "tussock",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 2,
+    "layer": 0,
+    "collision_hint": "passable encounter"
+  },
+  {
+    "id": "0x29A",
+    "asset": "small_tussock",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "passable decor"
+  },
+  {
+    "id": "0x29B",
+    "asset": "sandstone_boulder",
+    "x": 0,
+    "y": 0,
+    "palette": 8,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29C",
+    "asset": "fallen_log",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29D",
+    "asset": "fallen_log",
+    "x": 1,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29E",
+    "asset": "banksia",
+    "x": 0,
+    "y": 0,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29F",
+    "asset": "banksia",
+    "x": 0,
+    "y": 1,
+    "palette": 7,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A0",
+    "asset": "bottlebrush",
+    "x": 0,
+    "y": 0,
+    "palette": 12,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  }
+]

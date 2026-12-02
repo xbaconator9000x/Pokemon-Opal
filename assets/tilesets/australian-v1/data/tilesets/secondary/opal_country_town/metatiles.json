@@ -1,0 +1,462 @@
+[
+  {
+    "id": "0x280",
+    "asset": "queenslander",
+    "x": 0,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x281",
+    "asset": "queenslander",
+    "x": 1,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x282",
+    "asset": "queenslander",
+    "x": 2,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x283",
+    "asset": "queenslander",
+    "x": 3,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x284",
+    "asset": "queenslander",
+    "x": 0,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x285",
+    "asset": "queenslander",
+    "x": 1,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x286",
+    "asset": "queenslander",
+    "x": 2,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x287",
+    "asset": "queenslander",
+    "x": 3,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x288",
+    "asset": "queenslander",
+    "x": 0,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x289",
+    "asset": "queenslander",
+    "x": 1,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28A",
+    "asset": "queenslander",
+    "x": 2,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28B",
+    "asset": "queenslander",
+    "x": 3,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28C",
+    "asset": "queenslander",
+    "x": 0,
+    "y": 3,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28D",
+    "asset": "queenslander",
+    "x": 1,
+    "y": 3,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28E",
+    "asset": "queenslander",
+    "x": 2,
+    "y": 3,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x28F",
+    "asset": "queenslander",
+    "x": 3,
+    "y": 3,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x290",
+    "asset": "weatherboard_cottage",
+    "x": 0,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x291",
+    "asset": "weatherboard_cottage",
+    "x": 1,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x292",
+    "asset": "weatherboard_cottage",
+    "x": 2,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x293",
+    "asset": "weatherboard_cottage",
+    "x": 0,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x294",
+    "asset": "weatherboard_cottage",
+    "x": 1,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x295",
+    "asset": "weatherboard_cottage",
+    "x": 2,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x296",
+    "asset": "weatherboard_cottage",
+    "x": 0,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x297",
+    "asset": "weatherboard_cottage",
+    "x": 1,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x298",
+    "asset": "weatherboard_cottage",
+    "x": 2,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x299",
+    "asset": "corrugated_shed",
+    "x": 0,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29A",
+    "asset": "corrugated_shed",
+    "x": 1,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29B",
+    "asset": "corrugated_shed",
+    "x": 2,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29C",
+    "asset": "corrugated_shed",
+    "x": 0,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29D",
+    "asset": "corrugated_shed",
+    "x": 1,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29E",
+    "asset": "corrugated_shed",
+    "x": 2,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x29F",
+    "asset": "rainwater_tank",
+    "x": 0,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A0",
+    "asset": "rainwater_tank",
+    "x": 1,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A1",
+    "asset": "rainwater_tank",
+    "x": 0,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A2",
+    "asset": "rainwater_tank",
+    "x": 1,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A3",
+    "asset": "windmill",
+    "x": 0,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x2A4",
+    "asset": "windmill",
+    "x": 1,
+    "y": 0,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x2A5",
+    "asset": "windmill",
+    "x": 0,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x2A6",
+    "asset": "windmill",
+    "x": 1,
+    "y": 1,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 2,
+    "collision_hint": "passable canopy / verify priority"
+  },
+  {
+    "id": "0x2A7",
+    "asset": "windmill",
+    "x": 0,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A8",
+    "asset": "windmill",
+    "x": 1,
+    "y": 2,
+    "palette": 11,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2A9",
+    "asset": "wildlife_sign",
+    "x": 0,
+    "y": 0,
+    "palette": 12,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2AA",
+    "asset": "wire_fence",
+    "x": 0,
+    "y": 0,
+    "palette": 9,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2AB",
+    "asset": "fence_left",
+    "x": 0,
+    "y": 0,
+    "palette": 9,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2AC",
+    "asset": "fence_right",
+    "x": 0,
+    "y": 0,
+    "palette": 9,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  },
+  {
+    "id": "0x2AD",
+    "asset": "fence_vertical",
+    "x": 0,
+    "y": 0,
+    "palette": 9,
+    "behavior": 0,
+    "layer": 1,
+    "collision_hint": "blocked"
+  }
+]
