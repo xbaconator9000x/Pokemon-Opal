@@ -1,0 +1,3 @@
+# Backup status — 2 December 2026
+
+Verified original Git blob hashes for three V2 follower sheets, their six normal/shiny palettes, all three regional Pokédex CSVs and galleries, all three excluded-family CSV revisions and the Kangaskhan concept record. The comprehensive sprite standard is included with personal Library links and personal name removed for the public repository. This is a partial remote backup. The complete recovered local backup also contains the original standard, historical sprite ZIPs, source concept artwork, previews, compiled graphics, Pokémon master species data and Australian animal reference archives. Those larger original files are not yet committed here. No ROM build or in-game validation is claimed.

@@ -1,0 +1,49 @@
+GONDARA REGIONAL DESIGN RECORD
+Species: Kangaskhan (Gondara male form)
+Regional Pokédex: 001, alternate form (no additional species number)
+Status: concept exploration, awaiting artwork approval
+Type: Normal / Fighting; gender: 100% male; no evolution.
+
+CONCEPT A — archived alternate (first illustration, muscular red kangaroo)
+The user liked the first visual concept and explicitly asked that it be preserved.
+Appearance: rust-brown and cream, large angular ears, broad shoulders, muscular
+forearms, sturdy hind feet, heavy tail, stone-like shoulder and forearm scutes.
+No pouch, no baby. Pronounced brawler proportions; may suit a separate original
+species later, but no such decision has been made.
+
+CONCEPT B — current direction (second illustration)
+A subtly sexually dimorphic member of the same marsupial-monster species:
+stocky, rounded brown/taupe body, cream solid abdomen, short ears, broad muzzle,
+heavy tail and dark dorsal scutes. No pouch or baby. Slightly wider shoulders,
+more muscular forearms, stronger brow and confident boxing stance. Retain the
+original species' general character and proportions; avoid an exaggerated
+bodybuilder or completely different species design. Treat this as a candidate,
+not final artwork.
+
+PROVISIONAL GAMEPLAY DESIGN (applies to male form)
+Category: Brawler Pokémon
+Stat     Standard    Male
+HP          105        95
+Attack       95       115
+Defense      80        85
+Sp. Atk      40        35
+Sp. Def      80        70
+Speed        90        90
+BST         490       490
+
+Abilities: Scrappy / Iron Fist
+Hidden ability: Guts
+Provisional height/weight: 2.2 m / 105 kg
+Habitat: dry grassland, bushland and outback.
+Moves under consideration: Mach Punch, Drain Punch, Close Combat, Low Kick,
+Mega Kick, Double-Edge, Bulk Up, Sucker Punch, Earthquake, Counter.
+
+Original proposed entry:
+Male Kangaskhan are particularly common across Gondara's arid grasslands.
+They compete for territory through displays of strength, balancing on their
+powerful tails to deliver devastating kicks with both hind legs.
+
+DESIGN CONSTRAINT
+The regular female Kangaskhan remains alongside the male form. The user's
+current request is for a very slight visual difference, not a radical
+redesign. The two generated illustrations are separate concept references.
