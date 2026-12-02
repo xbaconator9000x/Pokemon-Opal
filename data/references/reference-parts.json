@@ -1,0 +1,184 @@
+[
+  {
+    "path": "data/references/Australian_Animal_Catalogue.zip",
+    "size": 15467955,
+    "sha256": "6f1a7a2b7e61863e6a3aa2e0ee423565bf4058c74dc12ce200cab2695bea84b6",
+    "parts": [
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part001",
+        "size": 1843200,
+        "sha256": "e5f0e4085f777f371696c20ba921a0d7e695e247567235bbc203ca17f976470d",
+        "git_blob_sha1": "97e753cb06cf0bff6108d1e25b4ccda79299127b"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part002",
+        "size": 1843200,
+        "sha256": "13d0cc2077d665485d5c856c3a9cb1d35f69e5a6efdea9361f8fe71f8bd033f9",
+        "git_blob_sha1": "9beb81d18538866b5b869e0062d023a22ce44855"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part003",
+        "size": 1843200,
+        "sha256": "ef895f4c79bf3e3c99274941e7231f5ec4cd5cf23b6e2b29af9e423cb10fedc7",
+        "git_blob_sha1": "f9a0b3a8877cb35a43996ef2aac2ce855f416a22"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part004",
+        "size": 1843200,
+        "sha256": "b6f6c836bcf91377c32e2af2729440767865a01b2330a306ef818ccfc1c120d2",
+        "git_blob_sha1": "ae57e3606b847352a17bc7ddf3cae48e2861a849"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part005",
+        "size": 1843200,
+        "sha256": "0326aee4147814b329038cf1e4eef12cdcc2824c7f2a682051313400ba2b3329",
+        "git_blob_sha1": "0b3923ce72c88a6df9db59545591474fd6ae999b"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part006",
+        "size": 1843200,
+        "sha256": "063febc6d5002301dc74943ed21de161337513e3281c2cb90c02425f846aa3a2",
+        "git_blob_sha1": "7acdc663922694309f0adbd1336ae5b6f41fae99"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part007",
+        "size": 1843200,
+        "sha256": "7ce045d958d7936d27b88e75d8cc978ed0fb9c9ca862eaa4396991437f84263b",
+        "git_blob_sha1": "ab0413e3f5bb3a4b613989b37784451508292b7c"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part008",
+        "size": 1843200,
+        "sha256": "51e7cae6cecdf7bc9a8272fa12d792094d54fa35af8f0542e8ce878814ed6d8d",
+        "git_blob_sha1": "81950d165d7cde52d71add868af46e9f31ab0447"
+      },
+      {
+        "path": "data/references/parts/Australian_Animal_Catalogue.zip.part009",
+        "size": 722355,
+        "sha256": "977e42b3f144438857aca6dbd408575585b016993ae2705f02d02f3e388e1cd4",
+        "git_blob_sha1": "f0845f68f67eaabd0d0e3799189651c0795e642c"
+      }
+    ]
+  },
+  {
+    "path": "data/references/Pokemon_Encyclopedia.zip",
+    "size": 34591105,
+    "sha256": "cd3d01cfd666eebcb8a9bbccdfccc54b42a658c1ed91e350cb90b360ddff20e8",
+    "parts": [
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part001",
+        "size": 1843200,
+        "sha256": "3790738b1e902a92f4e9cbb997a389b0043d7608822a3b017b0d300c05f0f593",
+        "git_blob_sha1": "0c0d97c55ba938d64c6613c6bf2ee13c36c0fd3f"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part002",
+        "size": 1843200,
+        "sha256": "79a2ff1bc315512562d26226b34505f829ffb34e3a6f81f92d3599857e75ade8",
+        "git_blob_sha1": "daf0ac3c745d8c340e4ba4d470127ae2145cfd41"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part003",
+        "size": 1843200,
+        "sha256": "c556b52c3f497a94f2671460e2df4f8d0f0b182fff046a6046a1a5b4fdccec37",
+        "git_blob_sha1": "948e7aa939c8c29185b6fcaa4df24d8595351514"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part004",
+        "size": 1843200,
+        "sha256": "6ff5bc02e6444b343e44e9d0a4a10d1f5d03ba8770f34662286978474bf84d4b",
+        "git_blob_sha1": "9c44d946e95e9c12f3c6820228852fce9b9c0b7b"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part005",
+        "size": 1843200,
+        "sha256": "8e4c5d39b81c5cf070d3f12fd3c904ebe6191d9cb1dd5d3946a897f7ccf297c0",
+        "git_blob_sha1": "24c91d6909232d3108d3eccc60f04d501f2576c9"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part006",
+        "size": 1843200,
+        "sha256": "b9d704e1d2e84ec1901c42058b01bed533ac348e3319596f2db3f49995953817",
+        "git_blob_sha1": "72c638793b745ed1335b698f76c20e7b67daa724"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part007",
+        "size": 1843200,
+        "sha256": "964c56cbbdbab017285ea058ddc72edab4cf7c070d2d9cdf7f8dc7689f95ce8e",
+        "git_blob_sha1": "2978701515c90bf9c0f1a33c38d1ee28d06fb71a"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part008",
+        "size": 1843200,
+        "sha256": "1960d8c6e9cb7b3c6f4b8b07b081e60db730e2f51ef3bea529e2e184a2a94b7c",
+        "git_blob_sha1": "da706ba24d8a6ec35ea9e580f5be08fdb60151ac"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part009",
+        "size": 1843200,
+        "sha256": "129c866942bf5d15efbfd3e779a57f26ea5be40507933335648ba08a7b75ca2b",
+        "git_blob_sha1": "93bc99b0e83d9ae04e3da097c1039199a7a6b9b3"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part010",
+        "size": 1843200,
+        "sha256": "826b462f916a0d694ffbb884e9e7cdbd6b4f8b6202e9d99b576d48a777357e67",
+        "git_blob_sha1": "5e78763b359f58524ac15bd9f1740cfa9b7f8308"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part011",
+        "size": 1843200,
+        "sha256": "f93c3ddd01d57ceacb372b9c387927f22cbb851649534e84779d69db3ee2cda0",
+        "git_blob_sha1": "5c3c0e3d7306d0e374d3023c83c8185b2795373e"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part012",
+        "size": 1843200,
+        "sha256": "9577f158e872ef9ed0aca849e7650732894bd2e2b09382bff6ec6c86b31fc368",
+        "git_blob_sha1": "44a60f5af3060c9c0c51a8413e0a63254427927c"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part013",
+        "size": 1843200,
+        "sha256": "e0750d7fd0094300df083aacee5e8b382e4eeef0297487b6e5a7ec146f4d7e3e",
+        "git_blob_sha1": "e88b11fed5f122c1e668ca76a99b07c67b25235e"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part014",
+        "size": 1843200,
+        "sha256": "e1faf5404161d3a9970dc54544c60f58d4e5aaef138b17852f8a7ef6c4948732",
+        "git_blob_sha1": "89efcd1c91c6069c9551e90b4f27e0ddad869928"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part015",
+        "size": 1843200,
+        "sha256": "b7cf53a187985635a4b76836b1712c5e0487865ff007d47f1d3308ec8e5e77e4",
+        "git_blob_sha1": "77adc24049f74c7033c646a91ee040693d11449a"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part016",
+        "size": 1843200,
+        "sha256": "f7d82b70a02768b23ee6f5e22f88e4c0b1647506f67404b2a0ec298c58f93c2b",
+        "git_blob_sha1": "0e92bb9df16d0f63bc5eec81aafa220d6e2082b7"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part017",
+        "size": 1843200,
+        "sha256": "27fbb754f8e46563b2a6bd40ccf415d07e98433c06db86348051e923c95940f3",
+        "git_blob_sha1": "57e6a3f8ff9115841b114e096c9cfed0a19ce7ba"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part018",
+        "size": 1843200,
+        "sha256": "1a80ac2c8c338bf3f8fafb9c3515197c9805a5d3cc19be26c477a25050f3613f",
+        "git_blob_sha1": "6d09cad7042fd7b29544ef781c096fd39fd8355a"
+      },
+      {
+        "path": "data/references/parts/Pokemon_Encyclopedia.zip.part019",
+        "size": 1413505,
+        "sha256": "10ac0a09656000547ea9491c6b6b22701f4317faaf6515272d15a7b74ca94f34",
+        "git_blob_sha1": "a900f9841269f4ba6151df08c150d4251e7a49e2"
+      }
+    ]
+  }
+]
