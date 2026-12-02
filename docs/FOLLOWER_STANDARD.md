@@ -1,0 +1,3 @@
+# Water starter follower standard
+
+Platy (16 px), Typus (21 px), Thorpus (30 px). V2 approved artwork: 192×32 indexed sheets containing six 32×32 frames: south idle/step, north idle/step, west idle/step. East uses mirrored west frames. 4bpp, 16 palette entries, transparent index 0. Use the same pixel indices with the separate shiny palette. Ground row 29. Use an elevated orthographic camera matching Pokémon Heart & Soul 2.0.6, with visible crown/back surfaces, foreshortening and stable foot placement. Validate in-engine before final integration. Original battle assets are unchanged. This commit contains the V2 follower source PNGs and exact normal/shiny palette files; the full historical archive is not yet uploaded.
