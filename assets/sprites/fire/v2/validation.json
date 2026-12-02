@@ -1,0 +1,65 @@
+[
+  {
+    "species": "purin",
+    "direction": "south",
+    "changed_pixels": 14,
+    "visible_height": 16,
+    "bottom_row": 29
+  },
+  {
+    "species": "purin",
+    "direction": "north",
+    "changed_pixels": 11,
+    "visible_height": 16,
+    "bottom_row": 29
+  },
+  {
+    "species": "purin",
+    "direction": "west",
+    "changed_pixels": 34,
+    "visible_height": 16,
+    "bottom_row": 29
+  },
+  {
+    "species": "pinura",
+    "direction": "south",
+    "changed_pixels": 22,
+    "visible_height": 21,
+    "bottom_row": 29
+  },
+  {
+    "species": "pinura",
+    "direction": "north",
+    "changed_pixels": 16,
+    "visible_height": 21,
+    "bottom_row": 29
+  },
+  {
+    "species": "pinura",
+    "direction": "west",
+    "changed_pixels": 47,
+    "visible_height": 21,
+    "bottom_row": 29
+  },
+  {
+    "species": "purinina",
+    "direction": "south",
+    "changed_pixels": 43,
+    "visible_height": 30,
+    "bottom_row": 29
+  },
+  {
+    "species": "purinina",
+    "direction": "north",
+    "changed_pixels": 26,
+    "visible_height": 30,
+    "bottom_row": 29
+  },
+  {
+    "species": "purinina",
+    "direction": "west",
+    "changed_pixels": 66,
+    "visible_height": 30,
+    "bottom_row": 29
+  }
+]
