@@ -1,0 +1,133 @@
+{
+  "native_sheet": "192x32, 4bpp indexed, 16 palette entries, transparency index zero",
+  "palette_files_byte_identical_to_v4": true,
+  "normal_shiny_indices_identical": true,
+  "frame_order": [
+    "south_0",
+    "south_1",
+    "north_0",
+    "north_1",
+    "west_0",
+    "west_1"
+  ],
+  "visible_heights": [
+    27,
+    27,
+    27,
+    27,
+    27,
+    27
+  ],
+  "ground_anchor_rows": [
+    29,
+    29,
+    29,
+    29,
+    29,
+    29
+  ],
+  "raw_follower_bytes": 3072,
+  "tile_roundtrip": true,
+  "upstream_WriteTileImage_byte_match": true,
+  "upstream_ref": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "animation_table": "sAnimTable_Following: 0,1,1,0 / 2,3,3,2 / 4,5,5,4; each command 6 frames; east hFlip=true",
+  "motion_diagnostics": {
+    "machoke_reference": [
+      {
+        "changed_pixels": 60,
+        "changed_silhouette_pixels": 22,
+        "first_changed_row": 19,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          292,
+          292
+        ]
+      },
+      {
+        "changed_pixels": 62,
+        "changed_silhouette_pixels": 22,
+        "first_changed_row": 19,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          289,
+          289
+        ]
+      },
+      {
+        "changed_pixels": 42,
+        "changed_silhouette_pixels": 16,
+        "first_changed_row": 23,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          185,
+          175
+        ]
+      }
+    ],
+    "people_v4": [
+      {
+        "changed_pixels": 22,
+        "changed_silhouette_pixels": 16,
+        "first_changed_row": 25,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          449,
+          435
+        ]
+      },
+      {
+        "changed_pixels": 25,
+        "changed_silhouette_pixels": 15,
+        "first_changed_row": 25,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          450,
+          437
+        ]
+      },
+      {
+        "changed_pixels": 45,
+        "changed_silhouette_pixels": 21,
+        "first_changed_row": 25,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          406,
+          401
+        ]
+      }
+    ],
+    "people_v5": [
+      {
+        "changed_pixels": 89,
+        "changed_silhouette_pixels": 32,
+        "first_changed_row": 19,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          384,
+          384
+        ]
+      },
+      {
+        "changed_pixels": 89,
+        "changed_silhouette_pixels": 32,
+        "first_changed_row": 19,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          378,
+          378
+        ]
+      },
+      {
+        "changed_pixels": 72,
+        "changed_silhouette_pixels": 32,
+        "first_changed_row": 18,
+        "last_changed_row": 29,
+        "visible_pixels": [
+          323,
+          321
+        ]
+      }
+    ]
+  },
+  "visual_review": "Native frame inspection and direct motion comparison; original art, not a traced or recoloured Machoke sprite. Rhythm preview uses the source frame command sequence. ROM integration not performed. Artistic acceptance remains with owner."
+}
