@@ -1,0 +1,46 @@
+{
+  "source": "H&S 2.0.6 / 167aa6d537b109bb229c231ddce4616974c4da71",
+  "all_256_masks_tested": true,
+  "valid_unique_masks": 47,
+  "banks": [
+    {
+      "bank": "opal_bushland_v2",
+      "metatiles": 142,
+      "new_raw_tile_patterns": 92,
+      "families": {
+        "ochre_trail": 47,
+        "billabong_grass_bank": 47
+      },
+      "native_gbagfx": true
+    },
+    {
+      "bank": "opal_red_centre_v2",
+      "metatiles": 159,
+      "new_raw_tile_patterns": 44,
+      "families": {
+        "red_dirt": 47
+      },
+      "native_gbagfx": true
+    },
+    {
+      "bank": "opal_tropical_coast_v2",
+      "metatiles": 150,
+      "new_raw_tile_patterns": 29,
+      "families": {
+        "coral_coast_sand_bank": 47,
+        "tropical_grass_bank": 47,
+        "sand_trail": 47
+      },
+      "native_gbagfx": true
+    },
+    {
+      "bank": "opal_country_town_v2",
+      "metatiles": 79,
+      "new_raw_tile_patterns": 92,
+      "families": {
+        "country_dirt_lane": 47
+      },
+      "native_gbagfx": true
+    }
+  ]
+}
