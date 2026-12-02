@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "assets": [
+    {
+      "asset": "front_1",
+      "dimensions": [
+        64,
+        64
+      ],
+      "bit_depth": 4,
+      "visible_indices": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        4,
+        3,
+        63,
+        63
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "front_2",
+      "dimensions": [
+        64,
+        64
+      ],
+      "bit_depth": 4,
+      "visible_indices": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        4,
+        3,
+        62,
+        63
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "front",
+      "dimensions": [
+        64,
+        128
+      ],
+      "bit_depth": 4,
+      "visible_indices": 15,
+      "raw_bytes": 4096,
+      "bbox": [
+        4,
+        3,
+        63,
+        127
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "back",
+      "dimensions": [
+        64,
+        64
+      ],
+      "bit_depth": 4,
+      "visible_indices": 14,
+      "raw_bytes": 2048,
+      "bbox": [
+        1,
+        3,
+        63,
+        64
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "icon_1",
+      "dimensions": [
+        32,
+        32
+      ],
+      "bit_depth": 4,
+      "visible_indices": 9,
+      "raw_bytes": 512,
+      "bbox": [
+        3,
+        2,
+        31,
+        31
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "icon_2",
+      "dimensions": [
+        32,
+        32
+      ],
+      "bit_depth": 4,
+      "visible_indices": 9,
+      "raw_bytes": 512,
+      "bbox": [
+        3,
+        1,
+        31,
+        30
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "icon",
+      "dimensions": [
+        32,
+        64
+      ],
+      "bit_depth": 4,
+      "visible_indices": 9,
+      "raw_bytes": 1024,
+      "bbox": [
+        3,
+        2,
+        31,
+        62
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "front_1_shiny",
+      "dimensions": [
+        64,
+        64
+      ],
+      "bit_depth": 4,
+      "visible_indices": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        4,
+        3,
+        63,
+        63
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "front_2_shiny",
+      "dimensions": [
+        64,
+        64
+      ],
+      "bit_depth": 4,
+      "visible_indices": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        4,
+        3,
+        62,
+        63
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "front_shiny",
+      "dimensions": [
+        64,
+        128
+      ],
+      "bit_depth": 4,
+      "visible_indices": 15,
+      "raw_bytes": 4096,
+      "bbox": [
+        4,
+        3,
+        63,
+        127
+      ],
+      "raw_roundtrip": true
+    },
+    {
+      "asset": "back_shiny",
+      "dimensions": [
+        64,
+        64
+      ],
+      "bit_depth": 4,
+      "visible_indices": 14,
+      "raw_bytes": 2048,
+      "bbox": [
+        1,
+        3,
+        63,
+        64
+      ],
+      "raw_roundtrip": true
+    }
+  ],
+  "battle_palette_entries": 16,
+  "transparency_index": 0,
+  "shiny_pixel_indices_identical": true,
+  "palette_binary_bytes": 32,
+  "shared_icon_palette_index": 4,
+  "source_commit": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "rom_integration": "not tested"
+}
