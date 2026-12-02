@@ -1,0 +1,695 @@
+{
+  "format_checks": "PASS",
+  "asset_checks": {
+    "anim_front": {
+      "dimensions": [
+        64,
+        128
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 4096,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        9,
+        2,
+        55,
+        127
+      ]
+    },
+    "back": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "visible_indices": 13,
+      "raw_bytes": 2048,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        2,
+        5,
+        62,
+        64
+      ]
+    },
+    "icon": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "visible_indices": 14,
+      "raw_bytes": 1024,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        4,
+        27,
+        63
+      ]
+    },
+    "overworld": {
+      "dimensions": [
+        192,
+        32
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 3072,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        0,
+        186,
+        30
+      ]
+    },
+    "front_1": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "visible_indices": 14,
+      "raw_bytes": 2048,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        9,
+        2,
+        55,
+        63
+      ]
+    },
+    "front_2": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 2048,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        9,
+        2,
+        55,
+        63
+      ]
+    },
+    "front_1_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "visible_indices": 14,
+      "raw_bytes": 2048,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        9,
+        2,
+        55,
+        63
+      ]
+    },
+    "front_2_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 2048,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        9,
+        2,
+        55,
+        63
+      ]
+    },
+    "anim_front_shiny": {
+      "dimensions": [
+        64,
+        128
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 4096,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        9,
+        2,
+        55,
+        127
+      ]
+    },
+    "back_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "visible_indices": 13,
+      "raw_bytes": 2048,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        2,
+        5,
+        62,
+        64
+      ]
+    },
+    "icon_1": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 11,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        4,
+        27,
+        31
+      ]
+    },
+    "icon_2": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 13,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        2,
+        27,
+        31
+      ]
+    },
+    "overworld_shiny": {
+      "dimensions": [
+        192,
+        32
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 3072,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        0,
+        186,
+        30
+      ]
+    },
+    "south_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        1,
+        26,
+        30
+      ]
+    },
+    "south_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        1,
+        26,
+        30
+      ]
+    },
+    "south_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        1,
+        26,
+        30
+      ]
+    },
+    "south_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 15,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        1,
+        26,
+        30
+      ]
+    },
+    "north_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 13,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        0,
+        26,
+        30
+      ]
+    },
+    "north_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 13,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        0,
+        26,
+        30
+      ]
+    },
+    "north_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 14,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        0,
+        26,
+        30
+      ]
+    },
+    "north_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 14,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        6,
+        0,
+        26,
+        30
+      ]
+    },
+    "west_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 13,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        2,
+        26,
+        30
+      ]
+    },
+    "west_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 13,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        2,
+        26,
+        30
+      ]
+    },
+    "west_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 14,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        2,
+        26,
+        30
+      ]
+    },
+    "west_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "visible_indices": 14,
+      "raw_bytes": 512,
+      "index0_transparency": true,
+      "raw_round_trip": true,
+      "bbox": [
+        5,
+        2,
+        26,
+        30
+      ]
+    }
+  },
+  "iconPalIndex": 0,
+  "follower_sprite_size": "SIZE_32x32",
+  "follower_frame_order": [
+    "south_idle",
+    "south_step",
+    "north_idle",
+    "north_step",
+    "west_idle",
+    "west_step"
+  ],
+  "ground_anchor": 29,
+  "follower_frame_count": 6,
+  "mirrored_east": true,
+  "battle_palette_entries": 16,
+  "shiny_indices_identical": true,
+  "footprint": {
+    "dimensions": [
+      16,
+      16
+    ],
+    "bit_depth": 1
+  },
+  "upstream": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "rom_test": "not performed",
+  "follower_reference_visible_heights": {
+    "lucario": [
+      23,
+      23,
+      23,
+      23,
+      25,
+      25
+    ],
+    "machoke": [
+      21,
+      21,
+      21,
+      21,
+      21,
+      21
+    ],
+    "gallade": [
+      25,
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "people": [
+      29,
+      29,
+      30,
+      30,
+      28,
+      28
+    ]
+  },
+  "upstream_gbagfx_core_checks": {
+    "anim_front": {
+      "byte_identical": true,
+      "bytes": 4096,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "back": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "footprint": {
+      "byte_identical": true,
+      "bytes": 32,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "icon": {
+      "byte_identical": true,
+      "bytes": 1024,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "overworld": {
+      "byte_identical": true,
+      "bytes": 3072,
+      "metatile": [
+        4,
+        4
+      ]
+    },
+    "anim_front_shiny": {
+      "byte_identical": true,
+      "bytes": 4096,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "back_shiny": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_1": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_1_shiny": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_2": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_2_shiny": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "icon_1": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "icon_2": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_idle": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_idle_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_step": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_step_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "overworld_shiny": {
+      "byte_identical": true,
+      "bytes": 3072,
+      "metatile": [
+        4,
+        4
+      ]
+    },
+    "south_idle": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "south_idle_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "south_step": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "south_step_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_idle": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_idle_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_step": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_step_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "normal.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "overworld_normal.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "overworld_shiny.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "shiny.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "icon_shared_pal0.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    }
+  },
+  "upstream_gbagfx_core_status": "PASS: compiled and ran exact upstream gfx.c WriteTileImage and WriteGbaPalette with independently decoded PNG index bytes",
+  "full_gbagfx_cli_status": "not built: libpng development headers unavailable"
+}
