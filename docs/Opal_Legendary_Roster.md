@@ -6,17 +6,17 @@ Original PNG SHA-256: 9720701ded5312de032aa740e47734bd34d000407e42285f67a8530d14
 ## Roster
 | Working role | Type | Target BST | Direction |
 |---|---|---:|---|
-| People / Keeper | Psychic/Fighting | 580 | Black, wise strong humanoid guardian; knowledge, community, resilience |
+| **Yulgard** (People / Keeper) | Psychic/Fighting | 580 | Black opal, wise strong humanoid guardian; knowledge, community, resilience |
 | Country / Guardian | Ground/Rock | 580 | Yamuti-inspired Diprotodon, giant wombat-like beast, red ochre and natural sandstone armour |
 | Life / Lifegiver | Fire/Grass | 580 | Golden frill-necked lizard, iridescent solar disc frill, foliage and renewal |
 | Creation / Rainbow Serpent | Fairy/Dragon | 680 | Major cover legendary; wingless serpentine dragon with rainbow opal scales |
 | Voyager | Water/Psychic | 600 | Sole mythical; celestial manta ray, blue/green/black/white palette, stars and safe passage |
 | Opalith (working name) | Rock/Psychic | 650 | Postgame legendary, living opal prism with floating mineral fragments |
 
-The trio's black/red/yellow palettes and People/Country/Life themes take inspiration from the Aboriginal flag. Gathering all three unlocks the Rainbow Serpent encounter. Voyager has an independent northern archipelago quest inspired by navigation and Torres Strait Islander flag symbolism. Opalith is a living geological phenomenon: in original fictional lore, energy from the serpent crystallised over time into conscious opal. All names except working labels remain subject to development.
+The trio's black/red/yellow palettes and People/Country/Life themes take inspiration from the Aboriginal flag. Gathering all three unlocks the Rainbow Serpent encounter. Voyager has an independent northern archipelago quest inspired by navigation and Torres Strait Islander flag symbolism. Opalith is a living geological phenomenon: in original fictional lore, energy from the serpent crystallised over time into conscious opal. Yulgard is the owner-selected development name; the other working names remain subject to development. Cultural consultation for language-derived naming remains outstanding.
 
 ## Refinement notes
-- People: more organic, calm and wise, less crystalline superhero; powerful nonhuman humanoid body. No racial caricature, generic ceremonial costume or sacred imagery.
+- Yulgard (People): approved black-opal superhero design direction, regal, wise and powerful nonhuman humanoid; three swept-back crest blades, gold eyes, opal shoulder/forearm armour, and chest diamond. No racial caricature, generic ceremonial costume or sacred imagery.
 - Country: push the wombat/Diprotodon muzzle; natural layered red rock armour, formidable digging claws; no steel typing or metal armour.
 - Life: retain the iridescent circular golden frill shining like the sun, Fire/Grass; clear leaf and fire cues.
 - Rainbow Serpent: retain wingless coil and full spectrum, explore more ancient imposing head.
@@ -24,7 +24,13 @@ The trio's black/red/yellow palettes and People/Country/Life themes take inspira
 - Opalith: retain living prism core, mineral fragments and alien geological aesthetic.
 - Keep black/red/yellow dominant in the trio; reserve strongest full-spectrum opal for the Serpent and Opalith.
 - Proposed Opalith ability Play of Colour: super-effective damage reduced by 25%, or explore type refraction; not final. Proposed stats HP/Atk/Def/SpA/SpD/Spe: 100/75/130/150/130/65 = 650.
-- All artwork is concept art, not yet production Gen III assets. Later sprite development follows repository sprite standards.
+- All remaining concept artwork is subject to sprite development. Yulgard has a complete technically validated GBA asset candidate; see the versioned graphics below.
+
+## Yulgard naming and asset status (2026-12-03)
+- **Yulgard**, owner-selected development name: coined from Wulgurukaba *yulga* (path) + English *guard*, evoking a guardian who guides and protects people. This is an invented name, not a Wulgurukaba translation. Local language custodians should be consulted before public release.
+- Source for *yulga*: [Townsville City Council — Ngulu Marga Yulga Uriny Games Trail](https://www.townsville.qld.gov.au/facilities-and-recreation/parks-beaches-and-community-venues/riverway/ngulu-marga-yulga-uriny-games-trail).
+- [V4 battle and icon assets](../assets/sprites/legendary/people/hns_v4/): technical validation passed; final artistic approval outstanding.
+- [V5.1 follower assets](../assets/sprites/legendary/people/hns_v5_1_follower/): latest walking revision with corrected south-facing eye pixels. V5 received positive owner feedback; eye correction applied. ROM/emulator integration not tested. Preserve all earlier versions.
 
 ## Cultural context
 The fictional game lore is not a claim about real Aboriginal or Torres Strait Islander traditions. The specific Yamuti story belongs to Adnyamathanha people; the possible Diprotodon connection is not established fact. Rainbow Serpent traditions differ across nations. Seek appropriate cultural consultation and permissions before using specific names, sacred stories, symbols or imagery in production. The Aboriginal and Torres Strait Islander flags are distinct.
