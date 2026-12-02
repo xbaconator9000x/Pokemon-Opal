@@ -1,0 +1,697 @@
+{
+  "verified_native_assets": {
+    "anim_front": {
+      "dimensions": [
+        64,
+        128
+      ],
+      "used_visible_colors": 15,
+      "raw_bytes": 4096,
+      "bbox": [
+        1,
+        4,
+        62,
+        127
+      ],
+      "roundtrip": true
+    },
+    "back": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "used_visible_colors": 14,
+      "raw_bytes": 2048,
+      "bbox": [
+        2,
+        4,
+        62,
+        64
+      ],
+      "roundtrip": true
+    },
+    "overworld": {
+      "dimensions": [
+        192,
+        32
+      ],
+      "used_visible_colors": 11,
+      "raw_bytes": 3072,
+      "bbox": [
+        7,
+        3,
+        184,
+        30
+      ],
+      "roundtrip": true
+    },
+    "icon": {
+      "dimensions": [
+        32,
+        64
+      ],
+      "used_visible_colors": 14,
+      "raw_bytes": 1024,
+      "bbox": [
+        5,
+        4,
+        27,
+        63
+      ],
+      "roundtrip": true
+    },
+    "front_1": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "used_visible_colors": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        7,
+        4,
+        57,
+        63
+      ],
+      "roundtrip": true
+    },
+    "front_2": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "used_visible_colors": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        1,
+        8,
+        62,
+        63
+      ],
+      "roundtrip": true
+    },
+    "front_1_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "used_visible_colors": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        7,
+        4,
+        57,
+        63
+      ],
+      "roundtrip": true
+    },
+    "front_2_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "used_visible_colors": 15,
+      "raw_bytes": 2048,
+      "bbox": [
+        1,
+        8,
+        62,
+        63
+      ],
+      "roundtrip": true
+    },
+    "anim_front_shiny": {
+      "dimensions": [
+        64,
+        128
+      ],
+      "used_visible_colors": 15,
+      "raw_bytes": 4096,
+      "bbox": [
+        1,
+        4,
+        62,
+        127
+      ],
+      "roundtrip": true
+    },
+    "back_shiny": {
+      "dimensions": [
+        64,
+        64
+      ],
+      "used_visible_colors": 14,
+      "raw_bytes": 2048,
+      "bbox": [
+        2,
+        4,
+        62,
+        64
+      ],
+      "roundtrip": true
+    },
+    "overworld_shiny": {
+      "dimensions": [
+        192,
+        32
+      ],
+      "used_visible_colors": 11,
+      "raw_bytes": 3072,
+      "bbox": [
+        7,
+        3,
+        184,
+        30
+      ],
+      "roundtrip": true
+    },
+    "icon_1": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 11,
+      "raw_bytes": 512,
+      "bbox": [
+        5,
+        4,
+        27,
+        31
+      ],
+      "roundtrip": true
+    },
+    "icon_2": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 13,
+      "raw_bytes": 512,
+      "bbox": [
+        5,
+        2,
+        27,
+        31
+      ],
+      "roundtrip": true
+    },
+    "south_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 10,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "south_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 10,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "south_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 10,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "south_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 10,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "north_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 9,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "north_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 9,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "north_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 9,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "north_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 9,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "west_idle": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 11,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "west_idle_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 11,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "west_step": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 11,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    },
+    "west_step_shiny": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "used_visible_colors": 11,
+      "raw_bytes": 512,
+      "bbox": [
+        7,
+        3,
+        24,
+        30
+      ],
+      "roundtrip": true
+    }
+  },
+  "palette_entries": 16,
+  "transparency_index": 0,
+  "iconPalIndex": 0,
+  "shiny_indices_identical": true,
+  "footprint_preserved": true,
+  "follower_frame_order": [
+    "south_idle",
+    "south_step",
+    "north_idle",
+    "north_step",
+    "west_idle",
+    "west_step"
+  ],
+  "follower_anchor_row": 29,
+  "art_metrics": {
+    "front_changed_pixels": 1864,
+    "previous_front_changed_pixels": 18,
+    "follower_changed_pixels": [
+      37,
+      31,
+      47
+    ],
+    "previous_follower_changed_pixels": [
+      83,
+      105,
+      93
+    ],
+    "follower_idle_step_upper_24_rows_identical": true,
+    "follower_visible_heights": [
+      27,
+      27,
+      27,
+      27,
+      27,
+      27
+    ],
+    "follower_visible_pixel_counts": [
+      325,
+      308,
+      324,
+      313,
+      268,
+      276
+    ],
+    "opal_isolation_diagnostic": {
+      "previous": {
+        "opal_pixels": 252,
+        "isolated_opal_pixels": 94,
+        "isolated_fraction": 0.373
+      },
+      "v3": {
+        "opal_pixels": 285,
+        "isolated_opal_pixels": 60,
+        "isolated_fraction": 0.211
+      }
+    }
+  },
+  "full_rom_test": "not performed",
+  "upstream_gbagfx_core_checks": {
+    "anim_front": {
+      "byte_identical": true,
+      "bytes": 4096,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "back": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "footprint": {
+      "byte_identical": true,
+      "bytes": 32,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "icon": {
+      "byte_identical": true,
+      "bytes": 1024,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "overworld": {
+      "byte_identical": true,
+      "bytes": 3072,
+      "metatile": [
+        4,
+        4
+      ]
+    },
+    "anim_front_shiny": {
+      "byte_identical": true,
+      "bytes": 4096,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "back_shiny": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_1": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_1_shiny": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_2": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "front_2_shiny": {
+      "byte_identical": true,
+      "bytes": 2048,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "icon_1": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "icon_2": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_idle": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_idle_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_step": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "north_step_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "overworld_shiny": {
+      "byte_identical": true,
+      "bytes": 3072,
+      "metatile": [
+        4,
+        4
+      ]
+    },
+    "south_idle": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "south_idle_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "south_step": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "south_step_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_idle": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_idle_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_step": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "west_step_shiny": {
+      "byte_identical": true,
+      "bytes": 512,
+      "metatile": [
+        1,
+        1
+      ]
+    },
+    "normal.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "overworld_normal.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "overworld_shiny.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "shiny.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    },
+    "icon_shared_pal0.gbapal": {
+      "byte_identical": true,
+      "bytes": 32
+    }
+  },
+  "upstream_gbagfx_source_commit": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "upstream_gbagfx_status": "PASS (compiled actual WriteTileImage and WriteGbaPalette, independently decoded PNG indices)",
+  "unchanged_v2_files": [
+    "icon.png",
+    "footprint.png",
+    "shiny.pal",
+    "overworld_shiny.pal"
+  ],
+  "reference_followers_changed_pixels": {
+    "lucario": [
+      36,
+      26,
+      38
+    ],
+    "gallade": [
+      52,
+      62,
+      48
+    ],
+    "machoke": [
+      60,
+      62,
+      42
+    ],
+    "mewtwo": [
+      108,
+      102,
+      43
+    ]
+  }
+}
