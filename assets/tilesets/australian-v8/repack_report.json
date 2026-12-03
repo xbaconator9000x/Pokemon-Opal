@@ -1,0 +1,34 @@
+{
+  "opal_bushland_v8": {
+    "metatiles": 142,
+    "sprite_metatiles": 25,
+    "non_sprite_metatiles_unchanged": 117,
+    "protected_raw_patterns_unchanged": 0,
+    "referenced_secondary_raw_patterns": 88,
+    "exclusive_sprite_palettes_changed": []
+  },
+  "opal_country_town_v8": {
+    "metatiles": 79,
+    "sprite_metatiles": 32,
+    "non_sprite_metatiles_unchanged": 47,
+    "protected_raw_patterns_unchanged": 0,
+    "referenced_secondary_raw_patterns": 108,
+    "exclusive_sprite_palettes_changed": []
+  },
+  "opal_red_centre_v8": {
+    "metatiles": 159,
+    "sprite_metatiles": 11,
+    "non_sprite_metatiles_unchanged": 148,
+    "protected_raw_patterns_unchanged": 0,
+    "referenced_secondary_raw_patterns": 40,
+    "exclusive_sprite_palettes_changed": []
+  },
+  "opal_tropical_coast_v8": {
+    "metatiles": 150,
+    "sprite_metatiles": 5,
+    "non_sprite_metatiles_unchanged": 145,
+    "protected_raw_patterns_unchanged": 8,
+    "referenced_secondary_raw_patterns": 28,
+    "exclusive_sprite_palettes_changed": []
+  }
+}

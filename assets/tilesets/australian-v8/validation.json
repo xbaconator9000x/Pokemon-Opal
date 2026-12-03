@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "hns_ref": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "banks": {
+    "opal_bushland_v8": {
+      "metatiles": 142,
+      "sprite_cells_roundtrip": 25,
+      "terrain_words_identical": 117,
+      "protected_graphics_patterns_identical": 0,
+      "raw_patterns_referenced": 88,
+      "raw_patterns_free": 296,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true,
+      "exclusive_sprite_palette_changes": [
+        8,
+        12
+      ]
+    },
+    "opal_country_town_v8": {
+      "metatiles": 79,
+      "sprite_cells_roundtrip": 32,
+      "terrain_words_identical": 47,
+      "protected_graphics_patterns_identical": 0,
+      "raw_patterns_referenced": 108,
+      "raw_patterns_free": 276,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true,
+      "exclusive_sprite_palette_changes": [
+        11
+      ]
+    },
+    "opal_red_centre_v8": {
+      "metatiles": 159,
+      "sprite_cells_roundtrip": 11,
+      "terrain_words_identical": 148,
+      "protected_graphics_patterns_identical": 0,
+      "raw_patterns_referenced": 40,
+      "raw_patterns_free": 344,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true,
+      "exclusive_sprite_palette_changes": []
+    },
+    "opal_tropical_coast_v8": {
+      "metatiles": 150,
+      "sprite_cells_roundtrip": 5,
+      "terrain_words_identical": 145,
+      "protected_graphics_patterns_identical": 8,
+      "raw_patterns_referenced": 28,
+      "raw_patterns_free": 356,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true,
+      "exclusive_sprite_palette_changes": []
+    }
+  },
+  "actual_pinned_gbagfx": true,
+  "installer_on_pinned_fixture": "dry run + apply + idempotent repeat PASS",
+  "repack_byte_identical": true,
+  "changed_source_sprites": [
+    "opal_country_town_v7/wattle.png",
+    "opal_bushland_v7/golden_wattle.png",
+    "opal_bushland_v7/bottlebrush.png"
+  ],
+  "rom_or_emulator_test": false
+}
