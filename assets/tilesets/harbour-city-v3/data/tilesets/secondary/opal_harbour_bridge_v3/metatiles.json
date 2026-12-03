@@ -1,0 +1,2958 @@
+[
+  {
+    "id": "0x280",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 0
+  },
+  {
+    "id": "0x281",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 1
+  },
+  {
+    "id": "0x282",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 2
+  },
+  {
+    "id": "0x283",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 3
+  },
+  {
+    "id": "0x284",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 4
+  },
+  {
+    "id": "0x285",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 5
+  },
+  {
+    "id": "0x286",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 6
+  },
+  {
+    "id": "0x287",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 7
+  },
+  {
+    "id": "0x288",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 8
+  },
+  {
+    "id": "0x289",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 9
+  },
+  {
+    "id": "0x28A",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 10
+  },
+  {
+    "id": "0x28B",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 11
+  },
+  {
+    "id": "0x28C",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 12
+  },
+  {
+    "id": "0x28D",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 13
+  },
+  {
+    "id": "0x28E",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 14
+  },
+  {
+    "id": "0x28F",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 15
+  },
+  {
+    "id": "0x290",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 19
+  },
+  {
+    "id": "0x291",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 23
+  },
+  {
+    "id": "0x292",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 27
+  },
+  {
+    "id": "0x293",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 31
+  },
+  {
+    "id": "0x294",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 38
+  },
+  {
+    "id": "0x295",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 39
+  },
+  {
+    "id": "0x296",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 46
+  },
+  {
+    "id": "0x297",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 47
+  },
+  {
+    "id": "0x298",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 55
+  },
+  {
+    "id": "0x299",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 63
+  },
+  {
+    "id": "0x29A",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 76
+  },
+  {
+    "id": "0x29B",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 77
+  },
+  {
+    "id": "0x29C",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 78
+  },
+  {
+    "id": "0x29D",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 79
+  },
+  {
+    "id": "0x29E",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 95
+  },
+  {
+    "id": "0x29F",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 110
+  },
+  {
+    "id": "0x2A0",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 111
+  },
+  {
+    "id": "0x2A1",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 127
+  },
+  {
+    "id": "0x2A2",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 137
+  },
+  {
+    "id": "0x2A3",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 139
+  },
+  {
+    "id": "0x2A4",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 141
+  },
+  {
+    "id": "0x2A5",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 143
+  },
+  {
+    "id": "0x2A6",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 155
+  },
+  {
+    "id": "0x2A7",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 159
+  },
+  {
+    "id": "0x2A8",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 175
+  },
+  {
+    "id": "0x2A9",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 191
+  },
+  {
+    "id": "0x2AA",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 205
+  },
+  {
+    "id": "0x2AB",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 207
+  },
+  {
+    "id": "0x2AC",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 223
+  },
+  {
+    "id": "0x2AD",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 239
+  },
+  {
+    "id": "0x2AE",
+    "asset": "quay",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 255
+  },
+  {
+    "id": "0x2AF",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 0
+  },
+  {
+    "id": "0x2B0",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 1
+  },
+  {
+    "id": "0x2B1",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 2
+  },
+  {
+    "id": "0x2B2",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 3
+  },
+  {
+    "id": "0x2B3",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 4
+  },
+  {
+    "id": "0x2B4",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 5
+  },
+  {
+    "id": "0x2B5",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 6
+  },
+  {
+    "id": "0x2B6",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 7
+  },
+  {
+    "id": "0x2B7",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 8
+  },
+  {
+    "id": "0x2B8",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 9
+  },
+  {
+    "id": "0x2B9",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 10
+  },
+  {
+    "id": "0x2BA",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 11
+  },
+  {
+    "id": "0x2BB",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 12
+  },
+  {
+    "id": "0x2BC",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 13
+  },
+  {
+    "id": "0x2BD",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 14
+  },
+  {
+    "id": "0x2BE",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 15
+  },
+  {
+    "id": "0x2BF",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 19
+  },
+  {
+    "id": "0x2C0",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 23
+  },
+  {
+    "id": "0x2C1",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 27
+  },
+  {
+    "id": "0x2C2",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 31
+  },
+  {
+    "id": "0x2C3",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 38
+  },
+  {
+    "id": "0x2C4",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 39
+  },
+  {
+    "id": "0x2C5",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 46
+  },
+  {
+    "id": "0x2C6",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 47
+  },
+  {
+    "id": "0x2C7",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 55
+  },
+  {
+    "id": "0x2C8",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 63
+  },
+  {
+    "id": "0x2C9",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 76
+  },
+  {
+    "id": "0x2CA",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 77
+  },
+  {
+    "id": "0x2CB",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 78
+  },
+  {
+    "id": "0x2CC",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 79
+  },
+  {
+    "id": "0x2CD",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 95
+  },
+  {
+    "id": "0x2CE",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 110
+  },
+  {
+    "id": "0x2CF",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 111
+  },
+  {
+    "id": "0x2D0",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 127
+  },
+  {
+    "id": "0x2D1",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 137
+  },
+  {
+    "id": "0x2D2",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 139
+  },
+  {
+    "id": "0x2D3",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 141
+  },
+  {
+    "id": "0x2D4",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 143
+  },
+  {
+    "id": "0x2D5",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 155
+  },
+  {
+    "id": "0x2D6",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 159
+  },
+  {
+    "id": "0x2D7",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 175
+  },
+  {
+    "id": "0x2D8",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 191
+  },
+  {
+    "id": "0x2D9",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 205
+  },
+  {
+    "id": "0x2DA",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 207
+  },
+  {
+    "id": "0x2DB",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 223
+  },
+  {
+    "id": "0x2DC",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 239
+  },
+  {
+    "id": "0x2DD",
+    "asset": "promenade",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 255
+  },
+  {
+    "id": "0x2DE",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 0
+  },
+  {
+    "id": "0x2DF",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 1
+  },
+  {
+    "id": "0x2E0",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 2
+  },
+  {
+    "id": "0x2E1",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 3
+  },
+  {
+    "id": "0x2E2",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 4
+  },
+  {
+    "id": "0x2E3",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 5
+  },
+  {
+    "id": "0x2E4",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 6
+  },
+  {
+    "id": "0x2E5",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 7
+  },
+  {
+    "id": "0x2E6",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 8
+  },
+  {
+    "id": "0x2E7",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 9
+  },
+  {
+    "id": "0x2E8",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 10
+  },
+  {
+    "id": "0x2E9",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 11
+  },
+  {
+    "id": "0x2EA",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 12
+  },
+  {
+    "id": "0x2EB",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 13
+  },
+  {
+    "id": "0x2EC",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 14
+  },
+  {
+    "id": "0x2ED",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 15
+  },
+  {
+    "id": "0x2EE",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 19
+  },
+  {
+    "id": "0x2EF",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 23
+  },
+  {
+    "id": "0x2F0",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 27
+  },
+  {
+    "id": "0x2F1",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 31
+  },
+  {
+    "id": "0x2F2",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 38
+  },
+  {
+    "id": "0x2F3",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 39
+  },
+  {
+    "id": "0x2F4",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 46
+  },
+  {
+    "id": "0x2F5",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 47
+  },
+  {
+    "id": "0x2F6",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 55
+  },
+  {
+    "id": "0x2F7",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 63
+  },
+  {
+    "id": "0x2F8",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 76
+  },
+  {
+    "id": "0x2F9",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 77
+  },
+  {
+    "id": "0x2FA",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 78
+  },
+  {
+    "id": "0x2FB",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 79
+  },
+  {
+    "id": "0x2FC",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 95
+  },
+  {
+    "id": "0x2FD",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 110
+  },
+  {
+    "id": "0x2FE",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 111
+  },
+  {
+    "id": "0x2FF",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 127
+  },
+  {
+    "id": "0x300",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 137
+  },
+  {
+    "id": "0x301",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 139
+  },
+  {
+    "id": "0x302",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 141
+  },
+  {
+    "id": "0x303",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 143
+  },
+  {
+    "id": "0x304",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 155
+  },
+  {
+    "id": "0x305",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 159
+  },
+  {
+    "id": "0x306",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 175
+  },
+  {
+    "id": "0x307",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 191
+  },
+  {
+    "id": "0x308",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 205
+  },
+  {
+    "id": "0x309",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 207
+  },
+  {
+    "id": "0x30A",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 223
+  },
+  {
+    "id": "0x30B",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 239
+  },
+  {
+    "id": "0x30C",
+    "asset": "pier",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 255
+  },
+  {
+    "id": "0x30D",
+    "asset": "harbour_water",
+    "behavior": 21,
+    "layer": 1
+  },
+  {
+    "id": "0x30E",
+    "asset": "flagstone_fill",
+    "behavior": 0,
+    "layer": 1
+  },
+  {
+    "id": "0x30F",
+    "asset": "park_grass",
+    "behavior": 0,
+    "layer": 1
+  },
+  {
+    "id": "0x310",
+    "asset": "timber_pier_fill",
+    "behavior": 0,
+    "layer": 1
+  },
+  {
+    "id": "0x311",
+    "asset": "heritage_lamp",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/heritage_lamp.png"
+  },
+  {
+    "id": "0x312",
+    "asset": "heritage_lamp",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/heritage_lamp.png"
+  },
+  {
+    "id": "0x313",
+    "asset": "timber_bollard",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/timber_bollard.png"
+  },
+  {
+    "id": "0x314",
+    "asset": "sandstone_bollard",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/sandstone_bollard.png"
+  },
+  {
+    "id": "0x315",
+    "asset": "lifering",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/lifering.png"
+  },
+  {
+    "id": "0x316",
+    "asset": "timber_bollard_pier",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 0,
+    "collision": 3,
+    "source_art": "sprites/timber_bollard.png"
+  },
+  {
+    "id": "0x317",
+    "asset": "lifering_pier",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 0,
+    "collision": 3,
+    "source_art": "sprites/lifering.png"
+  },
+  {
+    "id": "0x318",
+    "asset": "heritage_lamp_pier",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 0,
+    "collision": 3,
+    "source_art": "sprites/heritage_lamp.png"
+  },
+  {
+    "id": "0x319",
+    "asset": "heritage_lamp_pier",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 1,
+    "collision": 3,
+    "source_art": "sprites/heritage_lamp.png"
+  },
+  {
+    "id": "0x31A",
+    "asset": "bath_ladder",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/bath_ladder.png"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x31B"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 1,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x31C"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 2,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x31D"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 3,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x31E"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 4,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x31F"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 0,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x320"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 1,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x321"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 2,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x322"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 3,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x323"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 4,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x324"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 0,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x325"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 1,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x326"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 2,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x327"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 3,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x328"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 4,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x329"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 0,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x32A"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 1,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x32B"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 2,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x32C"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 3,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x32D"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 4,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x32E"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 0,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x32F"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 1,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x330"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 2,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x331"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 3,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x332"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 4,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x333"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 0,
+    "y": 5,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x334"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 1,
+    "y": 5,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x335"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 2,
+    "y": 5,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x336"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 3,
+    "y": 5,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x337"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 4,
+    "y": 5,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x338"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 1,
+    "y": 6,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x339"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 2,
+    "y": 6,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x33A"
+  },
+  {
+    "asset": "harbour_ferry",
+    "behavior": 21,
+    "layer": 1,
+    "x": 3,
+    "y": 6,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_ferry.png",
+    "id": "0x33B"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 6,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x33C"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 7,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x33D"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x33E"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 1,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x33F"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 2,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x340"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 4,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x341"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 5,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x342"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 6,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x343"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 7,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x344"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 8,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x345"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 9,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x346"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 11,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x347"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 12,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x348"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 13,
+    "y": 1,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x349"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x34A"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 1,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x34B"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 2,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x34C"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 3,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x34D"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 4,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x34E"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 5,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x34F"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 6,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x350"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 7,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x351"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 8,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x352"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 9,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x353"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 10,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x354"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 11,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x355"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 12,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x356"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 13,
+    "y": 2,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x357"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x358"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 1,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x359"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 2,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x35A"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 3,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x35B"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 4,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x35C"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 5,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x35D"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 6,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x35E"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 7,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x35F"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 8,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x360"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 9,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x361"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 10,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x362"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 11,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x363"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 12,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x364"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 13,
+    "y": 3,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x365"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x366"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 1,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x367"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 2,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x368"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 3,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x369"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 4,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x36A"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 5,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x36B"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 6,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x36C"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 7,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x36D"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 8,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x36E"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 9,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x36F"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 10,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x370"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 11,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x371"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 12,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x372"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 13,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x373"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x374"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 1,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x375"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 2,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x376"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 3,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x377"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 4,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x378"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 5,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x379"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 6,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x37A"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 7,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x37B"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 8,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x37C"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 9,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x37D"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 10,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x37E"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 11,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x37F"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 12,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x380"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 13,
+    "y": 5,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x381"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x382"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 1,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x383"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 2,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x384"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 3,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x385"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 4,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x386"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 5,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x387"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 6,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x388"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 7,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x389"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 8,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x38A"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 9,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x38B"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 10,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x38C"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 11,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x38D"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 12,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x38E"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 13,
+    "y": 6,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x38F"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 7,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x390"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 1,
+    "y": 7,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x391"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 2,
+    "y": 7,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x392"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 3,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x393"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 4,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x394"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 5,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x395"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 6,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x396"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 7,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x397"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 8,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x398"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 9,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x399"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 0,
+    "layer": 1,
+    "x": 10,
+    "y": 7,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 3,
+    "id": "0x39A"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 11,
+    "y": 7,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x39B"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 12,
+    "y": 7,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x39C"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 13,
+    "y": 7,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x39D"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x39E"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 1,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x39F"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 2,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A0"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 3,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A1"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 4,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A2"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 5,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A3"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 6,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A4"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 7,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A5"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 8,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A6"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 9,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A7"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 10,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A8"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 11,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3A9"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 12,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3AA"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 13,
+    "y": 8,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3AB"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 9,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3AC"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 1,
+    "y": 9,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3AD"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 2,
+    "y": 9,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3AE"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 11,
+    "y": 9,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3AF"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 12,
+    "y": 9,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3B0"
+  },
+  {
+    "asset": "harbour_footbridge",
+    "behavior": 21,
+    "layer": 0,
+    "x": 13,
+    "y": 9,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/harbour_footbridge.png",
+    "elevation": 0,
+    "id": "0x3B1"
+  },
+  {
+    "asset": "bridge_approach",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 0,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/bridge_approach.png",
+    "elevation": 0,
+    "id": "0x3B2"
+  },
+  {
+    "asset": "bridge_approach",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 1,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/bridge_approach.png",
+    "elevation": 3,
+    "id": "0x3B3"
+  },
+  {
+    "asset": "bridge_approach",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 2,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/bridge_approach.png",
+    "elevation": 3,
+    "id": "0x3B4"
+  },
+  {
+    "asset": "bridge_approach",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 3,
+    "walkable": true,
+    "collision": 0,
+    "source_art": "sprites/bridge_approach.png",
+    "elevation": 3,
+    "id": "0x3B5"
+  },
+  {
+    "asset": "bridge_approach",
+    "behavior": 21,
+    "layer": 0,
+    "x": 0,
+    "y": 4,
+    "walkable": false,
+    "collision": 3,
+    "source_art": "sprites/bridge_approach.png",
+    "elevation": 0,
+    "id": "0x3B6"
+  }
+]

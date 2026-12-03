@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "hns_ref": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "banks": {
+    "opal_red_centre_v6": {
+      "metatiles": 159,
+      "sprite_cells_roundtrip": 11,
+      "terrain_words_identical": 148,
+      "protected_graphics_patterns_identical": 0,
+      "raw_patterns_referenced": 41,
+      "raw_patterns_free": 343,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true
+    },
+    "opal_bushland_v6": {
+      "metatiles": 142,
+      "sprite_cells_roundtrip": 25,
+      "terrain_words_identical": 117,
+      "protected_graphics_patterns_identical": 0,
+      "raw_patterns_referenced": 93,
+      "raw_patterns_free": 291,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true
+    },
+    "opal_country_town_v6": {
+      "metatiles": 79,
+      "sprite_cells_roundtrip": 32,
+      "terrain_words_identical": 47,
+      "protected_graphics_patterns_identical": 0,
+      "raw_patterns_referenced": 111,
+      "raw_patterns_free": 273,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true
+    },
+    "opal_tropical_coast_v6": {
+      "metatiles": 150,
+      "sprite_cells_roundtrip": 5,
+      "terrain_words_identical": 145,
+      "protected_graphics_patterns_identical": 8,
+      "raw_patterns_referenced": 27,
+      "raw_patterns_free": 357,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true
+    }
+  },
+  "actual_pinned_gbagfx": true,
+  "installer_on_pinned_fixture": "dry run + apply + idempotent repeat PASS",
+  "repack_byte_identical": true,
+  "rom_or_emulator_test": false
+}

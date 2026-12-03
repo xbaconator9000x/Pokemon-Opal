@@ -1,0 +1,933 @@
+[
+  {
+    "id": "0x280",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 0,
+    "source_quadrants": [
+      "0x0D0",
+      "0x0D2",
+      "0x0E0",
+      "0x0E2"
+    ]
+  },
+  {
+    "id": "0x281",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 1,
+    "source_quadrants": [
+      "0x0D8",
+      "0x0DA",
+      "0x0E0",
+      "0x0E2"
+    ]
+  },
+  {
+    "id": "0x282",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 2,
+    "source_quadrants": [
+      "0x0D0",
+      "0x0D1",
+      "0x0E0",
+      "0x0E1"
+    ]
+  },
+  {
+    "id": "0x283",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 3,
+    "source_quadrants": [
+      "0x0D8",
+      "0x0FF",
+      "0x0E0",
+      "0x0E1"
+    ]
+  },
+  {
+    "id": "0x284",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 4,
+    "source_quadrants": [
+      "0x0D0",
+      "0x0D2",
+      "0x0D8",
+      "0x0DA"
+    ]
+  },
+  {
+    "id": "0x285",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 5,
+    "source_quadrants": [
+      "0x0D8",
+      "0x0DA",
+      "0x0D8",
+      "0x0DA"
+    ]
+  },
+  {
+    "id": "0x286",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 6,
+    "source_quadrants": [
+      "0x0D0",
+      "0x0D1",
+      "0x0D8",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x287",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 7,
+    "source_quadrants": [
+      "0x0D8",
+      "0x0FF",
+      "0x0D8",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x288",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 8,
+    "source_quadrants": [
+      "0x0D1",
+      "0x0D2",
+      "0x0E1",
+      "0x0E2"
+    ]
+  },
+  {
+    "id": "0x289",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 9,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0DA",
+      "0x0E1",
+      "0x0E2"
+    ]
+  },
+  {
+    "id": "0x28A",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 10,
+    "source_quadrants": [
+      "0x0D1",
+      "0x0D1",
+      "0x0E1",
+      "0x0E1"
+    ]
+  },
+  {
+    "id": "0x28B",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 11,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0FF",
+      "0x0E1",
+      "0x0E1"
+    ]
+  },
+  {
+    "id": "0x28C",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 12,
+    "source_quadrants": [
+      "0x0D1",
+      "0x0D2",
+      "0x106",
+      "0x0DA"
+    ]
+  },
+  {
+    "id": "0x28D",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 13,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0DA",
+      "0x106",
+      "0x0DA"
+    ]
+  },
+  {
+    "id": "0x28E",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 14,
+    "source_quadrants": [
+      "0x0D1",
+      "0x0D1",
+      "0x106",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x28F",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 15,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0FF",
+      "0x106",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x290",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 19,
+    "source_quadrants": [
+      "0x0E0",
+      "0x0E0",
+      "0x0E0",
+      "0x0E0"
+    ]
+  },
+  {
+    "id": "0x291",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 23,
+    "source_quadrants": [
+      "0x0D8",
+      "0x0D9",
+      "0x0D8",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x292",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 27,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0D9",
+      "0x0E1",
+      "0x0E1"
+    ]
+  },
+  {
+    "id": "0x293",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 31,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0D9",
+      "0x106",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x294",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 38,
+    "source_quadrants": [
+      "0x0D0",
+      "0x0D0",
+      "0x0D0",
+      "0x0D0"
+    ]
+  },
+  {
+    "id": "0x295",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 39,
+    "source_quadrants": [
+      "0x0D8",
+      "0x0FF",
+      "0x0D8",
+      "0x0D9"
+    ]
+  },
+  {
+    "id": "0x296",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 46,
+    "source_quadrants": [
+      "0x0D1",
+      "0x0D1",
+      "0x106",
+      "0x0D9"
+    ]
+  },
+  {
+    "id": "0x297",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 47,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0FF",
+      "0x106",
+      "0x0D9"
+    ]
+  },
+  {
+    "id": "0x298",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 55,
+    "source_quadrants": [
+      "0x0D8",
+      "0x0D8",
+      "0x0D8",
+      "0x0D8"
+    ]
+  },
+  {
+    "id": "0x299",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 63,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0D9",
+      "0x106",
+      "0x0D9"
+    ]
+  },
+  {
+    "id": "0x29A",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 76,
+    "source_quadrants": [
+      "0x0D2",
+      "0x0D2",
+      "0x0D2",
+      "0x0D2"
+    ]
+  },
+  {
+    "id": "0x29B",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 77,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0DA",
+      "0x0D9",
+      "0x0DA"
+    ]
+  },
+  {
+    "id": "0x29C",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 78,
+    "source_quadrants": [
+      "0x0D1",
+      "0x0D1",
+      "0x0D9",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x29D",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 79,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0FF",
+      "0x0D9",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x29E",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 95,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0D9",
+      "0x0D9",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x29F",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 110,
+    "source_quadrants": [
+      "0x0D1",
+      "0x0D1",
+      "0x0D1",
+      "0x0D1"
+    ]
+  },
+  {
+    "id": "0x2A0",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 111,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0FF",
+      "0x0D9",
+      "0x0D9"
+    ]
+  },
+  {
+    "id": "0x2A1",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 127,
+    "source_quadrants": [
+      "0x0FE",
+      "0x0FE",
+      "0x0FE",
+      "0x0FE"
+    ]
+  },
+  {
+    "id": "0x2A2",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 137,
+    "source_quadrants": [
+      "0x0E2",
+      "0x0E2",
+      "0x0E2",
+      "0x0E2"
+    ]
+  },
+  {
+    "id": "0x2A3",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 139,
+    "source_quadrants": [
+      "0x0D9",
+      "0x0FF",
+      "0x0E1",
+      "0x0E1"
+    ]
+  },
+  {
+    "id": "0x2A4",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 141,
+    "source_quadrants": [
+      "0x0D9",
+      "0x0DA",
+      "0x106",
+      "0x0DA"
+    ]
+  },
+  {
+    "id": "0x2A5",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 143,
+    "source_quadrants": [
+      "0x0D9",
+      "0x0FF",
+      "0x106",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x2A6",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 155,
+    "source_quadrants": [
+      "0x0E1",
+      "0x0E1",
+      "0x0E1",
+      "0x0E1"
+    ]
+  },
+  {
+    "id": "0x2A7",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 159,
+    "source_quadrants": [
+      "0x0D9",
+      "0x0D9",
+      "0x106",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x2A8",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 175,
+    "source_quadrants": [
+      "0x0D9",
+      "0x0FF",
+      "0x106",
+      "0x0D9"
+    ]
+  },
+  {
+    "id": "0x2A9",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 191,
+    "source_quadrants": [
+      "0x106",
+      "0x106",
+      "0x106",
+      "0x106"
+    ]
+  },
+  {
+    "id": "0x2AA",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 205,
+    "source_quadrants": [
+      "0x0DA",
+      "0x0DA",
+      "0x0DA",
+      "0x0DA"
+    ]
+  },
+  {
+    "id": "0x2AB",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 207,
+    "source_quadrants": [
+      "0x0D9",
+      "0x0FF",
+      "0x0D9",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x2AC",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 223,
+    "source_quadrants": [
+      "0x107",
+      "0x107",
+      "0x107",
+      "0x107"
+    ]
+  },
+  {
+    "id": "0x2AD",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 1,
+    "mask": 239,
+    "source_quadrants": [
+      "0x0FF",
+      "0x0FF",
+      "0x0FF",
+      "0x0FF"
+    ]
+  },
+  {
+    "id": "0x2AE",
+    "asset": "country_dirt_lane",
+    "behavior": 0,
+    "layer": 0,
+    "mask": 255,
+    "source_quadrants": [
+      "0x0D9",
+      "0x0D9",
+      "0x0D9",
+      "0x0D9"
+    ]
+  },
+  {
+    "id": "0x2AF",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B0",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 1,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B1",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 2,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B2",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 3,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B3",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B4",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 1,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B5",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 2,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B6",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 3,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B7",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 2,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B8",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 1,
+    "x": 1,
+    "y": 2,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2B9",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 1,
+    "x": 2,
+    "y": 2,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2BA",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 1,
+    "x": 3,
+    "y": 2,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2BB",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 3,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2BC",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 1,
+    "y": 3,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2BD",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 2,
+    "y": 3,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2BE",
+    "asset": "queenslander",
+    "behavior": 0,
+    "layer": 0,
+    "x": 3,
+    "y": 3,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/queenslander.png"
+  },
+  {
+    "id": "0x2BF",
+    "asset": "rainwater_tank",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/rainwater_tank.png"
+  },
+  {
+    "id": "0x2C0",
+    "asset": "rainwater_tank",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/rainwater_tank.png"
+  },
+  {
+    "id": "0x2C1",
+    "asset": "wattle",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/wattle.png"
+  },
+  {
+    "id": "0x2C2",
+    "asset": "wattle",
+    "behavior": 0,
+    "layer": 1,
+    "x": 1,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/wattle.png"
+  },
+  {
+    "id": "0x2C3",
+    "asset": "wattle",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/wattle.png"
+  },
+  {
+    "id": "0x2C4",
+    "asset": "wattle",
+    "behavior": 0,
+    "layer": 0,
+    "x": 1,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/wattle.png"
+  },
+  {
+    "id": "0x2C5",
+    "asset": "ghost_gum",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/ghost_gum.png"
+  },
+  {
+    "id": "0x2C6",
+    "asset": "ghost_gum",
+    "behavior": 0,
+    "layer": 1,
+    "x": 1,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/ghost_gum.png"
+  },
+  {
+    "id": "0x2C7",
+    "asset": "ghost_gum",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/ghost_gum.png"
+  },
+  {
+    "id": "0x2C8",
+    "asset": "ghost_gum",
+    "behavior": 0,
+    "layer": 1,
+    "x": 1,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/ghost_gum.png"
+  },
+  {
+    "id": "0x2C9",
+    "asset": "ghost_gum",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 2,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/ghost_gum.png"
+  },
+  {
+    "id": "0x2CA",
+    "asset": "ghost_gum",
+    "behavior": 0,
+    "layer": 0,
+    "x": 1,
+    "y": 2,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/ghost_gum.png"
+  },
+  {
+    "id": "0x2CB",
+    "asset": "grass_tree",
+    "behavior": 0,
+    "layer": 1,
+    "x": 0,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/grass_tree.png"
+  },
+  {
+    "id": "0x2CC",
+    "asset": "grass_tree",
+    "behavior": 0,
+    "layer": 1,
+    "x": 1,
+    "y": 0,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/grass_tree.png"
+  },
+  {
+    "id": "0x2CD",
+    "asset": "grass_tree",
+    "behavior": 0,
+    "layer": 0,
+    "x": 0,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/grass_tree.png"
+  },
+  {
+    "id": "0x2CE",
+    "asset": "grass_tree",
+    "behavior": 0,
+    "layer": 0,
+    "x": 1,
+    "y": 1,
+    "original": true,
+    "source_art": "sprites/opal_country_town_v6/grass_tree.png"
+  }
+]
