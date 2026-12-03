@@ -7,7 +7,7 @@ Original PNG SHA-256: 9720701ded5312de032aa740e47734bd34d000407e42285f67a8530d14
 | Working role | Type | Target BST | Direction |
 |---|---|---:|---|
 | **Yulgard** (People / Keeper) | Psychic/Fighting | 580 | Black opal, wise strong humanoid guardian; knowledge, community, resilience |
-| Country / Guardian | Ground/Rock | 580 | Yamuti-inspired Diprotodon, giant wombat-like beast, red ochre and natural sandstone armour |
+| Country / Guardian | Ground/Rock | 580 | Yamuti-inspired Diprotodon megafauna, living red sandstone escarpment, opalescent eyes; visibly distinct from the planned wombat species |
 | Life / Lifegiver | Fire/Grass | 580 | Golden frill-necked lizard, iridescent solar disc frill, foliage and renewal |
 | Creation / Rainbow Serpent | Fairy/Dragon | 680 | Major cover legendary; wingless serpentine dragon with rainbow opal scales |
 | Voyager | Water/Psychic | 600 | Sole mythical; celestial manta ray, blue/green/black/white palette, stars and safe passage |
@@ -17,7 +17,7 @@ The trio's black/red/yellow palettes and People/Country/Life themes take inspira
 
 ## Refinement notes
 - Yulgard (People): approved black-opal superhero design direction, regal, wise and powerful nonhuman humanoid; three swept-back crest blades, gold eyes, opal shoulder/forearm armour, and chest diamond. No racial caricature, generic ceremonial costume or sacred imagery.
-- Country: push the wombat/Diprotodon muzzle; natural layered red rock armour, formidable digging claws; no steel typing or metal armour.
+- Country: distinct prehistoric Diprotodon megafauna rather than a modern wombat; tall pillar legs, elongated muzzle, paired incisors, stepped red sandstone ridges and continuous curved sedimentary strata. Opalescent eyes and a subtle flank seam provide the gem accent. No steel typing or metal armour.
 - Life: retain the iridescent circular golden frill shining like the sun, Fire/Grass; clear leaf and fire cues.
 - Rainbow Serpent: retain wingless coil and full spectrum, explore more ancient imposing head.
 - Voyager: retain manta ray silhouette and starry blue/green fins.
@@ -31,6 +31,11 @@ The trio's black/red/yellow palettes and People/Country/Life themes take inspira
 - Source for *yulga*: [Townsville City Council — Ngulu Marga Yulga Uriny Games Trail](https://www.townsville.qld.gov.au/facilities-and-recreation/parks-beaches-and-community-venues/riverway/ngulu-marga-yulga-uriny-games-trail).
 - [V4 battle and icon assets](../assets/sprites/legendary/people/hns_v4/): technical validation passed; final artistic approval outstanding.
 - [V5.1 follower assets](../assets/sprites/legendary/people/hns_v5_1_follower/): latest walking revision with corrected south-facing eye pixels. V5 received positive owner feedback; eye correction applied. ROM/emulator integration not tested. Preserve all earlier versions.
+
+## Country concept refinement (2026-12-03)
+- [Country refined V1 concept art](../assets/concept-art/Opal_Country_Refined_v1.png), original 1536 × 1024 RGB design generated as a new creature concept. SHA-256: `756e7c367d2977c3d0e461424b7c2d897f9883c315cf2575d69c5b23a817d20f`.
+- Design direction: Ground/Rock, target 580 BST. Monumental quadruped with tall legs, elongated head, paired incisors, a stepped red sandstone escarpment along the shoulder/back, flowing red ochre strata and opal eyes. The silhouette is intended to remain distinct from the planned wombat species. Art is a first refinement candidate, pending owner approval; not a native GBA sprite.
+- Suggested fictional behaviour: stoic, ancient guardian whose footsteps can raise rock ridges. Name and battle mechanics unfinished. Cultural consultation remains outstanding.
 
 ## Cultural context
 The fictional game lore is not a claim about real Aboriginal or Torres Strait Islander traditions. The specific Yamuti story belongs to Adnyamathanha people; the possible Diprotodon connection is not established fact. Rainbow Serpent traditions differ across nations. Seek appropriate cultural consultation and permissions before using specific names, sacred stories, symbols or imagery in production. The Aboriginal and Torres Strait Islander flags are distinct.
