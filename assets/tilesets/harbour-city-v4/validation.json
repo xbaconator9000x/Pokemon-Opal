@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "hns_ref": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "banks": {
+    "opal_harbour_city_v4": {
+      "metatiles": 284,
+      "sprite_cells_roundtrip": 139,
+      "terrain_words_identical": 145,
+      "protected_graphics_patterns_identical": 55,
+      "raw_patterns_referenced": 384,
+      "raw_patterns_free": 0,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true,
+      "exclusive_sprite_palette_changes": []
+    },
+    "opal_harbour_bridge_v4": {
+      "metatiles": 311,
+      "sprite_cells_roundtrip": 166,
+      "terrain_words_identical": 145,
+      "protected_graphics_patterns_identical": 55,
+      "raw_patterns_referenced": 281,
+      "raw_patterns_free": 103,
+      "gbagfx_bytes_matched": 12288,
+      "gbagfx_palettes_matched": 13,
+      "terrain_mask_tables_identical": true,
+      "exclusive_sprite_palette_changes": []
+    }
+  },
+  "actual_pinned_gbagfx": true,
+  "installer_on_pinned_fixture": "dry run + apply + idempotent repeat PASS",
+  "repack_byte_identical": true,
+  "rom_or_emulator_test": false
+}

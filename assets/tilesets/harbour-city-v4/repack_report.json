@@ -1,0 +1,18 @@
+{
+  "opal_harbour_bridge_v4": {
+    "metatiles": 311,
+    "sprite_metatiles": 166,
+    "non_sprite_metatiles_unchanged": 145,
+    "protected_raw_patterns_unchanged": 55,
+    "referenced_secondary_raw_patterns": 281,
+    "exclusive_sprite_palettes_changed": []
+  },
+  "opal_harbour_city_v4": {
+    "metatiles": 284,
+    "sprite_metatiles": 139,
+    "non_sprite_metatiles_unchanged": 145,
+    "protected_raw_patterns_unchanged": 55,
+    "referenced_secondary_raw_patterns": 384,
+    "exclusive_sprite_palettes_changed": []
+  }
+}
