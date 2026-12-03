@@ -1,0 +1,172 @@
+{
+  "source": "H&S 2.0.6 pinned primary and native converter; V3 archive compared byte-wise",
+  "all_terrain_preserved": true,
+  "banks": [
+    {
+      "bank": "opal_bushland_v4",
+      "metatiles": 142,
+      "changed_assets": [
+        "ghost_gum",
+        "river_red_gum"
+      ],
+      "unchanged_metatiles": 127,
+      "used_raw_tile_patterns": 89,
+      "all_metatile_ids_preserved": true,
+      "non_target_words_tiles_palettes_identical": true,
+      "unchanged_sprites_identical": true,
+      "attributes_identical": true,
+      "autotile_data_identical": true,
+      "native_converter_verified": true,
+      "4bpp_payload_bytes": 12288
+    },
+    {
+      "bank": "opal_country_town_v4",
+      "metatiles": 79,
+      "changed_assets": [
+        "ghost_gum",
+        "queenslander"
+      ],
+      "unchanged_metatiles": 57,
+      "used_raw_tile_patterns": 123,
+      "all_metatile_ids_preserved": true,
+      "non_target_words_tiles_palettes_identical": true,
+      "unchanged_sprites_identical": true,
+      "attributes_identical": true,
+      "autotile_data_identical": true,
+      "native_converter_verified": true,
+      "4bpp_payload_bytes": 12288
+    },
+    {
+      "bank": "opal_red_centre_v4",
+      "metatiles": 159,
+      "changed_assets": [
+        "outback_gum"
+      ],
+      "unchanged_metatiles": 153,
+      "used_raw_tile_patterns": 41,
+      "all_metatile_ids_preserved": true,
+      "non_target_words_tiles_palettes_identical": true,
+      "unchanged_sprites_identical": true,
+      "attributes_identical": true,
+      "autotile_data_identical": true,
+      "native_converter_verified": true,
+      "4bpp_payload_bytes": 12288
+    },
+    {
+      "bank": "opal_tropical_coast_v4",
+      "metatiles": 150,
+      "changed_assets": [],
+      "unchanged_metatiles": 150,
+      "used_raw_tile_patterns": 28,
+      "all_metatile_ids_preserved": true,
+      "non_target_words_tiles_palettes_identical": true,
+      "unchanged_sprites_identical": true,
+      "attributes_identical": true,
+      "autotile_data_identical": true,
+      "native_converter_verified": true,
+      "4bpp_payload_bytes": 12288
+    }
+  ],
+  "geometry": {
+    "opal_bushland_v4/ghost_gum": {
+      "native_canvas": [
+        32,
+        48
+      ],
+      "visible_bbox": [
+        1,
+        4,
+        31,
+        47
+      ],
+      "V4_shadow_width_and_pixels": {
+        "width": 21,
+        "pixels": 130
+      },
+      "V3_shadow_width_and_pixels": {
+        "width": 15,
+        "pixels": 38
+      }
+    },
+    "opal_bushland_v4/river_red_gum": {
+      "native_canvas": [
+        48,
+        48
+      ],
+      "visible_bbox": [
+        1,
+        4,
+        47,
+        47
+      ],
+      "V4_shadow_width_and_pixels": {
+        "width": 28,
+        "pixels": 188
+      },
+      "V3_shadow_width_and_pixels": {
+        "width": 15,
+        "pixels": 29
+      }
+    },
+    "opal_country_town_v4/ghost_gum": {
+      "native_canvas": [
+        32,
+        48
+      ],
+      "visible_bbox": [
+        1,
+        4,
+        31,
+        47
+      ],
+      "V4_shadow_width_and_pixels": {
+        "width": 21,
+        "pixels": 130
+      },
+      "V3_shadow_width_and_pixels": "regional palette differs"
+    },
+    "queenslander": {
+      "native_canvas": [
+        64,
+        64
+      ],
+      "door_frame_bbox_xywh": [
+        32,
+        35,
+        16,
+        16
+      ],
+      "door_panel_bbox_xywh": [
+        33,
+        36,
+        14,
+        14
+      ],
+      "entrance_column_zero_based": 2,
+      "stairs_ground_metatile_xy": [
+        2,
+        3
+      ],
+      "roof_sampled_depth_px": 33,
+      "warp_configured": false
+    },
+    "opal_red_centre_v4/outback_gum": {
+      "native_canvas": [
+        32,
+        48
+      ],
+      "visible_bbox": [
+        1,
+        4,
+        31,
+        47
+      ],
+      "V4_shadow_width_and_pixels": {
+        "width": 21,
+        "pixels": 130
+      },
+      "V3_shadow_width_and_pixels": "regional palette differs"
+    }
+  },
+  "emulator_tested": false
+}
