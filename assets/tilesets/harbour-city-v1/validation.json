@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "hns_ref": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "raw_tile_patterns": 384,
+  "raw_tile_capacity": 384,
+  "metatiles": 290,
+  "metatile_capacity": 384,
+  "secondary_palette_slots": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "png_size": [
+    128,
+    192
+  ],
+  "png_bit_depth": 4,
+  "native_gbagfx_bytes": 12288,
+  "native_gbagfx_equal_to_independent_encoder": true,
+  "bgr555_palettes_validated": 13,
+  "source_sprite_metatile_roundtrips": 145,
+  "terrain_masks": {
+    "quay": 47,
+    "promenade": 47,
+    "pier": 47
+  },
+  "fully_unique_masks": true,
+  "checked_two_contiguous_16px_bridge_walk_rows": true,
+  "hall_entrance_aligned_16px": true,
+  "sample_map_width": 34,
+  "sample_map_height": 23,
+  "sample_map_binary_roundtrip": true,
+  "graphics_sha256": "07331d4056968c767efd0094719b1479ed5dcf8b0ca115ab40978ce70b74721b",
+  "metatiles_sha256": "0460e99632bbd87d4ca6ba1dca3258f2e04e2ccea5092b830da57c599901577c",
+  "attributes_sha256": "cf4006f1435686820116d3b0cadf4a5171a35d74997dd8a37d0ef591db88088a",
+  "installer_dry_run_and_idempotent_apply_on_pinned_source_headers": true,
+  "emulator_tested": false,
+  "rom_build_tested": false
+}
