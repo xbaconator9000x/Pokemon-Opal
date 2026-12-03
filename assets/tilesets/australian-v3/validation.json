@@ -1,0 +1,79 @@
+{
+  "source": "H&S 2.0.6 pinned primary; exact V2 archive recovered",
+  "all_terrain_mask_tables_preserved": true,
+  "banks": [
+    {
+      "bank": "opal_bushland_v3",
+      "metatiles": 142,
+      "used_raw_patterns": 83,
+      "changed_assets": [
+        "ghost_gum",
+        "river_red_gum",
+        "grass_tree",
+        "native_tussock",
+        "golden_wattle",
+        "bottlebrush"
+      ],
+      "unchanged_native_metatiles": 117,
+      "metatile_ids_preserved": true,
+      "attributes_preserved": true,
+      "autotile_data_preserved": true,
+      "png_4bpp": true,
+      "packed_bytes": 12288,
+      "native_converter": false
+    },
+    {
+      "bank": "opal_country_town_v3",
+      "metatiles": 79,
+      "used_raw_patterns": 112,
+      "changed_assets": [
+        "queenslander",
+        "rainwater_tank",
+        "ghost_gum",
+        "wattle",
+        "grass_tree"
+      ],
+      "unchanged_native_metatiles": 47,
+      "metatile_ids_preserved": true,
+      "attributes_preserved": true,
+      "autotile_data_preserved": true,
+      "png_4bpp": true,
+      "packed_bytes": 12288,
+      "native_converter": false
+    },
+    {
+      "bank": "opal_red_centre_v3",
+      "metatiles": 159,
+      "used_raw_patterns": 38,
+      "changed_assets": [
+        "dry_grass_tree",
+        "spinifex",
+        "outback_gum"
+      ],
+      "unchanged_native_metatiles": 148,
+      "metatile_ids_preserved": true,
+      "attributes_preserved": true,
+      "autotile_data_preserved": true,
+      "png_4bpp": true,
+      "packed_bytes": 12288,
+      "native_converter": false
+    },
+    {
+      "bank": "opal_tropical_coast_v3",
+      "metatiles": 150,
+      "used_raw_patterns": 28,
+      "changed_assets": [
+        "pandanus",
+        "coastal_grass"
+      ],
+      "unchanged_native_metatiles": 145,
+      "metatile_ids_preserved": true,
+      "attributes_preserved": true,
+      "autotile_data_preserved": true,
+      "png_4bpp": true,
+      "packed_bytes": 12288,
+      "native_converter": false
+    }
+  ],
+  "native_converter": "not run in this revision; independently verified 4-bit PNG and GBA packing format"
+}
