@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "hns_source_commit": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "layout": "non-RRPM HNS",
+  "indexed_pngs_verified": 26,
+  "normal_shiny_index_identity": true,
+  "party_icon_palette_index": 0,
+  "party_icon_shared_normal_shiny": true,
+  "follower_frame_order": [
+    "south0",
+    "south1",
+    "north0",
+    "north1",
+    "west0",
+    "west1"
+  ],
+  "follower_ground_row": 62,
+  "oversized_follower_canvas": [
+    64,
+    64
+  ],
+  "follower_sheet_size": [
+    384,
+    64
+  ],
+  "follower_visible_bounds": [
+    [
+      40,
+      40
+    ],
+    [
+      40,
+      40
+    ],
+    [
+      37,
+      41
+    ],
+    [
+      37,
+      41
+    ],
+    [
+      44,
+      39
+    ],
+    [
+      44,
+      39
+    ]
+  ],
+  "follower_bounds": [
+    [
+      13,
+      23,
+      53,
+      63
+    ],
+    [
+      13,
+      23,
+      53,
+      63
+    ],
+    [
+      14,
+      22,
+      51,
+      63
+    ],
+    [
+      14,
+      22,
+      51,
+      63
+    ],
+    [
+      10,
+      24,
+      54,
+      63
+    ],
+    [
+      10,
+      24,
+      54,
+      63
+    ]
+  ],
+  "raw_graphics_checks": [
+    {
+      "asset": "front.4bpp",
+      "bytes": 2048,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "front_2.4bpp",
+      "bytes": 2048,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "anim_front.4bpp",
+      "bytes": 4096,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "back.4bpp",
+      "bytes": 2048,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "overworld.4bpp",
+      "bytes": 12288,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "icon.4bpp",
+      "bytes": 1024,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "footprint.1bpp",
+      "bytes": 32,
+      "upstream_core_equal": true
+    }
+  ],
+  "palette_checks": [
+    "normal",
+    "shiny",
+    "overworld_normal",
+    "overworld_shiny",
+    "icon_palette_0"
+  ],
+  "actual_upstream_gbagfx_core_byte_comparison": true,
+  "full_png_cli_tested": false,
+  "rom_build_tested": false,
+  "emulator_tested": false
+}
