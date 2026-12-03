@@ -7,13 +7,13 @@ Original PNG SHA-256: 9720701ded5312de032aa740e47734bd34d000407e42285f67a8530d14
 | Working role | Type | Target BST | Direction |
 |---|---|---:|---|
 | **Yulgard** (People / Keeper) | Psychic/Fighting | 580 | Black opal, wise strong humanoid guardian; knowledge, community, resilience |
-| Country / Guardian | Ground/Rock | 580 | Yamuti-inspired Diprotodon megafauna, living red sandstone escarpment, opalescent eyes; visibly distinct from the planned wombat species |
+| **Yartamuti** (Country / Guardian) | Ground/Rock | 580 | Yamuti-inspired Diprotodon megafauna, living red sandstone escarpment, opalescent eyes; visibly distinct from the planned wombat species |
 | Life / Lifegiver | Fire/Grass | 580 | Golden frill-necked lizard, iridescent solar disc frill, foliage and renewal |
 | Creation / Rainbow Serpent | Fairy/Dragon | 680 | Major cover legendary; wingless serpentine dragon with rainbow opal scales |
 | Voyager | Water/Psychic | 600 | Sole mythical; celestial manta ray, blue/green/black/white palette, stars and safe passage |
 | Opalith (working name) | Rock/Psychic | 650 | Postgame legendary, living opal prism with floating mineral fragments |
 
-The trio's black/red/yellow palettes and People/Country/Life themes take inspiration from the Aboriginal flag. Gathering all three unlocks the Rainbow Serpent encounter. Voyager has an independent northern archipelago quest inspired by navigation and Torres Strait Islander flag symbolism. Opalith is a living geological phenomenon: in original fictional lore, energy from the serpent crystallised over time into conscious opal. Yulgard is the owner-selected development name; the other working names remain subject to development. Cultural consultation for language-derived naming remains outstanding.
+The trio's black/red/yellow palettes and People/Country/Life themes take inspiration from the Aboriginal flag. Gathering all three unlocks the Rainbow Serpent encounter. Voyager has an independent northern archipelago quest inspired by navigation and Torres Strait Islander flag symbolism. Opalith is a living geological phenomenon: in original fictional lore, energy from the serpent crystallised over time into conscious opal. Yulgard and Yartamuti are owner-selected development names; the other working names remain subject to development. Cultural consultation for language-derived naming remains outstanding.
 
 ## Refinement notes
 - Yulgard (People): approved black-opal superhero design direction, regal, wise and powerful nonhuman humanoid; three swept-back crest blades, gold eyes, opal shoulder/forearm armour, and chest diamond. No racial caricature, generic ceremonial costume or sacred imagery.
@@ -34,8 +34,14 @@ The trio's black/red/yellow palettes and People/Country/Life themes take inspira
 
 ## Country concept refinement (2026-12-03)
 - [Country refined V1 concept art](../assets/concept-art/Opal_Country_Refined_v1.png), original 1536 × 1024 RGB design generated as a new creature concept. SHA-256: `756e7c367d2977c3d0e461424b7c2d897f9883c315cf2575d69c5b23a817d20f`.
-- Design direction: Ground/Rock, target 580 BST. Monumental quadruped with tall legs, elongated head, paired incisors, a stepped red sandstone escarpment along the shoulder/back, flowing red ochre strata and opal eyes. The silhouette is intended to remain distinct from the planned wombat species. Art is a first refinement candidate, pending owner approval; not a native GBA sprite.
-- Suggested fictional behaviour: stoic, ancient guardian whose footsteps can raise rock ridges. Name and battle mechanics unfinished. Cultural consultation remains outstanding.
+- Design direction: Ground/Rock, target 580 BST. Monumental quadruped with tall legs, elongated head, paired incisors, a stepped red sandstone escarpment along the shoulder/back, flowing red ochre strata and opal eyes. The silhouette is intended to remain distinct from the planned wombat species. Owner approved this concept direction for native art development; this concept illustration itself is not a native GBA sprite.
+- Suggested fictional behaviour: stoic, ancient guardian whose footsteps can raise rock ridges. Battle mechanics unfinished. Cultural consultation remains outstanding.
+
+## Yartamuti naming and asset status (2026-12-03)
+- **Yartamuti**, owner-selected development name, coined from Adnyamathanha *yarta* (land/Country) and Yamuti (the cultural being informing the design). This is an invented name, not a translation. Consultation with appropriate custodians and permissions remain outstanding.
+- [Adnyamathanha language lesson](https://portal.mobilelanguageteam.com.au/lessons/adnyamathanha-lesson-5/) and [Australian Museum: Yamuti, by Jacinta Koolmatrie](https://australian.museum/learn/first-nations/yamuti/).
+- [Native H&S art V1](../assets/sprites/legendary/country/hns_v1/): complete battle, shiny reference, icon, footprint and follower art candidate; 26 PNGs, seven tiled graphics and five palettes validated. Native C conversion core output matched byte-for-byte, full PNG CLI and ROM/emulator tests not performed. Shiny slate-blue with warm opal eyes is proposed, not yet approved. Artistic approval pending.
+- [Full downloadable archive](../assets/archives/Opal_Yartamuti_HNS_v1.zip), [preview](../assets/sprites/legendary/country/hns_v1/previews/Yartamuti_HNS_v1.png), [walking GIF](../assets/sprites/legendary/country/hns_v1/previews/Yartamuti_Walking_v1.gif).
 
 ## Cultural context
 The fictional game lore is not a claim about real Aboriginal or Torres Strait Islander traditions. The specific Yamuti story belongs to Adnyamathanha people; the possible Diprotodon connection is not established fact. Rainbow Serpent traditions differ across nations. Seek appropriate cultural consultation and permissions before using specific names, sacred stories, symbols or imagery in production. The Aboriginal and Torres Strait Islander flags are distinct.

@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "hns_source_commit": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "layout": "non-RRPM HNS",
+  "indexed_pngs_verified": 26,
+  "normal_shiny_index_identity": true,
+  "party_icon_palette_index": 0,
+  "party_icon_shared_normal_shiny": true,
+  "follower_frame_order": [
+    "south0",
+    "south1",
+    "north0",
+    "north1",
+    "west0",
+    "west1"
+  ],
+  "follower_ground_row": 29,
+  "follower_bounds": [
+    [
+      3,
+      3,
+      30,
+      30
+    ],
+    [
+      3,
+      3,
+      30,
+      30
+    ],
+    [
+      4,
+      2,
+      29,
+      30
+    ],
+    [
+      4,
+      2,
+      29,
+      30
+    ],
+    [
+      1,
+      4,
+      31,
+      30
+    ],
+    [
+      1,
+      4,
+      31,
+      30
+    ]
+  ],
+  "raw_graphics_checks": [
+    {
+      "asset": "front.4bpp",
+      "bytes": 2048,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "front_2.4bpp",
+      "bytes": 2048,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "anim_front.4bpp",
+      "bytes": 4096,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "back.4bpp",
+      "bytes": 2048,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "overworld.4bpp",
+      "bytes": 3072,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "icon.4bpp",
+      "bytes": 1024,
+      "upstream_core_equal": true
+    },
+    {
+      "asset": "footprint.1bpp",
+      "bytes": 32,
+      "upstream_core_equal": true
+    }
+  ],
+  "palette_checks": [
+    "normal",
+    "shiny",
+    "overworld_normal",
+    "overworld_shiny",
+    "icon_palette_0"
+  ],
+  "actual_upstream_gbagfx_core_byte_comparison": true,
+  "full_png_cli_tested": false,
+  "rom_build_tested": false,
+  "emulator_tested": false
+}
