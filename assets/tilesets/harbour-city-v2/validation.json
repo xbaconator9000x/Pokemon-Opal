@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "hns_ref": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "banks": {
+    "opal_harbour_city_v2": {
+      "metatiles": 290,
+      "sprite_metatiles_validated": 145,
+      "non_sprite_metatile_words_unchanged": 145,
+      "protected_raw_patterns_identical": 55,
+      "referenced_secondary_patterns": 332,
+      "secondary_pattern_capacity": 384,
+      "terrain_masks": 141,
+      "palette_indices_changed": {
+        "7": [
+          10,
+          11
+        ],
+        "8": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "9": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "10": [
+          6,
+          9
+        ],
+        "11": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "12": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "native_gbagfx_4bpp_bytes": 12288,
+      "native_palette_conversions_matched": 13,
+      "gbagfx_byte_equal_to_independent_pack": true,
+      "all_metatile_ids_attributes_and_autotile_mappings_unchanged": true
+    }
+  },
+  "detail_metrics": {
+    "opal_harbour_city_v2/sail_hall.png": {
+      "before": {
+        "opaque_colors": 14,
+        "internal_color_transition_percent": 43.7
+      },
+      "after": {
+        "opaque_colors": 12,
+        "internal_color_transition_percent": 23.1
+      },
+      "native_size": [
+        128,
+        96
+      ]
+    },
+    "opal_harbour_city_v2/harbour_footbridge.png": {
+      "before": {
+        "opaque_colors": 13,
+        "internal_color_transition_percent": 35.9
+      },
+      "after": {
+        "opaque_colors": 11,
+        "internal_color_transition_percent": 21.1
+      },
+      "native_size": [
+        192,
+        112
+      ]
+    },
+    "opal_harbour_city_v2/bridge_approach.png": {
+      "before": {
+        "opaque_colors": 8,
+        "internal_color_transition_percent": 30.8
+      },
+      "after": {
+        "opaque_colors": 5,
+        "internal_color_transition_percent": 19.8
+      },
+      "native_size": [
+        16,
+        64
+      ]
+    },
+    "opal_harbour_city_v2/harbour_ferry.png": {
+      "before": {
+        "opaque_colors": 15,
+        "internal_color_transition_percent": 40.0
+      },
+      "after": {
+        "opaque_colors": 10,
+        "internal_color_transition_percent": 26.1
+      },
+      "native_size": [
+        48,
+        64
+      ]
+    },
+    "opal_harbour_city_v2/heritage_lamp.png": {
+      "before": {
+        "opaque_colors": 10,
+        "internal_color_transition_percent": 54.7
+      },
+      "after": {
+        "opaque_colors": 5,
+        "internal_color_transition_percent": 49.5
+      },
+      "native_size": [
+        16,
+        32
+      ]
+    },
+    "opal_harbour_city_v2/timber_bollard.png": {
+      "before": {
+        "opaque_colors": 8,
+        "internal_color_transition_percent": 50.7
+      },
+      "after": {
+        "opaque_colors": 4,
+        "internal_color_transition_percent": 45.7
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    "opal_harbour_city_v2/sandstone_bollard.png": {
+      "before": {
+        "opaque_colors": 7,
+        "internal_color_transition_percent": 48.8
+      },
+      "after": {
+        "opaque_colors": 4,
+        "internal_color_transition_percent": 44.4
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    "opal_harbour_city_v2/lifering.png": {
+      "before": {
+        "opaque_colors": 12,
+        "internal_color_transition_percent": 64.7
+      },
+      "after": {
+        "opaque_colors": 7,
+        "internal_color_transition_percent": 59.3
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    "opal_harbour_city_v2/bath_ladder.png": {
+      "before": {
+        "opaque_colors": 3,
+        "internal_color_transition_percent": 41.9
+      },
+      "after": {
+        "opaque_colors": 3,
+        "internal_color_transition_percent": 41.9
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    }
+  },
+  "layouts_unchanged": 2,
+  "installer_verified": true,
+  "rom_build_tested": false,
+  "emulator_tested": false
+}

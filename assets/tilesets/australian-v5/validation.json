@@ -1,0 +1,329 @@
+{
+  "status": "PASS",
+  "hns_ref": "167aa6d537b109bb229c231ddce4616974c4da71",
+  "banks": {
+    "opal_bushland_v5": {
+      "metatiles": 142,
+      "sprite_metatiles_validated": 25,
+      "non_sprite_metatile_words_unchanged": 117,
+      "protected_raw_patterns_identical": 0,
+      "referenced_secondary_patterns": 88,
+      "secondary_pattern_capacity": 384,
+      "terrain_masks": 94,
+      "palette_indices_changed": {},
+      "native_gbagfx_4bpp_bytes": 12288,
+      "native_palette_conversions_matched": 13,
+      "gbagfx_byte_equal_to_independent_pack": true,
+      "all_metatile_ids_attributes_and_autotile_mappings_unchanged": true
+    },
+    "opal_country_town_v5": {
+      "metatiles": 79,
+      "sprite_metatiles_validated": 32,
+      "non_sprite_metatile_words_unchanged": 47,
+      "protected_raw_patterns_identical": 0,
+      "referenced_secondary_patterns": 109,
+      "secondary_pattern_capacity": 384,
+      "terrain_masks": 47,
+      "palette_indices_changed": {
+        "7": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "8": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "native_gbagfx_4bpp_bytes": 12288,
+      "native_palette_conversions_matched": 13,
+      "gbagfx_byte_equal_to_independent_pack": true,
+      "all_metatile_ids_attributes_and_autotile_mappings_unchanged": true
+    },
+    "opal_red_centre_v5": {
+      "metatiles": 159,
+      "sprite_metatiles_validated": 11,
+      "non_sprite_metatile_words_unchanged": 148,
+      "protected_raw_patterns_identical": 0,
+      "referenced_secondary_patterns": 41,
+      "secondary_pattern_capacity": 384,
+      "terrain_masks": 47,
+      "palette_indices_changed": {},
+      "native_gbagfx_4bpp_bytes": 12288,
+      "native_palette_conversions_matched": 13,
+      "gbagfx_byte_equal_to_independent_pack": true,
+      "all_metatile_ids_attributes_and_autotile_mappings_unchanged": true
+    },
+    "opal_tropical_coast_v5": {
+      "metatiles": 150,
+      "sprite_metatiles_validated": 5,
+      "non_sprite_metatile_words_unchanged": 145,
+      "protected_raw_patterns_identical": 8,
+      "referenced_secondary_patterns": 28,
+      "secondary_pattern_capacity": 384,
+      "terrain_masks": 141,
+      "palette_indices_changed": {},
+      "native_gbagfx_4bpp_bytes": 12288,
+      "native_palette_conversions_matched": 13,
+      "gbagfx_byte_equal_to_independent_pack": true,
+      "all_metatile_ids_attributes_and_autotile_mappings_unchanged": true
+    }
+  },
+  "detail_metrics": {
+    "opal_bushland_v5/ghost_gum.png": {
+      "before": {
+        "opaque_colors": 11,
+        "internal_color_transition_percent": 34.1
+      },
+      "after": {
+        "opaque_colors": 9,
+        "internal_color_transition_percent": 28.7
+      },
+      "native_size": [
+        32,
+        48
+      ]
+    },
+    "opal_bushland_v5/river_red_gum.png": {
+      "before": {
+        "opaque_colors": 11,
+        "internal_color_transition_percent": 35.1
+      },
+      "after": {
+        "opaque_colors": 9,
+        "internal_color_transition_percent": 28.8
+      },
+      "native_size": [
+        48,
+        48
+      ]
+    },
+    "opal_bushland_v5/golden_wattle.png": {
+      "before": {
+        "opaque_colors": 13,
+        "internal_color_transition_percent": 75.5
+      },
+      "after": {
+        "opaque_colors": 7,
+        "internal_color_transition_percent": 39.7
+      },
+      "native_size": [
+        32,
+        32
+      ]
+    },
+    "opal_bushland_v5/grass_tree.png": {
+      "before": {
+        "opaque_colors": 8,
+        "internal_color_transition_percent": 41.2
+      },
+      "after": {
+        "opaque_colors": 8,
+        "internal_color_transition_percent": 25.2
+      },
+      "native_size": [
+        32,
+        32
+      ]
+    },
+    "opal_bushland_v5/native_tussock.png": {
+      "before": {
+        "opaque_colors": 6,
+        "internal_color_transition_percent": 44.8
+      },
+      "after": {
+        "opaque_colors": 6,
+        "internal_color_transition_percent": 27.8
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    "opal_bushland_v5/bottlebrush.png": {
+      "before": {
+        "opaque_colors": 15,
+        "internal_color_transition_percent": 71.3
+      },
+      "after": {
+        "opaque_colors": 9,
+        "internal_color_transition_percent": 48.8
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    "opal_country_town_v5/queenslander.png": {
+      "before": {
+        "opaque_colors": 15,
+        "internal_color_transition_percent": 55.4
+      },
+      "after": {
+        "opaque_colors": 13,
+        "internal_color_transition_percent": 20.7
+      },
+      "native_size": [
+        64,
+        64
+      ]
+    },
+    "opal_country_town_v5/rainwater_tank.png": {
+      "before": {
+        "opaque_colors": 15,
+        "internal_color_transition_percent": 72.4
+      },
+      "after": {
+        "opaque_colors": 4,
+        "internal_color_transition_percent": 29.2
+      },
+      "native_size": [
+        16,
+        32
+      ]
+    },
+    "opal_country_town_v5/wattle.png": {
+      "before": {
+        "opaque_colors": 13,
+        "internal_color_transition_percent": 75.5
+      },
+      "after": {
+        "opaque_colors": 7,
+        "internal_color_transition_percent": 39.7
+      },
+      "native_size": [
+        32,
+        32
+      ]
+    },
+    "opal_country_town_v5/ghost_gum.png": {
+      "before": {
+        "opaque_colors": 11,
+        "internal_color_transition_percent": 35.2
+      },
+      "after": {
+        "opaque_colors": 9,
+        "internal_color_transition_percent": 31.0
+      },
+      "native_size": [
+        32,
+        48
+      ]
+    },
+    "opal_country_town_v5/grass_tree.png": {
+      "before": {
+        "opaque_colors": 15,
+        "internal_color_transition_percent": 73.5
+      },
+      "after": {
+        "opaque_colors": 10,
+        "internal_color_transition_percent": 41.4
+      },
+      "native_size": [
+        32,
+        32
+      ]
+    },
+    "opal_red_centre_v5/spinifex.png": {
+      "before": {
+        "opaque_colors": 13,
+        "internal_color_transition_percent": 77.3
+      },
+      "after": {
+        "opaque_colors": 5,
+        "internal_color_transition_percent": 35.0
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    },
+    "opal_red_centre_v5/dry_grass_tree.png": {
+      "before": {
+        "opaque_colors": 15,
+        "internal_color_transition_percent": 71.8
+      },
+      "after": {
+        "opaque_colors": 7,
+        "internal_color_transition_percent": 39.7
+      },
+      "native_size": [
+        32,
+        32
+      ]
+    },
+    "opal_red_centre_v5/outback_gum.png": {
+      "before": {
+        "opaque_colors": 11,
+        "internal_color_transition_percent": 35.2
+      },
+      "after": {
+        "opaque_colors": 9,
+        "internal_color_transition_percent": 31.0
+      },
+      "native_size": [
+        32,
+        48
+      ]
+    },
+    "opal_tropical_coast_v5/pandanus.png": {
+      "before": {
+        "opaque_colors": 14,
+        "internal_color_transition_percent": 76.5
+      },
+      "after": {
+        "opaque_colors": 9,
+        "internal_color_transition_percent": 46.6
+      },
+      "native_size": [
+        32,
+        32
+      ]
+    },
+    "opal_tropical_coast_v5/coastal_grass.png": {
+      "before": {
+        "opaque_colors": 13,
+        "internal_color_transition_percent": 79.8
+      },
+      "after": {
+        "opaque_colors": 7,
+        "internal_color_transition_percent": 43.3
+      },
+      "native_size": [
+        16,
+        16
+      ]
+    }
+  },
+  "layouts_unchanged": 4,
+  "installer_verified": true,
+  "rom_build_tested": false,
+  "emulator_tested": false
+}

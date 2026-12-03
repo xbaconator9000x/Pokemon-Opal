@@ -1,0 +1,15 @@
+{
+  "opal_harbour_city_v2": {
+    "metatiles": 290,
+    "sprite_metatiles": 145,
+    "non_sprite_metatiles_unchanged": 145,
+    "protected_raw_patterns_unchanged": 55,
+    "referenced_secondary_raw_patterns": 332,
+    "exclusive_sprite_palettes_changed": [
+      8,
+      9,
+      11,
+      12
+    ]
+  }
+}
