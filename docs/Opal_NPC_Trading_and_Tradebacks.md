@@ -9,17 +9,24 @@ Make NPC trades flexible, reversible and useful for single-player trade evolutio
 
 ## Initial trade
 
-- Each participating NPC offers a specific individual Pokémon. The player may select an eligible Pokémon rather than being restricted to one requested species.
-- Compare the offered and requested species/form's current base stat total (BST), using Opal's own species data, before either Pokémon evolves.
+- Each participating NPC offers a specific individual Pokémon. Each trader also has a preferred requested species (optionally form-specific). The player may fulfill that traditional species request or offer an eligible alternative.
+- Always present the traditional preferred-species request first. If the player accepts, allow selection of a matching individual, waiving BST regardless of the disparity; normal safety and progression restrictions still apply. If the player declines or has no eligible preferred Pokémon, offer the alternative trade menu.
+- For alternative offers only, compare the NPC's offered Pokémon and player's selected species/form's current base stat total (BST), using Opal's own species data, before either Pokémon evolves. A preferred-species match remains eligible even if selected through the alternative menu.
 - Accept equal or higher BST, and allow a configurable tolerance below the NPC's offered BST. Proposed starting tolerance: 10% (minimum accepted BST = ceiling(0.90 × offered BST)); playtest before locking this value.
 - Example: an NPC offering Alakazam should refuse a Pidgey but accept a Gengar. A low-BST trader offering Spearow should accept a Kadabra or Graveler.
 - Level, IVs, EVs and held items do not contribute to BST. Check separate progression restrictions for special offers; eggs and plot-protected Pokémon are not ordinary trade candidates. Ensure obtainable early-game offers cannot undermine progression.
 - Preview the exact Pokémon and ask for confirmation before the exchange. A rejected or cancelled selection consumes nothing.
 
 Example dialogue:
-> I've got a Spearow! Got anything you'd like to trade for it?
->
+> I'm looking for a Farfetch'd! Wanna trade one for my Dragonite?
+
+If the player declines or cannot provide the requested species:
+> Aww... Well, do you have anything else you wanna trade?
+
+If an alternative fails the BST check:
 > Hmm, I was hoping for something a bit stronger. Got another Pokémon?
+
+Preferred requests are deliberately allowed to be unequal in BST, rewarding exploration and specific catches. Designers should place valuable preferred trades appropriately for progression. The trader's preferred request persists after a completed tradeback.
 
 ## Tradebacks
 
@@ -59,7 +66,9 @@ Implementation: inspect the ROM base's trade-evolution eligibility and item hand
 | Spearow | Kadabra | Accepted; NPC stops Kadabra's evolution | Return Spearow, then watch original Kadabra evolve into Alakazam |
 | Spearow | Graveler | Accepted; NPC stops Graveler's evolution | Return Spearow, then watch original Graveler evolve into Golem |
 | Spearow | Scyther holding Metal Coat | Accepted; NPC stops evolution and preserves Metal Coat | Return Spearow, watch original Scyther evolve into Scizor and consume Metal Coat |
-| Alakazam | Pidgey | Refused due to BST | Not applicable |
+| Dragonite (preferred: Farfetch'd) | Farfetch'd | Accepted regardless of BST | Return the original Dragonite to recover Farfetch'd |
+| Dragonite (preferred: Farfetch'd) | Pidgey | Alternative refused due to BST | Not applicable |
+| Alakazam | Pidgey | Alternative refused due to BST | Not applicable |
 | Alakazam | Gengar | Accepted (comparable BST) | Return Alakazam, receive original Gengar |
 | Haunter | Kadabra | Accepted if current Opal BSTs meet tolerance; player receives Gengar, NPC keeps Kadabra unevolved | Return the same Gengar, watch original Kadabra evolve into Alakazam |
 
@@ -75,7 +84,8 @@ Place at least one accessible, low-BST ordinary trader before the earliest inten
 
 ## Acceptance criteria
 
-- Lower-than-threshold initial offers are rejected, while equal, higher and in-tolerance BST offers are accepted.
+- Preferred species offers bypass BST, even when dramatically weaker than the NPC's Pokémon; alternative offers below threshold are rejected, while equal, higher and in-tolerance BST alternatives are accepted.
+- Declining or being unable to fulfill the preferred request opens the alternative-offer flow without consuming or changing any Pokémon. A preferred match selected in either menu is accepted.
 - Tradebacks succeed regardless of a changed BST when the correct individual is returned.
 - NPC-side eligible evolutions are cancelled, with contextual dialogue and no item consumption; ineligible Pokémon do not trigger cancellation dialogue.
 - Player-side trade evolutions work on initial receipt and tradeback, with full evolution animation and ordinary item consumption. Consumed items are not duplicated.
