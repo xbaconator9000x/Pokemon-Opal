@@ -23,12 +23,12 @@ Example dialogue:
 
 ## Tradebacks
 
-- After a completed trade, the same NPC retains the exact Pokémon the player traded away, including any evolution caused by that trade.
+- After a completed trade, the same NPC retains the exact Pokémon the player traded away, with its current species and held item unchanged by NPC-side trade evolution.
 - When spoken to again, the NPC offers to reverse the exchange. There is no time limit. Declining leaves the tradeback available.
 - BST and initial offer eligibility checks are bypassed on a tradeback, provided the player returns the exact individual Pokémon originally received from that NPC.
 - Returning an evolved, renamed, trained or otherwise legitimately modified version of that original Pokémon is valid. A different Pokémon of the same species is not valid.
 - The NPC returns the player's original individual, not a regenerated copy, preserving its original trainer, personality, shininess, IVs, EVs, nature, nickname, moves and other persistent data, subject to normal evolution and trade effects.
-- Both directions trigger ordinary trade evolution checks, including held-item requirements and any normal item consumption. A tradeback does not undo evolution or restore consumed items.
+- Every Pokémon received by the player is processed through the normal trade evolution pipeline, including eligible held-item evolutions, regardless of whether this is an initial trade or tradeback. NPC-side evolution is deliberately cancelled; see below. A tradeback does not undo completed evolution or restore consumed items.
 - Once the exchange is reversed, the NPC may offer their now-returned Pokémon again for a new eligible trade. It is the actual returned individual, not a freshly generated duplicate.
 - Only one outstanding exchange per trader. A new initial exchange cannot overwrite the NPC's held Pokémon before its tradeback is resolved.
 - If the player releases or trades away the NPC's original Pokémon, a tradeback cannot proceed unless that exact individual is recovered. The NPC explains why; no substitute or free replacement is generated.
@@ -38,16 +38,30 @@ Example dialogue:
 
 Use the original offered species name in this flavour line or adapt it to the individual's current name/species.
 
+## NPC-side evolution cancellation
+
+When an incoming Pokémon qualifies for a trade evolution, the NPC notices and deliberately stops it before the species changes or any evolution item is consumed. Following completion of the initial exchange (or a subsequent tradeback, if applicable), play contextual dialogue:
+
+> Huh? [Pokémon name] is evolving?! 
+>
+> Nah mate, cut that out! I like ya just how you are.
+
+Use the Pokémon's nickname where appropriate, and trigger this dialogue only when a trade evolution would genuinely be eligible. The NPC retains the exact unevolved individual and its held item. This is a character-driven cancellation, not a restriction on the player's ability to evolve Pokémon.
+
+When the player receives that individual back, process its normal trade evolution immediately and show the full evolution animation. For item-based evolution, preserve the required item during NPC custody and consume it only on successful evolution on the player's side, according to the species' normal rules. Apply the same directional rule to all participating ordinary NPC trades. For simultaneous potential evolutions, finish the player's incoming evolution sequence and then present the NPC's cancellation dialogue.
+
+Implementation: inspect the ROM base's trade-evolution eligibility and item handling; evaluate NPC-side eligibility without committing species or inventory changes. Store the unevolved Pokémon record, and invoke or adapt the existing player-side trade evolution routine on receipt. Avoid temporarily evolving and reverting the NPC's Pokémon. Exact hooks depend on the chosen ROM base.
+
 ## Examples
 
 | NPC offer | Player offer | Initial exchange | Tradeback |
 |---|---|---|---|
-| Spearow | Kadabra | Accepted; Kadabra evolves into Alakazam | Return Spearow, receive original Alakazam |
-| Spearow | Graveler | Accepted; Graveler evolves into Golem | Return Spearow, receive original Golem |
-| Spearow | Scyther holding Metal Coat | Accepted; Scyther evolves into Scizor and consumes Metal Coat | Return Spearow, receive original Scizor |
+| Spearow | Kadabra | Accepted; NPC stops Kadabra's evolution | Return Spearow, then watch original Kadabra evolve into Alakazam |
+| Spearow | Graveler | Accepted; NPC stops Graveler's evolution | Return Spearow, then watch original Graveler evolve into Golem |
+| Spearow | Scyther holding Metal Coat | Accepted; NPC stops evolution and preserves Metal Coat | Return Spearow, watch original Scyther evolve into Scizor and consume Metal Coat |
 | Alakazam | Pidgey | Refused due to BST | Not applicable |
 | Alakazam | Gengar | Accepted (comparable BST) | Return Alakazam, receive original Gengar |
-| Haunter | Kadabra | Accepted if current Opal BSTs meet tolerance; both evolve | Return the same Gengar, receive original Alakazam |
+| Haunter | Kadabra | Accepted if current Opal BSTs meet tolerance; player receives Gengar, NPC keeps Kadabra unevolved | Return the same Gengar, watch original Kadabra evolve into Alakazam |
 
 ## Persistence and safeguards
 
@@ -63,7 +77,8 @@ Place at least one accessible, low-BST ordinary trader before the earliest inten
 
 - Lower-than-threshold initial offers are rejected, while equal, higher and in-tolerance BST offers are accepted.
 - Tradebacks succeed regardless of a changed BST when the correct individual is returned.
-- Trade evolutions work in both directions, including items; consumed items are not duplicated.
+- NPC-side eligible evolutions are cancelled, with contextual dialogue and no item consumption; ineligible Pokémon do not trigger cancellation dialogue.
+- Player-side trade evolutions work on initial receipt and tradeback, with full evolution animation and ordinary item consumption. Consumed items are not duplicated.
 - Wrong individuals, cancellations and interrupted exchanges do not change ownership.
 - Save/load, storage, evolution and renaming preserve tradeback eligibility.
 - A completed tradeback restores the NPC to an available state for further trades without creating duplicate Pokémon.
