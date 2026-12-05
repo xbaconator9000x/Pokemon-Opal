@@ -26,7 +26,7 @@ Open each linked image locally with nearest-neighbour scaling. The last nonzero 
 4. Build in a disposable engine checkout. Record the ROM hash, build command, emulator version, map and test slot. In an indoor room with a player, doorway and furniture, idle in each direction, walk at least two tiles, stop and restart, turn at the furniture, overlap the player, then cross and return through the door. Capture the feet, sorting, shadow, clipping and palette before/after the transition. Test grounded and airborne forms separately.
 5. Report format, visual review and emulator outcomes independently. A renderer can preview the gait. Emulator acceptance requires a capture from the candidate build. Leave unfinished checks open.
 
-## Run the kookaburra pilot
+## First-pass kookaburra pilot
 
 The [four-form candidate archive](../../drafts/sprites/kookaburra-v5/candidate.zip) contains native inputs and uncompressed converter outputs. It derives from Gondara Grass Starter V4, archive SHA-256 `98c01946c2bf4539bb708737882ac4af32048fcff6e8a3d483688cc4710165fe`. Each directory contains the still front, animated front, back, shared-palette icon, follower, shiny previews, JASC and hardware battle palettes and icon slot. Thick Fat identifies the chunky grounded final design. This pilot changes artwork only.
 
@@ -50,4 +50,32 @@ For another standard six-frame species, use the same per-form filenames and run 
 
 **Art review remains open.** At 1× the first stage reads as a compact bird with an occluded far leg. The second stage has a narrow, upright side pose and limited room for foot separation. Its west step now retains a rear toe. Snag shows a broad belly, short stance and alternating contact. Native review supports the ground shift. Inspect the stage-two perspective and Snag waddle in motion before further pixel edits. Shared-palette icons lose some leaf and petal colour separation. The small-stage back views still need an in-battle check for foreground scale.
 
-**Runtime acceptance is pending.** Local conversion, fixture staging and a synthetic indoor loop were exercised. The ROM build requires the ARM toolchain; there is no emulator capture. Run the indoor sequence above for each form, then inspect battle backs and party icons. Keep footprints open until a species registration selects one.
+**First-pass runtime status (superseded below).** Local conversion, fixture staging and a synthetic indoor loop were exercised. The ROM build requires the ARM toolchain; there is no emulator capture. Run the indoor sequence above for each form, then inspect battle backs and party icons. Keep footprints open until a species registration selects one.
+
+## Second pass and real indoor test
+
+The [second candidate](../../drafts/sprites/kookaburra-v5/indoor-r2.zip) preserves the initial archive. The only art changes since the first candidate affect the west step of stage two and Snag and its mirrored east pose. Archive SHA-256: `6be5e9af92a30041d727a551eca8df841147f3f2b52591ac4529c9647ccb1b79`.
+
+![Side-by-side native poses and enlarged gait, V4 through second pass](kookaburra-gait-r2.gif)
+
+The first preview used a custom timeline for stopping and walking. For judging a stride, play the four walking commands 0,1,1,0 at six VBlanks per command (about 100 ms), including the repeated pose across the loop boundary. Use a clean fixture checkout for reference measurements. Check both lateral poses against a grounded bird with the same animation table. Farfetch’d uses a different table. Treat a detached contact pixel as a drawing defect. A foot can be hidden behind the body.
+
+Stage two's first west step had an unsupported toe at (16,30). Snag's contact split into two clusters. The second pass plants a contiguous three-pixel stage-two foot, moving from columns 13–15 to 15–17. Snag's four-pixel foot moves from 12–15 to 14–17. Pidgey and Spearow also move contact two pixels while retaining a stable upper body. Stage two still reads upright; Snag's weight comes primarily from the wider trunk and short foot travel. The art decision is whether that amount of weight transfer is sufficient.
+
+Run the format gate on each extracted directory, then run `python3 tools/sprites/check_gait.py CLEAN_HNS FORM` for stage two and Snag. The gate measures contact and checks the pinned source cadence. A human still reviews the crown, leg occlusion and apparent weight.
+
+**Observed in mGBA 0.10.5.** All four forms traversed the first floor of the New Bark player house, walked west, east, north and south, paused and restarted beside the dining furniture, exited to town, and followed the player back across the threshold. All four reappeared after each transition. No persistent clipping was visible in the recorded route. The north/south poses overlap the player closely on adjacent tiles. Battle framing, the party UI, shiny variants across maps and map-specific sorting outside this route remain open.
+
+### Repeat the private runtime fixture
+
+Use a fresh disposable working directory containing a clean checkout named `hns` at the pinned revision. Extract the second candidate into `pilot-r2`. Run the [fixture setup](../../tools/sprites/setup_indoor_fixture.py) from that directory. The test slots are Pidgey, Spearow, Taillow and Hoothoot in stage order. Each uses the standard follower table. All seven compiled graphics/palette outputs for each slot matched the corresponding candidate bytes.
+
+Build the checkout with `make -C hns -j8 modern`. The verified setup used Debian trixie packages gcc-arm-none-eabi 14.2.1, binutils-arm-none-eabi 2.44, newlib 4.5 and libretro-mgba 0.10.5. When using a scratch package root, put its usr/bin on PATH, set C_INCLUDE_PATH to its usr/include/newlib, and pass LIBPATH with -L entries for usr/lib/arm-none-eabi/newlib/thumb/nofp and the directory returned by `arm-none-eabi-gcc -mthumb -print-file-name=libgcc.a`. With static libpng 1.6.54, build both tools/gbagfx and tools/rsfont first using `make -C TOOL_DIR LIBS='-lpng -lz -lm'` and PKG_CONFIG_PATH pointing to the libpng installation. The private test ROM SHA-256 was `bff31d0b1506216965be9e12e5e3fb1bb733f71679611c12ff28fc1a9c183a46`.
+
+Use Python, Pillow and NumPy for the [mGBA capture driver](../../tools/sprites/capture_indoor.py). Set MGBA_CORE to the path to mgba_libretro.so. From the disposable directory, run the following for each stage name, substituting the path to the driver:
+
+```sh
+python3 /path/to/capture_indoor.py stage_2 left=36 idle=18 right=36 idle=18 up=36 idle=18 down=36 idle=18 down=56 idle=90 down=36 idle=18 up=62 idle=90 up=36 idle=18
+```
+
+The driver starts each form from a fresh boot, selects its slot, and records the emulator framebuffer. Counts are emulated frames. Keep the resulting captures private. Only the original-art gait comparison is included here.
