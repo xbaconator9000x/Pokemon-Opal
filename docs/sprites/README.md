@@ -25,3 +25,29 @@ Open each linked image locally with nearest-neighbour scaling. The last nonzero 
 3. Review both battle fronts, back crop, both icon poses, all follower facings, native and integer zoom, and normal/shiny colour readability. Look for foot sliding against a fixed floor line. After two visually ambiguous revisions, save both and ask for art direction.
 4. Build in a disposable engine checkout. Record the ROM hash, build command, emulator version, map and test slot. In an indoor room with a player, doorway and furniture, idle in each direction, walk at least two tiles, stop and restart, turn at the furniture, overlap the player, then cross and return through the door. Capture the feet, sorting, shadow, clipping and palette before/after the transition. Test grounded and airborne forms separately.
 5. Report format, visual review and emulator outcomes independently. A renderer can preview the gait. Emulator acceptance requires a capture from the candidate build. Leave unfinished checks open.
+
+## Run the kookaburra pilot
+
+The [four-form candidate archive](../../drafts/sprites/kookaburra-v5/candidate.zip) contains native inputs and uncompressed converter outputs. It derives from Gondara Grass Starter V4, archive SHA-256 `98c01946c2bf4539bb708737882ac4af32048fcff6e8a3d483688cc4710165fe`. Each directory contains the still front, animated front, back, shared-palette icon, follower, shiny previews, JASC and hardware battle palettes and icon slot. Thick Fat identifies the chunky grounded final design. This pilot changes artwork only.
+
+With Python 3, Pillow, a C compiler, libpng and zlib installed, run from this repository:
+
+```sh
+git clone https://github.com/PokemonHnS-Development/pokemonHnS.git ../pokemonHnS
+git -C ../pokemonHnS checkout --detach 751823abaf677020bcd72c45fe3e7cb2b8a576e4
+make -C ../pokemonHnS/tools/gbagfx
+unzip drafts/sprites/kookaburra-v5/candidate.zip -d /tmp/gondara-kookaburra-v5
+for form in stage_1 stage_2 stage_3 stage_3_snag; do
+  python3 tools/sprites/validate.py ../pokemonHnS "/tmp/gondara-kookaburra-v5/$form" || exit 1
+done
+```
+
+For another standard six-frame species, use the same per-form filenames and run the validator on its directory. When testing a temporary Spearow slot, copy front, anim_front, back and icon PNGs and both .pal files to graphics/pokemon/spearow/. Copy follower.png to graphics/object_events/pics/pokemon/spearow.png. Set the test species' gMonIconPaletteIndices entry to the recorded slot. Build from a clean disposable checkout for each candidate. The engine reads the normal indexed graphics and swaps palettes for shiny encounters. JASC input requires CRLF on this importer.
+
+![Native and enlarged original follower poses](kookaburra-review.png)
+
+**Format passed for all four forms.** Five indexed sheets plus two hardware palettes per form matched the source converter. The follower also matched the species-specific metatile make rule. Replacing a follower binary with 3072 zero bytes caused the validator to fail. All icons use shared slot 1. Normal and shiny followers use identical geometry. Grounded sheets moved three rows down from V4 while the airborne final retained its original height and motion.
+
+**Art review remains open.** At 1× the first stage reads as a compact bird with an occluded far leg. The second stage has a narrow, upright side pose and limited room for foot separation. Its west step now retains a rear toe. Snag shows a broad belly, short stance and alternating contact. Native review supports the ground shift. Inspect the stage-two perspective and Snag waddle in motion before further pixel edits. Shared-palette icons lose some leaf and petal colour separation. The small-stage back views still need an in-battle check for foreground scale.
+
+**Runtime acceptance is pending.** Local conversion, fixture staging and a synthetic indoor loop were exercised. The ROM build requires the ARM toolchain; there is no emulator capture. Run the indoor sequence above for each form, then inspect battle backs and party icons. Keep footprints open until a species registration selects one.
