@@ -10,4 +10,4 @@ For each batch, use [the sprite guide](README.md). Inventory the exact inputs; v
 
 The existing-art Legendary batch is recorded in [the Legendary review](LEGENDARY_REVIEW.md). Its Lifegiver icon palette gate failed; no production integration is approved by this review.
 
-The owner-requested targeted art and spacing experiments are recorded in [R1 review](TARGETED_R1_REVIEW.md); only the Lifegiver menu palette has a confirmed objective fix. The bounded [R2 review](TARGETED_R2_REVIEW.md) records failed display-offset facings and two art alternatives; it does not promote them.
+The owner-requested targeted art and spacing experiments are recorded in [R1 review](TARGETED_R1_REVIEW.md); only the Lifegiver menu palette has a confirmed objective fix. The bounded [R2 review](TARGETED_R2_REVIEW.md) records failed display-offset facings and two art alternatives; it does not promote them. The [R3 review](TARGETED_R3_REVIEW.md) applies the revised side-view criterion and shows the new battle art and remaining moving-turn contact.
