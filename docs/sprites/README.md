@@ -79,3 +79,10 @@ python3 /path/to/capture_indoor.py stage_2 left=36 idle=18 right=36 idle=18 up=3
 ```
 
 The driver starts each form from a fresh boot, selects its slot, and records the emulator framebuffer. Counts are emulated frames. Keep the resulting captures private. Only the original-art gait comparison is included here.
+
+## Model and emulator defaults
+
+- Default to **GPT-6 Sol (6.0), Standard** for new Gondara sprite Work/Codex tasks and visual reviews. Prefer it to 6.2 Sol for this project. If 6.0 Sol is unavailable, report the substitute; use Standard 6.2 Sol rather than silently escalating to Astra. Do not use Astra without explicit approval.
+- Use scripts as the source of truth for repeatable checks. A lighter model such as Luna can run deterministic steps only if the selected workspace passes the same preflight. Do not assume emulator availability from the model name.
+- Reuse the pinned Heart & Soul checkout and working disposable mGBA environment when possible. At the start of each task, record the target SHA, build toolchain and emulator/core availability, then confirm the capture driver can boot and return a framebuffer. If this fails, identify the missing dependency or workspace before blaming the model. Do not substitute a synthetic preview for emulator evidence.
+- Record the model, speed, workspace, validated commit and unresolved checks in the handoff. Escalate only a specific blocker; don't redo checks whose input files and tools have not changed.
