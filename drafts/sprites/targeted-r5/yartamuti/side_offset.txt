@@ -1,0 +1,2 @@
+# Disposable original GBA fixture registration; not a production change.
+GROUDON=30

@@ -13,3 +13,5 @@ The existing-art Legendary batch is recorded in [the Legendary review](LEGENDARY
 The owner-requested targeted art and spacing experiments are recorded in [R1 review](TARGETED_R1_REVIEW.md); only the Lifegiver menu palette has a confirmed objective fix. The bounded [R2 review](TARGETED_R2_REVIEW.md) records failed display-offset facings and two art alternatives; it does not promote them. The [R3 review](TARGETED_R3_REVIEW.md) applies the revised side-view criterion and shows the new battle art and remaining moving-turn contact.
 
 The [R4 targeted review](TARGETED_R4_REVIEW.md) records one alternative pass for the Mewtwo-staged Yulgard back, Yartamuti down-view face and leg lines, Water walking contours, and Lifegiver's natural frill with a small opal tail tip. These remain draft art candidates.
+
+The [R5 targeted review](TARGETED_R5_REVIEW.md) isolates the requested Lifegiver coloured tail stone and four-legged gait alternative plus Yartamuti's down-face close-up and side-spacing comparison. R4 Yulgard and approved Water remain unchanged.
