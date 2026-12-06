@@ -1,0 +1,74 @@
+{
+  "stage_1": {
+    "test_slot": "pidgey",
+    "enemy_elevation": 0,
+    "front": {
+      "size": [
+        40,
+        40
+      ],
+      "y_offset": 5
+    },
+    "back": {
+      "size": [
+        40,
+        40
+      ],
+      "y_offset": 0
+    }
+  },
+  "stage_2": {
+    "test_slot": "spearow",
+    "enemy_elevation": 0,
+    "front": {
+      "size": [
+        48,
+        56
+      ],
+      "y_offset": 5
+    },
+    "back": {
+      "size": [
+        48,
+        56
+      ],
+      "y_offset": 0
+    }
+  },
+  "stage_3": {
+    "test_slot": "taillow",
+    "enemy_elevation": 5,
+    "front": {
+      "size": [
+        64,
+        64
+      ],
+      "y_offset": 1
+    },
+    "back": {
+      "size": [
+        64,
+        56
+      ],
+      "y_offset": 0
+    }
+  },
+  "stage_3_snag": {
+    "test_slot": "hoothoot",
+    "enemy_elevation": 0,
+    "front": {
+      "size": [
+        64,
+        64
+      ],
+      "y_offset": 1
+    },
+    "back": {
+      "size": [
+        64,
+        64
+      ],
+      "y_offset": 0
+    }
+  }
+}
