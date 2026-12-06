@@ -15,3 +15,5 @@ The owner-requested targeted art and spacing experiments are recorded in [R1 rev
 The [R4 targeted review](TARGETED_R4_REVIEW.md) records one alternative pass for the Mewtwo-staged Yulgard back, Yartamuti down-view face and leg lines, Water walking contours, and Lifegiver's natural frill with a small opal tail tip. These remain draft art candidates.
 
 The [R5 targeted review](TARGETED_R5_REVIEW.md) isolates the requested Lifegiver coloured tail stone and four-legged gait alternative plus Yartamuti's down-face close-up and side-spacing comparison. R4 Yulgard and approved Water remain unchanged.
+
+The [R6 visual redo](TARGETED_R6_REVIEW.md) rejects R5 Lifegiver follower proportions, uses pinned small quadruped references for a fresh six-cell candidate, and redraws only Yartamuti's two down faces. Both remain isolated drafts awaiting owner art review.
