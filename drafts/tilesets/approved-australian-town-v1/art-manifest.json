@@ -1,0 +1,162 @@
+{
+  "Elm-Lab-Native.png": {
+    "canvas": [
+      96,
+      80
+    ],
+    "visible_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "transparent_index": 0,
+    "sha256": "976443b3131fabd4b8d60fc4eea285408fe2264cf2d1bc2a72b495eaf0d71653"
+  },
+  "Fibro-V2.png": {
+    "canvas": [
+      80,
+      80
+    ],
+    "visible_indices": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15
+    ],
+    "transparent_index": 0,
+    "sha256": "d0366b59a2aacbf794e9a6fc39f82d73374f723a1a0b8084afbb960d3cac289b"
+  },
+  "Gum-1.png": {
+    "canvas": [
+      40,
+      48
+    ],
+    "visible_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "transparent_index": 0,
+    "sha256": "d8e7564ff0244ea021a53535118c7c7eb4e73e7792fadf934496a8fa6613071b"
+  },
+  "Gum-2.png": {
+    "canvas": [
+      40,
+      48
+    ],
+    "visible_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "transparent_index": 0,
+    "sha256": "77c89cd93bd36165fab106c09d939ab891777c315292240d8b6d2ce007aa2ac7"
+  },
+  "Gum-Understorey.png": {
+    "canvas": [
+      24,
+      16
+    ],
+    "visible_indices": [
+      1,
+      2,
+      3
+    ],
+    "transparent_index": 0,
+    "sha256": "9dc90131cbc9b61b83a33264aa3a75786eca4681a7accb530d400e1dceb8ac95"
+  },
+  "Queenslander-Rust.png": {
+    "canvas": [
+      80,
+      88
+    ],
+    "visible_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "transparent_index": 0,
+    "sha256": "edcf73f5f9c17baaedd93722471ae9cb1b338366cf6b5c795a5b77bcb5e2c37b"
+  },
+  "Queenslander-Sage.png": {
+    "canvas": [
+      80,
+      88
+    ],
+    "visible_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "transparent_index": 0,
+    "sha256": "a7755ebb44e1bab2e115cc0ab31eb6c16ca0ddd1d061d157f0a0d9cf4e1cad99"
+  }
+}
