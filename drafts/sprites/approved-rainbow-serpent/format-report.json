@@ -1,0 +1,42 @@
+{
+  "front": [
+    [
+      64,
+      64
+    ],
+    2048,
+    "1ffcb9b44167b181f4a9c2a87e74420d14e771b7a6ac96e08bdd4238edcd022e"
+  ],
+  "anim_front": [
+    [
+      64,
+      128
+    ],
+    4096,
+    "cc3291e383cc54c3e065c4559f83f3cd0c85679ed3e09fe6dbff0843e694c92f"
+  ],
+  "back": [
+    [
+      64,
+      64
+    ],
+    2048,
+    "b41432370b00be11224fd2e49bf13a11b4103f5e45d7cdfecdc94b2a410944ba"
+  ],
+  "follower": [
+    [
+      384,
+      64
+    ],
+    12288,
+    "d640039dde930b59079f45acfa920d877ba6fff4d68a09bbc8061cf30ee1c14d"
+  ],
+  "icon": [
+    [
+      32,
+      64
+    ],
+    1024,
+    "6d3b29f2a76532f27bacb93a362d08fc2849595651a6e9f283d6891edfde46c0"
+  ]
+}
