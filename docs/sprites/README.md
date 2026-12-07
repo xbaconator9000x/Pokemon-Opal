@@ -100,6 +100,14 @@ Two front poses were pixel matched from live frames for stage one, the airborne 
 
 Private review images are saved as `Gondara-battle-mGBA-r3.png` (Library `libfile_faf8931865f4819182e22bd58a17a0d9`) and `Gondara-party-mGBA-r3.png` (Library `libfile_c1f0ee60c2d88191b63f147d6a63bc9a`). These captures contain upstream control art, so keep them in private Library rather than the repository. The reusable [battle capture script](../../tools/sprites/capture_indoor.py) can launch the test ROM, but this fixture's battle shortcut is local to the disposable checkout.
 
+## Follower clearance and draw order (required)
+
+A follower must not slice through the player, hide them on a turn, or lose parts of its silhouette to the wrong layer. Prioritize east/west clearance, including starts, stops, corners and immediate reversals. A natural north/south overlap is fine if the player remains readable and the foreground/background order makes sense. Correct movement spacing and draw order before shrinking approved art.
+
+For oversized floating followers such as Opalith, give elevated features (for example upper shards) the engine's foreground priority where they should clear a roof. Keep the lower body at normal world depth. Town-name banners and menus stay above the sprite, and intentionally foreground scenery still occludes where appropriate. Do not put the whole sprite above the map or player to hide a clipping bug.
+
+At native size in mGBA, replay all four directions, tight 90° turns and 180° reversals in open space and beside roofs or other foreground objects. Check consecutive frames for the worst moment, not just the stopped pose. Test indoors and through doorways where the follower is supported; verify expected hide/reappear behavior for outdoor-only oversized followers. Record player visibility, intentional occlusion and any unexplained cutoff separately. A failed check blocks promotion even if the art converts and builds.
+
 ## Native-scale visual gate for follower art
 
 Name the exact pinned engine reference and inspect its facing, body angle, size relative to the player, limb attachment and ground contact. Draw and review one pose at native 1× alongside the stock pose and a player frame before making walk frames. Reject an upright, bulky, detached or ambiguous silhouette internally; revise that pose before animation. Then inspect both animation frames for every supported facing at 1× and zoomed, including planted and lifted feet, tail continuity, and palette changes. Record the art judgment separately from indexed/importer checks and actual emulator captures. A successful conversion or build does not establish visual acceptance; an occluded game frame cannot prove facial detail. Keep stock comparators and ROM captures private when their rights do not permit public commit.
