@@ -2,6 +2,8 @@
 
 Target the original GBA [pokemonHnS source, revision 751823a](https://github.com/PokemonHnS-Development/pokemonHnS/blob/751823abaf677020bcd72c45fe3e7cb2b8a576e4/README.md). This guide supersedes the expansion-specific technical assumptions in the earlier project notes. Keep approved silhouettes, sources and historic packs intact. Work in a new draft directory. Commit original art and review outputs only. Keep upstream fixtures, ROMs and saves local.
 
+For new Pokémon views from an approved battle front, start with the [front-only sprite workflow](FRONT_ONLY_WORKFLOW.md). Use the format and runtime gates below regardless of generation method.
+
 | Asset | Input and registration | Review at native size |
 |---|---|---|
 | Battle | 64×64 still front, 64×128 animated front stacked vertically, 64×64 back. Match the species' indexed normal and shiny palettes across the views. [Includes](https://github.com/PokemonHnS-Development/pokemonHnS/blob/751823abaf677020bcd72c45fe3e7cb2b8a576e4/src/data/graphics/pokemon.h), [animated fronts](https://github.com/PokemonHnS-Development/pokemonHnS/blob/751823abaf677020bcd72c45fe3e7cb2b8a576e4/src/anim_mon_front_pics.c) | Read the silhouette and held details at 1×. The player-side back should fill the foreground and crop naturally through the lower edge. Check composition beside an opponent in battle. |
