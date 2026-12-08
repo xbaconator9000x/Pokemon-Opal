@@ -1,0 +1,267 @@
+{
+  "00": {
+    "neighbors": "island",
+    "metatile": 1023,
+    "sediment_variant": false
+  },
+  "01": {
+    "neighbors": "N",
+    "metatile": 1022,
+    "sediment_variant": false
+  },
+  "02": {
+    "neighbors": "E",
+    "metatile": 1021,
+    "sediment_variant": false
+  },
+  "03": {
+    "neighbors": "N+E",
+    "metatile": 1020,
+    "sediment_variant": false
+  },
+  "04": {
+    "neighbors": "S",
+    "metatile": 1019,
+    "sediment_variant": false
+  },
+  "05": {
+    "neighbors": "N+S",
+    "metatile": 1018,
+    "sediment_variant": false
+  },
+  "06": {
+    "neighbors": "E+S",
+    "metatile": 1017,
+    "sediment_variant": false
+  },
+  "07": {
+    "neighbors": "N+E+S",
+    "metatile": 1016,
+    "sediment_variant": false
+  },
+  "08": {
+    "neighbors": "W",
+    "metatile": 1015,
+    "sediment_variant": false
+  },
+  "09": {
+    "neighbors": "N+W",
+    "metatile": 1014,
+    "sediment_variant": false
+  },
+  "0A": {
+    "neighbors": "E+W",
+    "metatile": 1013,
+    "sediment_variant": false
+  },
+  "0B": {
+    "neighbors": "N+E+W",
+    "metatile": 1012,
+    "sediment_variant": false
+  },
+  "0C": {
+    "neighbors": "S+W",
+    "metatile": 1011,
+    "sediment_variant": false
+  },
+  "0D": {
+    "neighbors": "N+S+W",
+    "metatile": 1010,
+    "sediment_variant": false
+  },
+  "0E": {
+    "neighbors": "E+S+W",
+    "metatile": 1009,
+    "sediment_variant": false
+  },
+  "0F": {
+    "neighbors": "N+E+S+W",
+    "metatile": 1008,
+    "sediment_variant": false
+  },
+  "13": {
+    "neighbors": "N+E+NE",
+    "metatile": 1007,
+    "sediment_variant": false
+  },
+  "17": {
+    "neighbors": "N+E+S+NE",
+    "metatile": 1006,
+    "sediment_variant": false
+  },
+  "1B": {
+    "neighbors": "N+E+W+NE",
+    "metatile": 1005,
+    "sediment_variant": false
+  },
+  "1F": {
+    "neighbors": "N+E+S+W+NE",
+    "metatile": 1004,
+    "sediment_variant": false
+  },
+  "26": {
+    "neighbors": "E+S+SE",
+    "metatile": 1003,
+    "sediment_variant": false
+  },
+  "27": {
+    "neighbors": "N+E+S+SE",
+    "metatile": 1002,
+    "sediment_variant": false
+  },
+  "2E": {
+    "neighbors": "E+S+W+SE",
+    "metatile": 1001,
+    "sediment_variant": false
+  },
+  "2F": {
+    "neighbors": "N+E+S+W+SE",
+    "metatile": 1000,
+    "sediment_variant": false
+  },
+  "37": {
+    "neighbors": "N+E+S+NE+SE",
+    "metatile": 999,
+    "sediment_variant": false
+  },
+  "3F": {
+    "neighbors": "N+E+S+W+NE+SE",
+    "metatile": 998,
+    "sediment_variant": false
+  },
+  "4C": {
+    "neighbors": "S+W+SW",
+    "metatile": 997,
+    "sediment_variant": false
+  },
+  "4D": {
+    "neighbors": "N+S+W+SW",
+    "metatile": 996,
+    "sediment_variant": false
+  },
+  "4E": {
+    "neighbors": "E+S+W+SW",
+    "metatile": 995,
+    "sediment_variant": false
+  },
+  "4F": {
+    "neighbors": "N+E+S+W+SW",
+    "metatile": 994,
+    "sediment_variant": false
+  },
+  "5F": {
+    "neighbors": "N+E+S+W+NE+SW",
+    "metatile": 993,
+    "sediment_variant": false
+  },
+  "6E": {
+    "neighbors": "E+S+W+SE+SW",
+    "metatile": 992,
+    "sediment_variant": false
+  },
+  "6F": {
+    "neighbors": "N+E+S+W+SE+SW",
+    "metatile": 991,
+    "sediment_variant": false
+  },
+  "7F": {
+    "neighbors": "N+E+S+W+NE+SE+SW",
+    "metatile": 990,
+    "sediment_variant": false
+  },
+  "89": {
+    "neighbors": "N+W+NW",
+    "metatile": 989,
+    "sediment_variant": false
+  },
+  "8B": {
+    "neighbors": "N+E+W+NW",
+    "metatile": 988,
+    "sediment_variant": false
+  },
+  "8D": {
+    "neighbors": "N+S+W+NW",
+    "metatile": 987,
+    "sediment_variant": false
+  },
+  "8F": {
+    "neighbors": "N+E+S+W+NW",
+    "metatile": 986,
+    "sediment_variant": false
+  },
+  "9B": {
+    "neighbors": "N+E+W+NE+NW",
+    "metatile": 985,
+    "sediment_variant": false
+  },
+  "9F": {
+    "neighbors": "N+E+S+W+NE+NW",
+    "metatile": 984,
+    "sediment_variant": false
+  },
+  "AF": {
+    "neighbors": "N+E+S+W+SE+NW",
+    "metatile": 983,
+    "sediment_variant": false
+  },
+  "BF": {
+    "neighbors": "N+E+S+W+NE+SE+NW",
+    "metatile": 982,
+    "sediment_variant": false
+  },
+  "CD": {
+    "neighbors": "N+S+W+SW+NW",
+    "metatile": 981,
+    "sediment_variant": false
+  },
+  "CF": {
+    "neighbors": "N+E+S+W+SW+NW",
+    "metatile": 980,
+    "sediment_variant": false
+  },
+  "DF": {
+    "neighbors": "N+E+S+W+NE+SW+NW",
+    "metatile": 979,
+    "sediment_variant": false
+  },
+  "EF": {
+    "neighbors": "N+E+S+W+SE+SW+NW",
+    "metatile": 978,
+    "sediment_variant": false
+  },
+  "FF": {
+    "neighbors": "N+E+S+W+NE+SE+SW+NW",
+    "metatile": 977,
+    "sediment_variant": false
+  },
+  "10A": {
+    "neighbors": "E+W",
+    "metatile": 976,
+    "sediment_variant": true
+  },
+  "137": {
+    "neighbors": "N+E+S+NE+SE",
+    "metatile": 975,
+    "sediment_variant": true
+  },
+  "16E": {
+    "neighbors": "E+S+W+SE+SW",
+    "metatile": 974,
+    "sediment_variant": true
+  },
+  "19B": {
+    "neighbors": "N+E+W+NE+NW",
+    "metatile": 973,
+    "sediment_variant": true
+  },
+  "1CD": {
+    "neighbors": "N+S+W+SW+NW",
+    "metatile": 972,
+    "sediment_variant": true
+  },
+  "1FF": {
+    "neighbors": "N+E+S+W+NE+SE+SW+NW",
+    "metatile": 971,
+    "sediment_variant": true
+  }
+}
