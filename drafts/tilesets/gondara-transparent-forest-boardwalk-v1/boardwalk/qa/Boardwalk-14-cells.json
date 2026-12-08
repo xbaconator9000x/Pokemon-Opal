@@ -1,0 +1,128 @@
+[
+  {
+    "xy": [
+      45,
+      8
+    ],
+    "mask": "02E",
+    "rom_metatile": "304",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      46,
+      8
+    ],
+    "mask": "06E",
+    "rom_metatile": "30D",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      47,
+      8
+    ],
+    "mask": "06E",
+    "rom_metatile": "30D",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      48,
+      8
+    ],
+    "mask": "06E",
+    "rom_metatile": "30D",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      49,
+      8
+    ],
+    "mask": "04E",
+    "rom_metatile": "30A",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      50,
+      8
+    ],
+    "mask": "00A",
+    "rom_metatile": "2F8",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      51,
+      8
+    ],
+    "mask": "00A",
+    "rom_metatile": "2F8",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      52,
+      8
+    ],
+    "mask": "10A",
+    "rom_metatile": "31E",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      53,
+      8
+    ],
+    "mask": "00A",
+    "rom_metatile": "2F8",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      45,
+      9
+    ],
+    "mask": "013",
+    "rom_metatile": "368",
+    "canopy_composite": true
+  },
+  {
+    "xy": [
+      46,
+      9
+    ],
+    "mask": "09B",
+    "rom_metatile": "314",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      47,
+      9
+    ],
+    "mask": "09B",
+    "rom_metatile": "314",
+    "canopy_composite": false
+  },
+  {
+    "xy": [
+      48,
+      9
+    ],
+    "mask": "09B",
+    "rom_metatile": "369",
+    "canopy_composite": true
+  },
+  {
+    "xy": [
+      49,
+      9
+    ],
+    "mask": "089",
+    "rom_metatile": "310",
+    "canopy_composite": false
+  }
+]

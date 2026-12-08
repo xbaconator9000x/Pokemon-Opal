@@ -1,0 +1,74 @@
+{
+  "forest/fig-variant-1": {
+    "size_px": [
+      48,
+      64
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Open crown and visible foot pieces assembled from the loose native fig variant. Connected canopy, half crowns across trails and destination-specific root join are not promoted."
+  },
+  "forest/fig-variant-2": {
+    "size_px": [
+      48,
+      64
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Open crown and visible foot pieces assembled from the loose native fig variant. Connected canopy, half crowns across trails and destination-specific root join are not promoted."
+  },
+  "forest/tree-fern": {
+    "size_px": [
+      32,
+      32
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Native crown and trunk; isolated original contact shade."
+  },
+  "forest/fern-upright": {
+    "size_px": [
+      16,
+      16
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Original painted low fern with contact patch from the stock primary palette in its own layer."
+  },
+  "forest/fern-spreading": {
+    "size_px": [
+      16,
+      16
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Original painted low fern with contact patch from the stock primary palette in its own layer."
+  },
+  "forest/moss-boulder": {
+    "size_px": [
+      32,
+      32
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Exact separate hand-authored prop and contact-shadow planes."
+  },
+  "forest/fallen-trunk-east": {
+    "size_px": [
+      32,
+      16
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Exact separate hand-authored prop and contact-shadow planes."
+  },
+  "forest/fallen-trunk-south": {
+    "size_px": [
+      16,
+      32
+    ],
+    "transparent_index": 0,
+    "shadow_separate": true,
+    "note": "Exact separate hand-authored prop and contact-shadow planes."
+  }
+}

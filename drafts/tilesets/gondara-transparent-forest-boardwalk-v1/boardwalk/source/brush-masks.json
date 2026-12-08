@@ -1,0 +1,202 @@
+{
+  "000": {
+    "directions": "island",
+    "variant": false
+  },
+  "001": {
+    "directions": "N",
+    "variant": false
+  },
+  "002": {
+    "directions": "E",
+    "variant": false
+  },
+  "003": {
+    "directions": "N+E",
+    "variant": false
+  },
+  "004": {
+    "directions": "S",
+    "variant": false
+  },
+  "005": {
+    "directions": "N+S",
+    "variant": false
+  },
+  "006": {
+    "directions": "E+S",
+    "variant": false
+  },
+  "007": {
+    "directions": "N+E+S",
+    "variant": false
+  },
+  "008": {
+    "directions": "W",
+    "variant": false
+  },
+  "009": {
+    "directions": "N+W",
+    "variant": false
+  },
+  "00A": {
+    "directions": "E+W",
+    "variant": false
+  },
+  "00B": {
+    "directions": "N+E+W",
+    "variant": false
+  },
+  "00C": {
+    "directions": "S+W",
+    "variant": false
+  },
+  "00D": {
+    "directions": "N+S+W",
+    "variant": false
+  },
+  "00E": {
+    "directions": "E+S+W",
+    "variant": false
+  },
+  "00F": {
+    "directions": "N+E+S+W",
+    "variant": false
+  },
+  "013": {
+    "directions": "N+E+NE",
+    "variant": false
+  },
+  "017": {
+    "directions": "N+E+S+NE",
+    "variant": false
+  },
+  "01B": {
+    "directions": "N+E+W+NE",
+    "variant": false
+  },
+  "01F": {
+    "directions": "N+E+S+W+NE",
+    "variant": false
+  },
+  "026": {
+    "directions": "E+S+SE",
+    "variant": false
+  },
+  "027": {
+    "directions": "N+E+S+SE",
+    "variant": false
+  },
+  "02E": {
+    "directions": "E+S+W+SE",
+    "variant": false
+  },
+  "02F": {
+    "directions": "N+E+S+W+SE",
+    "variant": false
+  },
+  "037": {
+    "directions": "N+E+S+NE+SE",
+    "variant": false
+  },
+  "03F": {
+    "directions": "N+E+S+W+NE+SE",
+    "variant": false
+  },
+  "04C": {
+    "directions": "S+W+SW",
+    "variant": false
+  },
+  "04D": {
+    "directions": "N+S+W+SW",
+    "variant": false
+  },
+  "04E": {
+    "directions": "E+S+W+SW",
+    "variant": false
+  },
+  "04F": {
+    "directions": "N+E+S+W+SW",
+    "variant": false
+  },
+  "05F": {
+    "directions": "N+E+S+W+NE+SW",
+    "variant": false
+  },
+  "06E": {
+    "directions": "E+S+W+SE+SW",
+    "variant": false
+  },
+  "06F": {
+    "directions": "N+E+S+W+SE+SW",
+    "variant": false
+  },
+  "07F": {
+    "directions": "N+E+S+W+NE+SE+SW",
+    "variant": false
+  },
+  "089": {
+    "directions": "N+W+NW",
+    "variant": false
+  },
+  "08B": {
+    "directions": "N+E+W+NW",
+    "variant": false
+  },
+  "08D": {
+    "directions": "N+S+W+NW",
+    "variant": false
+  },
+  "08F": {
+    "directions": "N+E+S+W+NW",
+    "variant": false
+  },
+  "09B": {
+    "directions": "N+E+W+NE+NW",
+    "variant": false
+  },
+  "09F": {
+    "directions": "N+E+S+W+NE+NW",
+    "variant": false
+  },
+  "0AF": {
+    "directions": "N+E+S+W+SE+NW",
+    "variant": false
+  },
+  "0BF": {
+    "directions": "N+E+S+W+NE+SE+NW",
+    "variant": false
+  },
+  "0CD": {
+    "directions": "N+S+W+SW+NW",
+    "variant": false
+  },
+  "0CF": {
+    "directions": "N+E+S+W+SW+NW",
+    "variant": false
+  },
+  "0DF": {
+    "directions": "N+E+S+W+NE+SW+NW",
+    "variant": false
+  },
+  "0EF": {
+    "directions": "N+E+S+W+SE+SW+NW",
+    "variant": false
+  },
+  "0FF": {
+    "directions": "N+E+S+W+NE+SE+SW+NW",
+    "variant": false
+  },
+  "105": {
+    "directions": "N+S",
+    "variant": true
+  },
+  "10A": {
+    "directions": "E+W",
+    "variant": true
+  },
+  "1FF": {
+    "directions": "N+E+S+W+NE+SE+SW+NW",
+    "variant": true
+  }
+}

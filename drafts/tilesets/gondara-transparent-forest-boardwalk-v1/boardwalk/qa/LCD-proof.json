@@ -1,0 +1,15 @@
+{
+  "player_location": [
+    48,
+    8,
+    24,
+    13
+  ],
+  "timber_pixels_checked": 1261,
+  "modal_matches": 1261,
+  "view_offset_px": [
+    64,
+    40
+  ],
+  "note": "Compared static ROM background to actual mGBA viewport, excluding player/follower rectangle and the two canopy composites; modal color per native ink accommodates time-of-day tint."
+}
