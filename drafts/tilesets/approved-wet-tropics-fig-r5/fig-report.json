@@ -1,0 +1,10 @@
+{
+  "Ilex_stock_sha": "cb77cbcb31b5ce7616f27c90da394104e731da0142d225304e2586adfcc4912d",
+  "metatiles": 51,
+  "tile_patterns": 104,
+  "bank": 10,
+  "outer_canopy_coverage_preserved": true,
+  "internal_crown_joins": true,
+  "preserved_cell_collision_and_elevation": true,
+  "preserved_metatile_attributes": true
+}

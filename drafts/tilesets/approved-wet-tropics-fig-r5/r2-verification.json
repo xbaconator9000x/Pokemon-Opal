@@ -1,0 +1,8 @@
+{
+  "shadow_grass_rgb555_matches_stock": true,
+  "stock_collision_elevation_and_attributes_match": true,
+  "raw_tile_slots": 208,
+  "max_index": 15,
+  "revised_native_sha256": "68218a329d7137bd89fdea8d2ab441b418e6dafb388b47b2439d1a9701d4d0a8",
+  "matched_mGBA_traces": true
+}
