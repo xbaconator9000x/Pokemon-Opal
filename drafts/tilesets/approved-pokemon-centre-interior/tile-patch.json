@@ -1,0 +1,125 @@
+{
+  "map_layout": "VioletCity_PokemonCenter",
+  "map_bin_sha256": "6128681ae811f6f6fb46b81baf0444c45735130d9330858aa391979223a515b3",
+  "map_size": [
+    16,
+    10
+  ],
+  "cell": [
+    7,
+    6
+  ],
+  "native_base_metatile_id": 658,
+  "stock_metatile_words": [
+    49890,
+    50914,
+    49861,
+    50885,
+    0,
+    0,
+    0,
+    0
+  ],
+  "render_palette_bank": 12,
+  "replacement_4bpp_sha256": "b1b8fccebab256fb94edf258c86b8470ead46c30783b1158ac750980067b30f2",
+  "quadrant_order": [
+    "NW",
+    "NE",
+    "SW",
+    "SE"
+  ],
+  "pixel_delta": 68,
+  "palette_entries": [
+    {
+      "bank": 0,
+      "index": 13,
+      "before_bgr555": "0x299c",
+      "after_bgr555": "0x2952"
+    },
+    {
+      "bank": 0,
+      "index": 14,
+      "before_bgr555": "0x31ff",
+      "after_bgr555": "0x3dd6"
+    },
+    {
+      "bank": 7,
+      "index": 13,
+      "before_bgr555": "0x2159",
+      "after_bgr555": "0x20cb"
+    },
+    {
+      "bank": 7,
+      "index": 14,
+      "before_bgr555": "0x3a1f",
+      "after_bgr555": "0x2952"
+    },
+    {
+      "bank": 8,
+      "index": 6,
+      "before_bgr555": "0x3afc",
+      "after_bgr555": "0x7779"
+    },
+    {
+      "bank": 8,
+      "index": 13,
+      "before_bgr555": "0x53be",
+      "after_bgr555": "0x7fde"
+    },
+    {
+      "bank": 8,
+      "index": 14,
+      "before_bgr555": "0x323c",
+      "after_bgr555": "0x2952"
+    },
+    {
+      "bank": 8,
+      "index": 15,
+      "before_bgr555": "0x2597",
+      "after_bgr555": "0x20cb"
+    },
+    {
+      "bank": 10,
+      "index": 3,
+      "before_bgr555": "0x2597",
+      "after_bgr555": "0x1888"
+    },
+    {
+      "bank": 10,
+      "index": 4,
+      "before_bgr555": "0x3a1f",
+      "after_bgr555": "0x2952"
+    },
+    {
+      "bank": 12,
+      "index": 6,
+      "before_bgr555": "0x4f3a",
+      "after_bgr555": "0x62d4"
+    },
+    {
+      "bank": 12,
+      "index": 7,
+      "before_bgr555": "0x57bd",
+      "after_bgr555": "0x6f37"
+    },
+    {
+      "bank": 12,
+      "index": 8,
+      "before_bgr555": "0x46d8",
+      "after_bgr555": "0x5a92"
+    },
+    {
+      "bank": 12,
+      "index": 9,
+      "before_bgr555": "0x4f7c",
+      "after_bgr555": "0x66f5"
+    },
+    {
+      "bank": 12,
+      "index": 10,
+      "before_bgr555": "0x67de",
+      "after_bgr555": "0x7779"
+    }
+  ],
+  "in_game_tested": false
+}
