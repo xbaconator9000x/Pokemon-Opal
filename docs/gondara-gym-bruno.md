@@ -17,3 +17,9 @@ Working story brief for Pokémon Opal. This is Gondara’s continuity, not a cla
 3. Bruno returns before the player gets the badge. The player must beat Bruno for it. Optionally, let the apprentice reach for the badge before revealing the twist.
 
 The apprentice’s name, Gym name and location, badge name and both teams are open.
+
+## Tyrogue and the Dojo Belt
+
+Bruno discovered the Japanese-inspired Tyrogue evolutions **Hitmonki** and **Hitmondo** while training across **Kanto and Johto**. The story does not assign either discovery to one specific region.
+
+Bruno gives the player the **Dojo Belt** in Gondara. Giving it after the badge battle would tie it to his return, but gift timing is still open. The evolution rules are in the [Gondara Pokédex pipeline](gondara-dex-pipeline.md#tyrogue-branches-working-brief).
