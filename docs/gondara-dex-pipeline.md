@@ -72,7 +72,7 @@ Internal ki martial arts and Bill from *Kill Bill* inform the design. Keep the o
 > A composed master of internal energy that never wastes a movement. By channeling its ki into its fingertips, a single light tap can disrupt a foe's stamina from within.
 
 - **Abilities:** Inner Focus (prevents flinching and blocks Intimidate); Mega Launcher (+50% power for eligible aura and pulse moves); hidden ability Sniper (increases critical-hit damage).
-- **Five-Point Palm:** Fighting, special, 85 power, 100% accuracy, 10 PP. Strikes pressure points with concentrated ki. On a successful hit, deal normal damage, lower the target’s Speed by two stages, and apply a three-count Perish countdown to that target only. Switching out clears the countdown. If the target already has a Perish countdown, do not reset it; the damage and Speed drop still apply. Mega Launcher eligibility is open.
+- **Five-Point Palm:** Fighting, status, 100% accuracy, 10 PP. Strikes pressure points with concentrated ki. On a successful hit, lower the target’s Speed by two stages and apply a three-count Perish countdown to that target only. Deals no direct damage. Switching out clears the countdown. If the target already has a Perish countdown, do not reset it; the Speed drop still applies.
 - **Attacks:** Aura Sphere, Vacuum Wave, Focus Blast, Psychic, Psyshock, Shadow Ball, Dark Pulse, Energy Ball, Flash Cannon.
 - **Utility:** Calm Mind, Nasty Plot, Focus Energy, Detect, Laser Focus, Substitute, Taunt.
 
