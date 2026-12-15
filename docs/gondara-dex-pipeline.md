@@ -43,8 +43,8 @@ Keep the supplied names Starus, Eggecutive, Noctales and Bullgram as written. Co
 
 ### Tyrogue branches (working brief)
 
-- **Sumo Hitmon:** Fighting-type wall built around high HP, Defence and Special Defence. Low stance, wide feet and a belt-like marking. Its signature pose is an open-palm shove, not a boxing guard or kick.
-- **Ki Hitmon:** Fighting-type special attacker. A compact stance and two open hands shape a compressed ki pulse. Give it a tight ring of air that snaps out from its palms, rather than a permanent aura or psychic levitation. Vacuum Wave and Aura Sphere are natural fits if supported.
-- **Evolution proposal:** On levelling up at level 20 or higher while holding a working-name **Dojo Belt**, compare the displayed Special Attack and Special Defence stats. Special Attack higher gives the ki form; Special Defence higher gives the sumo form. A tie while holding the belt does not evolve; a tutor can explain how to break the tie or remove the belt.
+- **Hitmondo:** Fighting-type wall built around high HP, Defence and Special Defence. Low stance, wide feet and a belt-like marking. Its signature pose is an open-palm shove, not a boxing guard or kick.
+- **Hitmonki:** Fighting-type special attacker. A compact stance and two open hands shape a compressed ki pulse. Give it a tight ring of air that snaps out from its palms, rather than a permanent aura or psychic levitation. Vacuum Wave and Aura Sphere are natural fits if supported.
+- **Evolution proposal:** On levelling up at level 20 or higher while holding a working-name **Dojo Belt**, compare the displayed Special Attack and Special Defence stats. Special Attack higher gives Hitmonki; Special Defence higher gives Hitmondo. A tie while holding the belt does not evolve or fall back to the standard routes; a tutor can explain how to break the tie or remove the belt.
 - **No belt:** Keep the standard Attack vs Defence split. Attack higher gives Hitmonlee; Defence higher gives Hitmonchan; a tie gives Hitmontop. The belt prevents ordinary IVs, natures or EVs from accidentally turning an existing route into a new one.
-- Names, exact stats, belt availability and implementation are open.
+- Exact stats, belt availability and implementation are open.
