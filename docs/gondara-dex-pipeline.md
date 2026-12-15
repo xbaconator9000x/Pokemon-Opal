@@ -43,8 +43,50 @@ Keep the supplied names Starus, Eggecutive, Noctales and Bullgram as written. Co
 
 ### Tyrogue branches (working brief)
 
-- **Hitmondo:** Fighting-type wall built around high HP, Defence and Special Defence. Low stance, wide feet and a belt-like marking. Its signature pose is an open-palm shove, not a boxing guard or kick.
-- **Hitmonki:** Fighting-type special attacker. A compact stance and two open hands shape a compressed ki pulse. Give it a tight ring of air that snaps out from its palms, rather than a permanent aura or psychic levitation. Vacuum Wave and Aura Sphere are natural fits if supported.
-- **Evolution proposal:** On levelling up at level 20 or higher while holding a working-name **Dojo Belt**, compare the displayed Special Attack and Special Defence stats. Special Attack higher gives Hitmonki; Special Defence higher gives Hitmondo. A tie while holding the belt does not evolve or fall back to the standard routes; a tutor can explain how to break the tie or remove the belt.
-- **No belt:** Keep the standard Attack vs Defence split. Attack higher gives Hitmonlee; Defence higher gives Hitmonchan; a tie gives Hitmontop. The belt prevents ordinary IVs, natures or EVs from accidentally turning an existing route into a new one.
-- Exact stats, belt availability and implementation are open.
+Both new evolutions are pure **Fighting** and have a **455 BST**. See [Bruno’s Gondara Gym](gondara-gym-bruno.md) for how the player gets the belt and where Bruno discovered the two forms.
+
+#### Dojo Belt
+
+- **Type:** Held item and evolution item.
+- **Proposed battle effect:** Either boosts Fighting-type move power by 10%, or boosts Tyrogue’s Special Attack and Special Defence by 10% while held. The choice is open. If using the Tyrogue bonus, compare the underlying non-battle stats for evolution so the held-item modifier and rounding don’t change the route.
+- **With the belt:** On levelling up at Lv. 20 or above, compare Tyrogue’s Special Attack and Special Defence. Special Attack higher gives **Hitmonki**; Special Defence higher gives **Hitmondo**. Equal stats mean **no evolution and no fallback**.
+- **Without the belt:** At Lv. 20 or above, Attack higher gives **Hitmonlee**, Defence higher gives **Hitmonchan**, and equal stats give **Hitmontop**. Each level-up checks only one set of routes.
+- Whether the belt is consumed on evolution is open.
+
+| Base stat | Hitmonki | Hitmondo |
+| --- | ---: | ---: |
+| HP | 50 | 110 |
+| Attack | 35 | 75 |
+| Defence | 53 | 95 |
+| Special Attack | 120 | 35 |
+| Special Defence | 110 | 105 |
+| Speed | 87 | 35 |
+| **Total** | **455** | **455** |
+
+#### Hitmonki
+
+**Ki Master Pokémon** · **5′03″ (1.6 m)** · **115.0 lb (52.2 kg)**
+
+Internal ki martial arts and Bill from *Kill Bill* inform the design. Keep the older, swept-back hair and leotard from the approved concept. Ki is visible in attacks only, not part of the idle sprite.
+
+> A composed master of internal energy that never wastes a movement. By channeling its ki into its fingertips, a single light tap can disrupt a foe's stamina from within.
+
+- **Abilities:** Inner Focus (prevents flinching and blocks Intimidate); Mega Launcher (+50% power for eligible aura and pulse moves); hidden ability Sniper (increases critical-hit damage).
+- **Five-Point Palm:** Fighting, special, 85 power, 100% accuracy, 10 PP. Strikes pressure points with concentrated ki. Effect still open: lower the target’s Speed by two stages or deal delayed damage at the end of the turn. Mega Launcher eligibility is also open.
+- **Attacks:** Aura Sphere, Vacuum Wave, Focus Blast, Psychic, Psyshock, Shadow Ball, Dark Pulse, Energy Ball, Flash Cannon.
+- **Utility:** Calm Mind, Nasty Plot, Focus Energy, Detect, Laser Focus, Substitute, Taunt.
+
+#### Hitmondo
+
+**Sumo Wall Pokémon** · **6′03″ (1.9 m)** · **680.0 lb (308.4 kg)**
+
+Inspired by sumo wrestling and E. Honda. Keep the topknot, broad planted stance, mawashi and open-palm shove from the approved concept.
+
+> Rooted to the ground like an immovable boulder, it absorbs relentless attacks without flinching. It clears the ring by hurling opponents backward with open-palm thrusts.
+
+- **Abilities:** Stoic Mind (custom; immune to Psychic-type moves); Thick Fat (halves Fire- and Ice-type damage); hidden ability Heavy Metal (doubles weight).
+- **Attacks:** Body Press, Heavy Slam, Circle Throw, Arm Thrust, Force Palm, Seismic Toss, Heat Crash.
+- **Defence and utility:** Protect, Detect, Barrier, Iron Defense, Reflect, Light Screen, Toxic, Yawn, Slack Off, Whirlwind, Roar, Stealth Rock, Spikes.
+- **Move Reminder:** Leech Seed (throws seeds hidden in its mawashi), Counter, Mirror Coat.
+
+These are design entries, not implemented species. Exact learn levels and engine support for the listed moves and abilities are not verified.
