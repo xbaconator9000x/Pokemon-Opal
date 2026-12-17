@@ -1,0 +1,1042 @@
+{
+  "format_version": 1,
+  "status": "donor_metadata_staged_for_opal_no_engine_installation",
+  "source": {
+    "game": "Team Rocket Edition (DragonsDen)",
+    "build": "unofficial English 3.06",
+    "sha256": "5a02069e9e1166290eb84ea98835158c54a91987ff81d26c210832b238a077ca",
+    "public_cross_checks": {
+      "stats_types_abilities": "https://dragonsessentials.com/posts/nuevos-pokemon-statstiposhabilidades",
+      "obtainability": "https://dragonsessentials.com/posts/obtencion-de-todos-los-pokemon"
+    }
+  },
+  "species": [
+    {
+      "key": "kurusu",
+      "name": "Kurusu",
+      "opal_species_id": null,
+      "donor_species_id": 1610,
+      "donor_dex_number": 1037,
+      "donor_definition_offset": "0x9affb0",
+      "types": [
+        "Water"
+      ],
+      "base_stats": {
+        "hp": 51,
+        "attack": 64,
+        "defence": 55,
+        "special_attack": 68,
+        "special_defence": 25,
+        "speed": 45
+      },
+      "base_stat_total": 308,
+      "abilities": {
+        "slot_1": {
+          "donor_ability_id": 99,
+          "ability": "No Guard"
+        },
+        "slot_2": {
+          "donor_ability_id": 173,
+          "ability": "Strong Jaw"
+        },
+        "hidden": {
+          "donor_ability_id": 263,
+          "ability": "Dragon's Maw"
+        }
+      },
+      "catch_rate": 3,
+      "base_experience_yield": 59,
+      "ev_yield": {
+        "hp": 0,
+        "attack": 0,
+        "defence": 0,
+        "special_attack": 1,
+        "special_defence": 0,
+        "speed": 0
+      },
+      "held_items": {
+        "common_donor_item_id": null,
+        "rare_donor_item_id": null
+      },
+      "gender_ratio_byte": 127,
+      "egg_cycles": 25,
+      "base_friendship": 70,
+      "growth_rate": {
+        "id": 5,
+        "name": "Slow"
+      },
+      "egg_groups": [
+        "Undiscovered",
+        "Undiscovered"
+      ],
+      "pokedex": {
+        "category": "Baby",
+        "category_as_encoded": "Baby",
+        "height_dm": 5,
+        "weight_hg": 84,
+        "cry_donor_id": 683,
+        "description_paraphrase": "Depends on its parents to survive; slow growth in a harsh environment means few reach adulthood."
+      },
+      "evolutions": [
+        {
+          "trigger": "level_up",
+          "minimum_level": 40,
+          "target_key": "akua",
+          "donor_target_species_id": 1611
+        }
+      ],
+      "learnsets": {
+        "level_up": [
+          {
+            "level": 1,
+            "donor_move_id": 145,
+            "move": "Bubble"
+          },
+          {
+            "level": 5,
+            "donor_move_id": 108,
+            "move": "Smokescreen"
+          },
+          {
+            "level": 9,
+            "donor_move_id": 43,
+            "move": "Leer"
+          },
+          {
+            "level": 13,
+            "donor_move_id": 55,
+            "move": "Water Gun"
+          },
+          {
+            "level": 17,
+            "donor_move_id": 239,
+            "move": "Twister"
+          },
+          {
+            "level": 21,
+            "donor_move_id": 61,
+            "move": "Bubble Beam"
+          },
+          {
+            "level": 26,
+            "donor_move_id": 116,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 31,
+            "donor_move_id": 362,
+            "move": "Brine"
+          },
+          {
+            "level": 36,
+            "donor_move_id": 97,
+            "move": "Agility"
+          },
+          {
+            "level": 41,
+            "donor_move_id": 406,
+            "move": "Dragon Pulse"
+          },
+          {
+            "level": 46,
+            "donor_move_id": 349,
+            "move": "Dragon Dance"
+          },
+          {
+            "level": 52,
+            "donor_move_id": 56,
+            "move": "Hydro Pump"
+          }
+        ],
+        "egg": [],
+        "egg_pointer_present": false,
+        "teachable_set": "kurusu-family"
+      }
+    },
+    {
+      "key": "akua",
+      "name": "Akua",
+      "opal_species_id": null,
+      "donor_species_id": 1611,
+      "donor_dex_number": 1038,
+      "donor_definition_offset": "0x9b0058",
+      "types": [
+        "Water",
+        "Dragon"
+      ],
+      "base_stats": {
+        "hp": 71,
+        "attack": 78,
+        "defence": 62,
+        "special_attack": 85,
+        "special_defence": 66,
+        "speed": 55
+      },
+      "base_stat_total": 417,
+      "abilities": {
+        "slot_1": {
+          "donor_ability_id": 99,
+          "ability": "No Guard"
+        },
+        "slot_2": {
+          "donor_ability_id": 173,
+          "ability": "Strong Jaw"
+        },
+        "hidden": {
+          "donor_ability_id": 263,
+          "ability": "Dragon's Maw"
+        }
+      },
+      "catch_rate": 75,
+      "base_experience_yield": 154,
+      "ev_yield": {
+        "hp": 0,
+        "attack": 0,
+        "defence": 1,
+        "special_attack": 1,
+        "special_defence": 0,
+        "speed": 0
+      },
+      "held_items": {
+        "common_donor_item_id": null,
+        "rare_donor_item_id": null
+      },
+      "gender_ratio_byte": 127,
+      "egg_cycles": 25,
+      "base_friendship": 70,
+      "growth_rate": {
+        "id": 5,
+        "name": "Slow"
+      },
+      "egg_groups": [
+        "Undiscovered",
+        "Undiscovered"
+      ],
+      "pokedex": {
+        "category": "Predator",
+        "category_as_encoded": "Predator",
+        "height_dm": 11,
+        "weight_hg": 290,
+        "cry_donor_id": 684,
+        "description_paraphrase": "Hunts small prey while it grows; the orb on its neck helps it see at depth."
+      },
+      "evolutions": [
+        {
+          "trigger": "level_up",
+          "minimum_level": 64,
+          "target_key": "akueria",
+          "donor_target_species_id": 1612
+        }
+      ],
+      "learnsets": {
+        "level_up": [
+          {
+            "level": 1,
+            "donor_move_id": 145,
+            "move": "Bubble"
+          },
+          {
+            "level": 5,
+            "donor_move_id": 108,
+            "move": "Smokescreen"
+          },
+          {
+            "level": 9,
+            "donor_move_id": 43,
+            "move": "Leer"
+          },
+          {
+            "level": 13,
+            "donor_move_id": 55,
+            "move": "Water Gun"
+          },
+          {
+            "level": 17,
+            "donor_move_id": 239,
+            "move": "Twister"
+          },
+          {
+            "level": 21,
+            "donor_move_id": 61,
+            "move": "Bubble Beam"
+          },
+          {
+            "level": 26,
+            "donor_move_id": 116,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 31,
+            "donor_move_id": 362,
+            "move": "Brine"
+          },
+          {
+            "level": 38,
+            "donor_move_id": 97,
+            "move": "Agility"
+          },
+          {
+            "level": 45,
+            "donor_move_id": 406,
+            "move": "Dragon Pulse"
+          },
+          {
+            "level": 52,
+            "donor_move_id": 349,
+            "move": "Dragon Dance"
+          },
+          {
+            "level": 60,
+            "donor_move_id": 56,
+            "move": "Hydro Pump"
+          },
+          {
+            "level": 64,
+            "donor_move_id": 740,
+            "move": "Flip Turn"
+          },
+          {
+            "level": 76,
+            "donor_move_id": 59,
+            "move": "Blizzard"
+          },
+          {
+            "level": 90,
+            "donor_move_id": 231,
+            "move": "Iron Tail"
+          },
+          {
+            "level": 98,
+            "donor_move_id": 453,
+            "move": "Aqua Jet"
+          },
+          {
+            "level": 107,
+            "donor_move_id": 273,
+            "move": "Wish"
+          },
+          {
+            "level": 119,
+            "donor_move_id": 618,
+            "move": "Origin Pulse"
+          },
+          {
+            "level": 128,
+            "donor_move_id": 800,
+            "move": "Aqua Step"
+          },
+          {
+            "level": 135,
+            "donor_move_id": 789,
+            "move": "Ice Spinner"
+          },
+          {
+            "level": 147,
+            "donor_move_id": 762,
+            "move": "Wave Crash"
+          }
+        ],
+        "egg": [],
+        "egg_pointer_present": false,
+        "teachable_set": "kurusu-family"
+      }
+    },
+    {
+      "key": "akueria",
+      "name": "Akueria",
+      "opal_species_id": null,
+      "donor_species_id": 1612,
+      "donor_dex_number": 1039,
+      "donor_definition_offset": "0x9b0100",
+      "types": [
+        "Water",
+        "Dragon"
+      ],
+      "base_stats": {
+        "hp": 122,
+        "attack": 126,
+        "defence": 102,
+        "special_attack": 135,
+        "special_defence": 74,
+        "speed": 82
+      },
+      "base_stat_total": 641,
+      "abilities": {
+        "slot_1": {
+          "donor_ability_id": 99,
+          "ability": "No Guard"
+        },
+        "slot_2": {
+          "donor_ability_id": 173,
+          "ability": "Strong Jaw"
+        },
+        "hidden": {
+          "donor_ability_id": 263,
+          "ability": "Dragon's Maw"
+        }
+      },
+      "catch_rate": 75,
+      "base_experience_yield": 275,
+      "ev_yield": {
+        "hp": 0,
+        "attack": 1,
+        "defence": 0,
+        "special_attack": 1,
+        "special_defence": 1,
+        "speed": 0
+      },
+      "held_items": {
+        "common_donor_item_id": null,
+        "rare_donor_item_id": null
+      },
+      "gender_ratio_byte": 127,
+      "egg_cycles": 25,
+      "base_friendship": 70,
+      "growth_rate": {
+        "id": 5,
+        "name": "Slow"
+      },
+      "egg_groups": [
+        "Undiscovered",
+        "Undiscovered"
+      ],
+      "pokedex": {
+        "category": "Apex Predator",
+        "category_as_encoded": "ApexPredator",
+        "height_dm": 91,
+        "weight_hg": 5870,
+        "cry_donor_id": 642,
+        "description_paraphrase": "Thought extinct; an unmatched predator in the deep sea that even wild Gyarados avoid."
+      },
+      "evolutions": [],
+      "learnsets": {
+        "level_up": [
+          {
+            "level": 1,
+            "donor_move_id": 56,
+            "move": "Hydro Pump"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 281,
+            "move": "Yawn"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 145,
+            "move": "Bubble"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 108,
+            "move": "Smokescreen"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 55,
+            "move": "Water Gun"
+          },
+          {
+            "level": 9,
+            "donor_move_id": 401,
+            "move": "Aqua Tail"
+          },
+          {
+            "level": 13,
+            "donor_move_id": 407,
+            "move": "Dragon Rush"
+          },
+          {
+            "level": 17,
+            "donor_move_id": 239,
+            "move": "Twister"
+          },
+          {
+            "level": 21,
+            "donor_move_id": 61,
+            "move": "Bubble Beam"
+          },
+          {
+            "level": 26,
+            "donor_move_id": 116,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 31,
+            "donor_move_id": 362,
+            "move": "Brine"
+          },
+          {
+            "level": 38,
+            "donor_move_id": 97,
+            "move": "Agility"
+          },
+          {
+            "level": 45,
+            "donor_move_id": 406,
+            "move": "Dragon Pulse"
+          },
+          {
+            "level": 52,
+            "donor_move_id": 349,
+            "move": "Dragon Dance"
+          },
+          {
+            "level": 64,
+            "donor_move_id": 434,
+            "move": "Draco Meteor"
+          },
+          {
+            "level": 64,
+            "donor_move_id": 740,
+            "move": "Flip Turn"
+          },
+          {
+            "level": 76,
+            "donor_move_id": 59,
+            "move": "Blizzard"
+          },
+          {
+            "level": 90,
+            "donor_move_id": 231,
+            "move": "Iron Tail"
+          },
+          {
+            "level": 98,
+            "donor_move_id": 453,
+            "move": "Aqua Jet"
+          },
+          {
+            "level": 107,
+            "donor_move_id": 273,
+            "move": "Wish"
+          },
+          {
+            "level": 119,
+            "donor_move_id": 618,
+            "move": "Origin Pulse"
+          },
+          {
+            "level": 128,
+            "donor_move_id": 800,
+            "move": "Aqua Step"
+          },
+          {
+            "level": 135,
+            "donor_move_id": 789,
+            "move": "Ice Spinner"
+          },
+          {
+            "level": 147,
+            "donor_move_id": 762,
+            "move": "Wave Crash"
+          }
+        ],
+        "egg": [],
+        "egg_pointer_present": false,
+        "teachable_set": "kurusu-family"
+      }
+    }
+  ],
+  "shared_teachable_sets": {
+    "kurusu-family": [
+      {
+        "donor_move_id": 352,
+        "move": "Water Pulse",
+        "donor_machine_matches": [
+          "TM03"
+        ]
+      },
+      {
+        "donor_move_id": 92,
+        "move": "Toxic",
+        "donor_machine_matches": [
+          "TM06"
+        ]
+      },
+      {
+        "donor_move_id": 258,
+        "move": "Hail",
+        "donor_machine_matches": [
+          "TM07"
+        ]
+      },
+      {
+        "donor_move_id": 237,
+        "move": "Hidden Power",
+        "donor_machine_matches": [
+          "TM10"
+        ]
+      },
+      {
+        "donor_move_id": 58,
+        "move": "Ice Beam",
+        "donor_machine_matches": [
+          "TM13"
+        ]
+      },
+      {
+        "donor_move_id": 59,
+        "move": "Blizzard",
+        "donor_machine_matches": [
+          "TM14"
+        ]
+      },
+      {
+        "donor_move_id": 63,
+        "move": "Hyper Beam",
+        "donor_machine_matches": [
+          "TM15"
+        ]
+      },
+      {
+        "donor_move_id": 182,
+        "move": "Protect",
+        "donor_machine_matches": [
+          "TM17"
+        ]
+      },
+      {
+        "donor_move_id": 240,
+        "move": "Rain Dance",
+        "donor_machine_matches": [
+          "TM18"
+        ]
+      },
+      {
+        "donor_move_id": 218,
+        "move": "Frustration",
+        "donor_machine_matches": [
+          "TM21"
+        ]
+      },
+      {
+        "donor_move_id": 216,
+        "move": "Return",
+        "donor_machine_matches": [
+          "TM27"
+        ]
+      },
+      {
+        "donor_move_id": 104,
+        "move": "Double Team",
+        "donor_machine_matches": [
+          "TM32"
+        ]
+      },
+      {
+        "donor_move_id": 263,
+        "move": "Facade",
+        "donor_machine_matches": [
+          "TM42"
+        ]
+      },
+      {
+        "donor_move_id": 290,
+        "move": "Secret Power",
+        "donor_machine_matches": [
+          "TM43"
+        ]
+      },
+      {
+        "donor_move_id": 156,
+        "move": "Rest",
+        "donor_machine_matches": [
+          "TM44"
+        ]
+      },
+      {
+        "donor_move_id": 213,
+        "move": "Attract",
+        "donor_machine_matches": [
+          "TM45"
+        ]
+      },
+      {
+        "donor_move_id": 416,
+        "move": "Giga Impact",
+        "donor_machine_matches": [
+          "TM53"
+        ]
+      },
+      {
+        "donor_move_id": 503,
+        "move": "Scald",
+        "donor_machine_matches": [
+          "TM69"
+        ]
+      },
+      {
+        "donor_move_id": 207,
+        "move": "Swagger",
+        "donor_machine_matches": [
+          "TM89"
+        ]
+      },
+      {
+        "donor_move_id": 164,
+        "move": "Substitute",
+        "donor_machine_matches": [
+          "TM92"
+        ]
+      },
+      {
+        "donor_move_id": 430,
+        "move": "Flash Cannon",
+        "donor_machine_matches": [
+          "TM93"
+        ]
+      },
+      {
+        "donor_move_id": 362,
+        "move": "Brine",
+        "donor_machine_matches": [
+          "TM97"
+        ]
+      },
+      {
+        "donor_move_id": 406,
+        "move": "Dragon Pulse",
+        "donor_machine_matches": [
+          "TM99"
+        ]
+      },
+      {
+        "donor_move_id": 442,
+        "move": "Iron Head",
+        "donor_machine_matches": [
+          "TM115"
+        ]
+      },
+      {
+        "donor_move_id": 57,
+        "move": "Surf",
+        "donor_machine_matches": [
+          "HM03"
+        ]
+      },
+      {
+        "donor_move_id": 127,
+        "move": "Waterfall",
+        "donor_machine_matches": [
+          "HM07"
+        ]
+      },
+      {
+        "donor_move_id": 291,
+        "move": "Dive",
+        "donor_machine_matches": [
+          "HM08"
+        ]
+      },
+      {
+        "donor_move_id": 484,
+        "move": "Heavy Slam",
+        "donor_machine_matches": [
+          "TM120"
+        ]
+      },
+      {
+        "donor_move_id": 422,
+        "move": "Thunder Fang",
+        "donor_machine_matches": [
+          "TM124"
+        ]
+      },
+      {
+        "donor_move_id": 423,
+        "move": "Ice Fang",
+        "donor_machine_matches": [
+          "TM125"
+        ]
+      },
+      {
+        "donor_move_id": 424,
+        "move": "Fire Fang",
+        "donor_machine_matches": [
+          "TM126"
+        ]
+      },
+      {
+        "donor_move_id": 90,
+        "move": "Fissure",
+        "donor_machine_matches": [
+          "TM128"
+        ]
+      },
+      {
+        "donor_move_id": 414,
+        "move": "Earth Power",
+        "donor_machine_matches": [
+          "TM131"
+        ]
+      },
+      {
+        "donor_move_id": 311,
+        "move": "Weather Ball",
+        "donor_machine_matches": [
+          "TM136"
+        ]
+      },
+      {
+        "donor_move_id": 162,
+        "move": "Super Fang",
+        "donor_machine_matches": [
+          "TM137"
+        ]
+      },
+      {
+        "donor_move_id": 350,
+        "move": "Rock Blast",
+        "donor_machine_matches": [
+          "TM144"
+        ]
+      },
+      {
+        "donor_move_id": 34,
+        "move": "Body Slam",
+        "donor_machine_matches": [
+          "TM150"
+        ]
+      },
+      {
+        "donor_move_id": 333,
+        "move": "Icicle Spear",
+        "donor_machine_matches": [
+          "TM151"
+        ]
+      },
+      {
+        "donor_move_id": 329,
+        "move": "Sheer Cold",
+        "donor_machine_matches": [
+          "TM154"
+        ]
+      },
+      {
+        "donor_move_id": 492,
+        "move": "Foul Play",
+        "donor_machine_matches": [
+          "TM159"
+        ]
+      },
+      {
+        "donor_move_id": 32,
+        "move": "Horn Drill",
+        "donor_machine_matches": [
+          "TM160"
+        ]
+      },
+      {
+        "donor_move_id": 434,
+        "move": "Draco Meteor",
+        "donor_machine_matches": [
+          "TM161"
+        ]
+      },
+      {
+        "donor_move_id": 740,
+        "move": "Flip Turn",
+        "donor_machine_matches": [
+          "TM167"
+        ]
+      },
+      {
+        "donor_move_id": 196,
+        "move": "Icy Wind",
+        "donor_machine_matches": [
+          "TM168"
+        ]
+      },
+      {
+        "donor_move_id": 742,
+        "move": "Dual Wingbeat",
+        "donor_machine_matches": [
+          "TM169"
+        ]
+      },
+      {
+        "donor_move_id": 214,
+        "move": "Sleep Talk",
+        "donor_machine_matches": [
+          "TM172"
+        ]
+      },
+      {
+        "donor_move_id": 408,
+        "move": "Power Gem",
+        "donor_machine_matches": [
+          "TM173"
+        ]
+      },
+      {
+        "donor_move_id": 526,
+        "move": "Work Up",
+        "donor_machine_matches": [
+          "TM183"
+        ]
+      },
+      {
+        "donor_move_id": 727,
+        "move": "Scale Shot",
+        "donor_machine_matches": [
+          "TM187"
+        ]
+      },
+      {
+        "donor_move_id": 130,
+        "move": "Skull Bash",
+        "donor_machine_matches": [
+          "TM194"
+        ]
+      },
+      {
+        "donor_move_id": 82,
+        "move": "Dragon Rage",
+        "donor_machine_matches": [
+          "TM195"
+        ]
+      },
+      {
+        "donor_move_id": 38,
+        "move": "Double-Edge",
+        "donor_machine_matches": [
+          "TM196"
+        ]
+      },
+      {
+        "donor_move_id": 189,
+        "move": "Mud-Slap",
+        "donor_machine_matches": [
+          "TM198"
+        ]
+      },
+      {
+        "donor_move_id": 97,
+        "move": "Agility",
+        "donor_machine_matches": [
+          "TM199"
+        ]
+      },
+      {
+        "donor_move_id": 56,
+        "move": "Hydro Pump",
+        "donor_machine_matches": [
+          "TM200"
+        ]
+      },
+      {
+        "donor_move_id": 246,
+        "move": "Ancient Power",
+        "donor_machine_matches": [
+          "TM201"
+        ]
+      },
+      {
+        "donor_move_id": 704,
+        "move": "Body Press",
+        "donor_machine_matches": [
+          "TM202"
+        ]
+      },
+      {
+        "donor_move_id": 203,
+        "move": "Endure",
+        "donor_machine_matches": [
+          "TM207"
+        ]
+      },
+      {
+        "donor_move_id": 340,
+        "move": "Bounce",
+        "donor_machine_matches": [
+          "TM210"
+        ]
+      },
+      {
+        "donor_move_id": 392,
+        "move": "Aqua Ring",
+        "donor_machine_matches": [
+          "TM216"
+        ]
+      },
+      {
+        "donor_move_id": 489,
+        "move": "Coil",
+        "donor_machine_matches": [
+          "TM221"
+        ]
+      },
+      {
+        "donor_move_id": 276,
+        "move": "Superpower",
+        "donor_machine_matches": [
+          "TM227"
+        ]
+      },
+      {
+        "donor_move_id": 530,
+        "move": "Dual Chop",
+        "donor_machine_matches": [
+          "TM232"
+        ]
+      },
+      {
+        "donor_move_id": 330,
+        "move": "Muddy Water",
+        "donor_machine_matches": [
+          "TM233"
+        ]
+      },
+      {
+        "donor_move_id": 323,
+        "move": "Water Spout",
+        "donor_machine_matches": [
+          "TM237"
+        ]
+      },
+      {
+        "donor_move_id": 438,
+        "move": "Power Whip",
+        "donor_machine_matches": [
+          "TM239"
+        ]
+      },
+      {
+        "donor_move_id": 341,
+        "move": "Mud Shot",
+        "donor_machine_matches": [
+          "TM240"
+        ]
+      },
+      {
+        "donor_move_id": 117,
+        "move": "Bide",
+        "donor_machine_matches": [
+          "TM242"
+        ]
+      },
+      {
+        "donor_move_id": 267,
+        "move": "Nature Power",
+        "donor_machine_matches": [
+          "TM243"
+        ]
+      },
+      {
+        "donor_move_id": 231,
+        "move": "Iron Tail",
+        "donor_machine_matches": [
+          "TM23"
+        ]
+      }
+    ]
+  },
+  "notes": {
+    "machine_mapping": "Positional matches against the donor move-index array (246 TM entries followed by 8 HM entries). These are donor labels, not Opal assignments. Unmatched entries remain teachable by the source whitelist; a specific tutor or distribution channel was not verified.",
+    "level_cap": "Raw donor levels up to 147 are preserved. Opal support above Lv100 and move remapping have not been verified; no clamping, pruning or rebalance is proposed here.",
+    "assets": "No graphics, ROMs, saves or exact prose descriptions are embedded. Donor graphics remain staged separately.",
+    "encounters": "No Opal encounters, wild acquisition or game availability are assigned. Donor guide lists Kurusu as a Lake of Rage fisherman gift.",
+    "fixture": "An isolated Heart & Soul fixture verified evolution at Lv40 and Lv64, native Save, and cold Continue. Its retained stock abilities, learnsets and placeholder Dex slots are not the donor values in this file."
+  }
+}
