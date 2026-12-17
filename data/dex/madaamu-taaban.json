@@ -1,0 +1,2436 @@
+{
+  "format_version": 1,
+  "status": "donor_metadata_staged_for_opal_no_engine_installation",
+  "source": {
+    "game": "Team Rocket Edition (DragonsDen)",
+    "build": "unofficial English 3.06",
+    "sha256": "5a02069e9e1166290eb84ea98835158c54a91987ff81d26c210832b238a077ca",
+    "public_cross_checks": {
+      "stats_types_abilities": "https://dragonsessentials.com/posts/nuevos-pokemon-statstiposhabilidades",
+      "obtainability": "https://dragonsessentials.com/posts/obtencion-de-todos-los-pokemon"
+    }
+  },
+  "species": [
+    {
+      "key": "farfetchd-kanto",
+      "name": "Farfetch'd",
+      "form": "Kantonian",
+      "role": "donor_reference_only",
+      "opal_species_id": null,
+      "donor_species_id": 83,
+      "donor_dex_number": 83,
+      "donor_definition_offset": "0x971598",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "base_stats": {
+        "hp": 52,
+        "attack": 90,
+        "defence": 55,
+        "special_attack": 58,
+        "special_defence": 62,
+        "speed": 60
+      },
+      "base_stat_total": 377,
+      "abilities": {
+        "slot_1": {
+          "donor_ability_id": 51,
+          "ability": "Keen Eye"
+        },
+        "slot_2": {
+          "donor_ability_id": 39,
+          "ability": "Inner Focus"
+        },
+        "hidden": {
+          "donor_ability_id": 128,
+          "ability": "Defiant"
+        }
+      },
+      "catch_rate": 45,
+      "base_experience_yield": 94,
+      "ev_yield": {
+        "hp": 0,
+        "attack": 1,
+        "defence": 0,
+        "special_attack": 0,
+        "special_defence": 0,
+        "speed": 0
+      },
+      "held_items": {
+        "common_donor_item_id": null,
+        "rare_donor_item_id": 410
+      },
+      "gender_ratio_byte": 127,
+      "egg_cycles": 20,
+      "base_friendship": 50,
+      "growth_rate": {
+        "id": 0,
+        "name": "Medium Fast"
+      },
+      "egg_groups": [
+        "Flying",
+        "Field"
+      ],
+      "pokedex": {
+        "category": "Wild Duck",
+        "height_dm": 8,
+        "weight_hg": 150,
+        "cry_donor_id": 94,
+        "description_paraphrase": "Its plant stalk is important enough that it fights rivals over particularly good ones."
+      },
+      "learnsets": {
+        "level_up": [
+          {
+            "level": 1,
+            "donor_move_id": 64,
+            "move": "Peck"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 28,
+            "move": "Sand Attack"
+          },
+          {
+            "level": 5,
+            "donor_move_id": 43,
+            "move": "Leer"
+          },
+          {
+            "level": 10,
+            "donor_move_id": 210,
+            "move": "Fury Cutter"
+          },
+          {
+            "level": 15,
+            "donor_move_id": 15,
+            "move": "Cut"
+          },
+          {
+            "level": 20,
+            "donor_move_id": 332,
+            "move": "Aerial Ace"
+          },
+          {
+            "level": 25,
+            "donor_move_id": 314,
+            "move": "Air Cutter"
+          },
+          {
+            "level": 30,
+            "donor_move_id": 282,
+            "move": "Knock Off"
+          },
+          {
+            "level": 35,
+            "donor_move_id": 206,
+            "move": "False Swipe"
+          },
+          {
+            "level": 40,
+            "donor_move_id": 163,
+            "move": "Slash"
+          },
+          {
+            "level": 45,
+            "donor_move_id": 14,
+            "move": "Swords Dance"
+          },
+          {
+            "level": 50,
+            "donor_move_id": 403,
+            "move": "Air Slash"
+          },
+          {
+            "level": 55,
+            "donor_move_id": 348,
+            "move": "Leaf Blade"
+          },
+          {
+            "level": 60,
+            "donor_move_id": 97,
+            "move": "Agility"
+          },
+          {
+            "level": 65,
+            "donor_move_id": 413,
+            "move": "Brave Bird"
+          },
+          {
+            "level": 79,
+            "donor_move_id": 821,
+            "move": "Aqua Cutter"
+          },
+          {
+            "level": 92,
+            "donor_move_id": 838,
+            "move": "Mighty Cleave"
+          },
+          {
+            "level": 101,
+            "donor_move_id": 427,
+            "move": "Psycho Cut"
+          },
+          {
+            "level": 131,
+            "donor_move_id": 811,
+            "move": "Trailblaze"
+          },
+          {
+            "level": 141,
+            "donor_move_id": 827,
+            "move": "Psyblade"
+          }
+        ],
+        "egg": [
+          {
+            "donor_move_id": 211,
+            "move": "Steel Wing"
+          },
+          {
+            "donor_move_id": 193,
+            "move": "Foresight"
+          },
+          {
+            "donor_move_id": 119,
+            "move": "Mirror Move"
+          },
+          {
+            "donor_move_id": 16,
+            "move": "Gust"
+          },
+          {
+            "donor_move_id": 98,
+            "move": "Quick Attack"
+          },
+          {
+            "donor_move_id": 175,
+            "move": "Flail"
+          },
+          {
+            "donor_move_id": 297,
+            "move": "Feather Dance"
+          },
+          {
+            "donor_move_id": 174,
+            "move": "Curse"
+          },
+          {
+            "donor_move_id": 343,
+            "move": "Covet"
+          },
+          {
+            "donor_move_id": 189,
+            "move": "Mud-Slap"
+          },
+          {
+            "donor_move_id": 400,
+            "move": "Night Slash"
+          },
+          {
+            "donor_move_id": 348,
+            "move": "Leaf Blade"
+          },
+          {
+            "donor_move_id": 279,
+            "move": "Revenge"
+          },
+          {
+            "donor_move_id": 355,
+            "move": "Roost"
+          },
+          {
+            "donor_move_id": 376,
+            "move": "Trump Card"
+          },
+          {
+            "donor_move_id": 493,
+            "move": "Simple Beam"
+          },
+          {
+            "donor_move_id": 623,
+            "move": "First Impression"
+          },
+          {
+            "donor_move_id": 515,
+            "move": "Final Gambit"
+          }
+        ],
+        "egg_pointer_present": true,
+        "teachable": [
+          {
+            "donor_move_id": 92,
+            "move": "Toxic",
+            "donor_machine_matches": [
+              "TM06"
+            ]
+          },
+          {
+            "donor_move_id": 237,
+            "move": "Hidden Power",
+            "donor_machine_matches": [
+              "TM10"
+            ]
+          },
+          {
+            "donor_move_id": 241,
+            "move": "Sunny Day",
+            "donor_machine_matches": [
+              "TM11"
+            ]
+          },
+          {
+            "donor_move_id": 182,
+            "move": "Protect",
+            "donor_machine_matches": [
+              "TM17"
+            ]
+          },
+          {
+            "donor_move_id": 218,
+            "move": "Frustration",
+            "donor_machine_matches": [
+              "TM21"
+            ]
+          },
+          {
+            "donor_move_id": 231,
+            "move": "Iron Tail",
+            "donor_machine_matches": [
+              "TM23"
+            ]
+          },
+          {
+            "donor_move_id": 216,
+            "move": "Return",
+            "donor_machine_matches": [
+              "TM27"
+            ]
+          },
+          {
+            "donor_move_id": 104,
+            "move": "Double Team",
+            "donor_machine_matches": [
+              "TM32"
+            ]
+          },
+          {
+            "donor_move_id": 115,
+            "move": "Reflect",
+            "donor_machine_matches": [
+              "TM33"
+            ]
+          },
+          {
+            "donor_move_id": 332,
+            "move": "Aerial Ace",
+            "donor_machine_matches": [
+              "TM40"
+            ]
+          },
+          {
+            "donor_move_id": 263,
+            "move": "Facade",
+            "donor_machine_matches": [
+              "TM42"
+            ]
+          },
+          {
+            "donor_move_id": 290,
+            "move": "Secret Power",
+            "donor_machine_matches": [
+              "TM43"
+            ]
+          },
+          {
+            "donor_move_id": 156,
+            "move": "Rest",
+            "donor_machine_matches": [
+              "TM44"
+            ]
+          },
+          {
+            "donor_move_id": 213,
+            "move": "Attract",
+            "donor_machine_matches": [
+              "TM45"
+            ]
+          },
+          {
+            "donor_move_id": 168,
+            "move": "Thief",
+            "donor_machine_matches": [
+              "TM46"
+            ]
+          },
+          {
+            "donor_move_id": 211,
+            "move": "Steel Wing",
+            "donor_machine_matches": [
+              "TM47"
+            ]
+          },
+          {
+            "donor_move_id": 512,
+            "move": "Acrobatics",
+            "donor_machine_matches": [
+              "TM52"
+            ]
+          },
+          {
+            "donor_move_id": 355,
+            "move": "Roost",
+            "donor_machine_matches": [
+              "TM61"
+            ]
+          },
+          {
+            "donor_move_id": 206,
+            "move": "False Swipe",
+            "donor_machine_matches": [
+              "TM68"
+            ]
+          },
+          {
+            "donor_move_id": 514,
+            "move": "Retaliate",
+            "donor_machine_matches": [
+              "TM76"
+            ]
+          },
+          {
+            "donor_move_id": 14,
+            "move": "Swords Dance",
+            "donor_machine_matches": [
+              "TM81"
+            ]
+          },
+          {
+            "donor_move_id": 398,
+            "move": "Poison Jab",
+            "donor_machine_matches": [
+              "TM87"
+            ]
+          },
+          {
+            "donor_move_id": 207,
+            "move": "Swagger",
+            "donor_machine_matches": [
+              "TM89"
+            ]
+          },
+          {
+            "donor_move_id": 365,
+            "move": "Pluck",
+            "donor_machine_matches": [
+              "TM90"
+            ]
+          },
+          {
+            "donor_move_id": 369,
+            "move": "U-turn",
+            "donor_machine_matches": [
+              "TM91"
+            ]
+          },
+          {
+            "donor_move_id": 164,
+            "move": "Substitute",
+            "donor_machine_matches": [
+              "TM92"
+            ]
+          },
+          {
+            "donor_move_id": 656,
+            "move": "Brutal Swing",
+            "donor_machine_matches": [
+              "TM101"
+            ]
+          },
+          {
+            "donor_move_id": 143,
+            "move": "Sky Attack",
+            "donor_machine_matches": [
+              "TM110"
+            ]
+          },
+          {
+            "donor_move_id": 366,
+            "move": "Tailwind",
+            "donor_machine_matches": [
+              "TM113"
+            ]
+          },
+          {
+            "donor_move_id": 15,
+            "move": "Cut",
+            "donor_machine_matches": [
+              "HM01"
+            ]
+          },
+          {
+            "donor_move_id": 19,
+            "move": "Fly",
+            "donor_machine_matches": [
+              "HM02"
+            ]
+          },
+          {
+            "donor_move_id": 632,
+            "move": "Solar Blade",
+            "donor_machine_matches": [
+              "TM123"
+            ]
+          },
+          {
+            "donor_move_id": 174,
+            "move": "Curse",
+            "donor_machine_matches": [
+              "TM134"
+            ]
+          },
+          {
+            "donor_move_id": 410,
+            "move": "Vacuum Wave",
+            "donor_machine_matches": [
+              "TM135"
+            ]
+          },
+          {
+            "donor_move_id": 737,
+            "move": "Poltergeist",
+            "donor_machine_matches": [
+              "TM140"
+            ]
+          },
+          {
+            "donor_move_id": 350,
+            "move": "Rock Blast",
+            "donor_machine_matches": [
+              "TM144"
+            ]
+          },
+          {
+            "donor_move_id": 34,
+            "move": "Body Slam",
+            "donor_machine_matches": [
+              "TM150"
+            ]
+          },
+          {
+            "donor_move_id": 427,
+            "move": "Psycho Cut",
+            "donor_machine_matches": [
+              "TM153"
+            ]
+          },
+          {
+            "donor_move_id": 12,
+            "move": "Guillotine",
+            "donor_machine_matches": [
+              "TM156"
+            ]
+          },
+          {
+            "donor_move_id": 492,
+            "move": "Foul Play",
+            "donor_machine_matches": [
+              "TM159"
+            ]
+          },
+          {
+            "donor_move_id": 731,
+            "move": "Grassy Glide",
+            "donor_machine_matches": [
+              "TM163"
+            ]
+          },
+          {
+            "donor_move_id": 742,
+            "move": "Dual Wingbeat",
+            "donor_machine_matches": [
+              "TM169"
+            ]
+          },
+          {
+            "donor_move_id": 214,
+            "move": "Sleep Talk",
+            "donor_machine_matches": [
+              "TM172"
+            ]
+          },
+          {
+            "donor_move_id": 179,
+            "move": "Reversal",
+            "donor_machine_matches": [
+              "TM174"
+            ]
+          },
+          {
+            "donor_move_id": 370,
+            "move": "Close Combat",
+            "donor_machine_matches": [
+              "TM175"
+            ]
+          },
+          {
+            "donor_move_id": 402,
+            "move": "Seed Bomb",
+            "donor_machine_matches": [
+              "TM180"
+            ]
+          },
+          {
+            "donor_move_id": 13,
+            "move": "Razor Wind",
+            "donor_machine_matches": [
+              "TM182"
+            ]
+          },
+          {
+            "donor_move_id": 526,
+            "move": "Work Up",
+            "donor_machine_matches": [
+              "TM183"
+            ]
+          },
+          {
+            "donor_move_id": 282,
+            "move": "Knock Off",
+            "donor_machine_matches": [
+              "TM186"
+            ]
+          },
+          {
+            "donor_move_id": 38,
+            "move": "Double-Edge",
+            "donor_machine_matches": [
+              "TM196"
+            ]
+          },
+          {
+            "donor_move_id": 189,
+            "move": "Mud-Slap",
+            "donor_machine_matches": [
+              "TM198"
+            ]
+          },
+          {
+            "donor_move_id": 97,
+            "move": "Agility",
+            "donor_machine_matches": [
+              "TM199"
+            ]
+          },
+          {
+            "donor_move_id": 704,
+            "move": "Body Press",
+            "donor_machine_matches": [
+              "TM202"
+            ]
+          },
+          {
+            "donor_move_id": 466,
+            "move": "Ominous Wind",
+            "donor_machine_matches": [
+              "TM206"
+            ]
+          },
+          {
+            "donor_move_id": 203,
+            "move": "Endure",
+            "donor_machine_matches": [
+              "TM207"
+            ]
+          },
+          {
+            "donor_move_id": 432,
+            "move": "Defog",
+            "donor_machine_matches": [
+              "TM209"
+            ]
+          },
+          {
+            "donor_move_id": 413,
+            "move": "Brave Bird",
+            "donor_machine_matches": [
+              "TM218"
+            ]
+          },
+          {
+            "donor_move_id": 276,
+            "move": "Superpower",
+            "donor_machine_matches": [
+              "TM227"
+            ]
+          },
+          {
+            "donor_move_id": 348,
+            "move": "Leaf Blade",
+            "donor_machine_matches": [
+              "TM229"
+            ]
+          },
+          {
+            "donor_move_id": 530,
+            "move": "Dual Chop",
+            "donor_machine_matches": [
+              "TM232"
+            ]
+          },
+          {
+            "donor_move_id": 117,
+            "move": "Bide",
+            "donor_machine_matches": [
+              "TM242"
+            ]
+          },
+          {
+            "donor_move_id": 267,
+            "move": "Nature Power",
+            "donor_machine_matches": [
+              "TM243"
+            ]
+          },
+          {
+            "donor_move_id": 533,
+            "move": "Sacred Sword",
+            "donor_machine_matches": [
+              "TM246"
+            ]
+          }
+        ]
+      },
+      "donor_evolution_rows": [
+        {
+          "method_code": 3,
+          "parameter": 870,
+          "target_donor_species_id": 979,
+          "extra": 0
+        },
+        {
+          "method_code": 14928,
+          "parameter": 2138,
+          "target_donor_species_id": 18504,
+          "extra": 2206
+        },
+        {
+          "method_code": 1,
+          "parameter": 5,
+          "target_donor_species_id": 0,
+          "extra": 5
+        },
+        {
+          "method_code": 1,
+          "parameter": 5,
+          "target_donor_species_id": 0,
+          "extra": 15
+        },
+        {
+          "method_code": 1,
+          "parameter": 5,
+          "target_donor_species_id": 0,
+          "extra": 5
+        },
+        {
+          "method_code": 1,
+          "parameter": 5,
+          "target_donor_species_id": 0,
+          "extra": 15
+        },
+        {
+          "method_code": 1,
+          "parameter": 5,
+          "target_donor_species_id": 0,
+          "extra": 5
+        },
+        {
+          "method_code": 1,
+          "parameter": 5,
+          "target_donor_species_id": 0,
+          "extra": 5
+        }
+      ]
+    },
+    {
+      "key": "taaban",
+      "name": "Taaban",
+      "form": null,
+      "role": "new_opal_dex_candidate",
+      "opal_species_id": null,
+      "donor_species_id": 1616,
+      "donor_dex_number": 1043,
+      "donor_definition_offset": "0x9b03a0",
+      "types": [
+        "Water",
+        "Ghost"
+      ],
+      "base_stats": {
+        "hp": 95,
+        "attack": 95,
+        "defence": 180,
+        "special_attack": 85,
+        "special_defence": 55,
+        "speed": 30
+      },
+      "base_stat_total": 540,
+      "abilities": {
+        "slot_1": {
+          "donor_ability_id": 130,
+          "ability": "Cursed Body"
+        },
+        "slot_2": {
+          "donor_ability_id": 92,
+          "ability": "Skill Link"
+        },
+        "hidden": {
+          "donor_ability_id": 144,
+          "ability": "Regenerator"
+        }
+      },
+      "catch_rate": 75,
+      "base_experience_yield": 204,
+      "ev_yield": {
+        "hp": 0,
+        "attack": 0,
+        "defence": 2,
+        "special_attack": 0,
+        "special_defence": 0,
+        "speed": 0
+      },
+      "held_items": {
+        "common_donor_item_id": null,
+        "rare_donor_item_id": null
+      },
+      "gender_ratio_byte": 127,
+      "egg_cycles": 25,
+      "base_friendship": 35,
+      "growth_rate": {
+        "id": 0,
+        "name": "Medium Fast"
+      },
+      "egg_groups": [
+        "Undiscovered",
+        "Undiscovered"
+      ],
+      "pokedex": {
+        "category": "Bivalve",
+        "height_dm": 15,
+        "weight_hg": 585,
+        "cry_donor_id": 102,
+        "description_paraphrase": "After its Slowbro dies, the Shellder attached to it gains its own awareness and retains some of Slowbro’s powers."
+      },
+      "learnsets": {
+        "level_up": [
+          {
+            "level": 1,
+            "donor_move_id": 110,
+            "move": "Withdraw"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 333,
+            "move": "Icicle Spear"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 174,
+            "move": "Curse"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 281,
+            "move": "Yawn"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 33,
+            "move": "Tackle"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 350,
+            "move": "Rock Blast"
+          },
+          {
+            "level": 5,
+            "donor_move_id": 45,
+            "move": "Growl"
+          },
+          {
+            "level": 9,
+            "donor_move_id": 55,
+            "move": "Water Gun"
+          },
+          {
+            "level": 14,
+            "donor_move_id": 93,
+            "move": "Confusion"
+          },
+          {
+            "level": 19,
+            "donor_move_id": 50,
+            "move": "Disable"
+          },
+          {
+            "level": 23,
+            "donor_move_id": 29,
+            "move": "Headbutt"
+          },
+          {
+            "level": 28,
+            "donor_move_id": 352,
+            "move": "Water Pulse"
+          },
+          {
+            "level": 32,
+            "donor_move_id": 428,
+            "move": "Zen Headbutt"
+          },
+          {
+            "level": 36,
+            "donor_move_id": 303,
+            "move": "Slack Off"
+          },
+          {
+            "level": 43,
+            "donor_move_id": 133,
+            "move": "Amnesia"
+          },
+          {
+            "level": 49,
+            "donor_move_id": 94,
+            "move": "Psychic"
+          },
+          {
+            "level": 55,
+            "donor_move_id": 240,
+            "move": "Rain Dance"
+          },
+          {
+            "level": 62,
+            "donor_move_id": 244,
+            "move": "Psych Up"
+          },
+          {
+            "level": 68,
+            "donor_move_id": 664,
+            "move": "Liquidation"
+          },
+          {
+            "level": 80,
+            "donor_move_id": 737,
+            "move": "Poltergeist"
+          },
+          {
+            "level": 92,
+            "donor_move_id": 504,
+            "move": "Shell Smash"
+          },
+          {
+            "level": 105,
+            "donor_move_id": 331,
+            "move": "Bullet Seed"
+          },
+          {
+            "level": 112,
+            "donor_move_id": 594,
+            "move": "Water Shuriken"
+          },
+          {
+            "level": 121,
+            "donor_move_id": 624,
+            "move": "Baneful Bunker"
+          },
+          {
+            "level": 135,
+            "donor_move_id": 782,
+            "move": "Last Respects"
+          },
+          {
+            "level": 143,
+            "donor_move_id": 729,
+            "move": "Shell Side Arm"
+          }
+        ],
+        "egg": [],
+        "egg_pointer_present": false,
+        "teachable": [
+          {
+            "donor_move_id": 352,
+            "move": "Water Pulse",
+            "donor_machine_matches": [
+              "TM03"
+            ]
+          },
+          {
+            "donor_move_id": 347,
+            "move": "Calm Mind",
+            "donor_machine_matches": [
+              "TM04"
+            ]
+          },
+          {
+            "donor_move_id": 92,
+            "move": "Toxic",
+            "donor_machine_matches": [
+              "TM06"
+            ]
+          },
+          {
+            "donor_move_id": 258,
+            "move": "Hail",
+            "donor_machine_matches": [
+              "TM07"
+            ]
+          },
+          {
+            "donor_move_id": 237,
+            "move": "Hidden Power",
+            "donor_machine_matches": [
+              "TM10"
+            ]
+          },
+          {
+            "donor_move_id": 241,
+            "move": "Sunny Day",
+            "donor_machine_matches": [
+              "TM11"
+            ]
+          },
+          {
+            "donor_move_id": 58,
+            "move": "Ice Beam",
+            "donor_machine_matches": [
+              "TM13"
+            ]
+          },
+          {
+            "donor_move_id": 59,
+            "move": "Blizzard",
+            "donor_machine_matches": [
+              "TM14"
+            ]
+          },
+          {
+            "donor_move_id": 63,
+            "move": "Hyper Beam",
+            "donor_machine_matches": [
+              "TM15"
+            ]
+          },
+          {
+            "donor_move_id": 113,
+            "move": "Light Screen",
+            "donor_machine_matches": [
+              "TM16"
+            ]
+          },
+          {
+            "donor_move_id": 182,
+            "move": "Protect",
+            "donor_machine_matches": [
+              "TM17"
+            ]
+          },
+          {
+            "donor_move_id": 240,
+            "move": "Rain Dance",
+            "donor_machine_matches": [
+              "TM18"
+            ]
+          },
+          {
+            "donor_move_id": 219,
+            "move": "Safeguard",
+            "donor_machine_matches": [
+              "TM20"
+            ]
+          },
+          {
+            "donor_move_id": 218,
+            "move": "Frustration",
+            "donor_machine_matches": [
+              "TM21"
+            ]
+          },
+          {
+            "donor_move_id": 231,
+            "move": "Iron Tail",
+            "donor_machine_matches": [
+              "TM23"
+            ]
+          },
+          {
+            "donor_move_id": 89,
+            "move": "Earthquake",
+            "donor_machine_matches": [
+              "TM26"
+            ]
+          },
+          {
+            "donor_move_id": 216,
+            "move": "Return",
+            "donor_machine_matches": [
+              "TM27"
+            ]
+          },
+          {
+            "donor_move_id": 91,
+            "move": "Dig",
+            "donor_machine_matches": [
+              "TM28"
+            ]
+          },
+          {
+            "donor_move_id": 94,
+            "move": "Psychic",
+            "donor_machine_matches": [
+              "TM29"
+            ]
+          },
+          {
+            "donor_move_id": 247,
+            "move": "Shadow Ball",
+            "donor_machine_matches": [
+              "TM30"
+            ]
+          },
+          {
+            "donor_move_id": 280,
+            "move": "Brick Break",
+            "donor_machine_matches": [
+              "TM31"
+            ]
+          },
+          {
+            "donor_move_id": 104,
+            "move": "Double Team",
+            "donor_machine_matches": [
+              "TM32"
+            ]
+          },
+          {
+            "donor_move_id": 53,
+            "move": "Flamethrower",
+            "donor_machine_matches": [
+              "TM35"
+            ]
+          },
+          {
+            "donor_move_id": 126,
+            "move": "Fire Blast",
+            "donor_machine_matches": [
+              "TM38"
+            ]
+          },
+          {
+            "donor_move_id": 263,
+            "move": "Facade",
+            "donor_machine_matches": [
+              "TM42"
+            ]
+          },
+          {
+            "donor_move_id": 290,
+            "move": "Secret Power",
+            "donor_machine_matches": [
+              "TM43"
+            ]
+          },
+          {
+            "donor_move_id": 156,
+            "move": "Rest",
+            "donor_machine_matches": [
+              "TM44"
+            ]
+          },
+          {
+            "donor_move_id": 213,
+            "move": "Attract",
+            "donor_machine_matches": [
+              "TM45"
+            ]
+          },
+          {
+            "donor_move_id": 285,
+            "move": "Skill Swap",
+            "donor_machine_matches": [
+              "TM48"
+            ]
+          },
+          {
+            "donor_move_id": 411,
+            "move": "Focus Blast",
+            "donor_machine_matches": [
+              "TM51"
+            ]
+          },
+          {
+            "donor_move_id": 416,
+            "move": "Giga Impact",
+            "donor_machine_matches": [
+              "TM53"
+            ]
+          },
+          {
+            "donor_move_id": 473,
+            "move": "Psyshock",
+            "donor_machine_matches": [
+              "TM60"
+            ]
+          },
+          {
+            "donor_move_id": 497,
+            "move": "Echoed Voice",
+            "donor_machine_matches": [
+              "TM66"
+            ]
+          },
+          {
+            "donor_move_id": 503,
+            "move": "Scald",
+            "donor_machine_matches": [
+              "TM69"
+            ]
+          },
+          {
+            "donor_move_id": 86,
+            "move": "Thunder Wave",
+            "donor_machine_matches": [
+              "TM79"
+            ]
+          },
+          {
+            "donor_move_id": 523,
+            "move": "Bulldoze",
+            "donor_machine_matches": [
+              "TM83"
+            ]
+          },
+          {
+            "donor_move_id": 157,
+            "move": "Rock Slide",
+            "donor_machine_matches": [
+              "TM85"
+            ]
+          },
+          {
+            "donor_move_id": 525,
+            "move": "Dragon Tail",
+            "donor_machine_matches": [
+              "TM86"
+            ]
+          },
+          {
+            "donor_move_id": 447,
+            "move": "Grass Knot",
+            "donor_machine_matches": [
+              "TM88"
+            ]
+          },
+          {
+            "donor_move_id": 207,
+            "move": "Swagger",
+            "donor_machine_matches": [
+              "TM89"
+            ]
+          },
+          {
+            "donor_move_id": 164,
+            "move": "Substitute",
+            "donor_machine_matches": [
+              "TM92"
+            ]
+          },
+          {
+            "donor_move_id": 433,
+            "move": "Trick Room",
+            "donor_machine_matches": [
+              "TM94"
+            ]
+          },
+          {
+            "donor_move_id": 419,
+            "move": "Avalanche",
+            "donor_machine_matches": [
+              "TM96"
+            ]
+          },
+          {
+            "donor_move_id": 362,
+            "move": "Brine",
+            "donor_machine_matches": [
+              "TM97"
+            ]
+          },
+          {
+            "donor_move_id": 409,
+            "move": "Drain Punch",
+            "donor_machine_matches": [
+              "TM98"
+            ]
+          },
+          {
+            "donor_move_id": 612,
+            "move": "Power-Up Punch",
+            "donor_machine_matches": [
+              "TM106"
+            ]
+          },
+          {
+            "donor_move_id": 8,
+            "move": "Ice Punch",
+            "donor_machine_matches": [
+              "TM107"
+            ]
+          },
+          {
+            "donor_move_id": 9,
+            "move": "Thunder Punch",
+            "donor_machine_matches": [
+              "TM108"
+            ]
+          },
+          {
+            "donor_move_id": 7,
+            "move": "Fire Punch",
+            "donor_machine_matches": [
+              "TM109"
+            ]
+          },
+          {
+            "donor_move_id": 149,
+            "move": "Psywave",
+            "donor_machine_matches": [
+              "TM111"
+            ]
+          },
+          {
+            "donor_move_id": 641,
+            "move": "Psychic Terrain",
+            "donor_machine_matches": [
+              "TM118"
+            ]
+          },
+          {
+            "donor_move_id": 57,
+            "move": "Surf",
+            "donor_machine_matches": [
+              "HM03"
+            ]
+          },
+          {
+            "donor_move_id": 70,
+            "move": "Strength",
+            "donor_machine_matches": [
+              "HM04"
+            ]
+          },
+          {
+            "donor_move_id": 148,
+            "move": "Flash",
+            "donor_machine_matches": [
+              "HM05"
+            ]
+          },
+          {
+            "donor_move_id": 249,
+            "move": "Rock Smash",
+            "donor_machine_matches": [
+              "HM06"
+            ]
+          },
+          {
+            "donor_move_id": 291,
+            "move": "Dive",
+            "donor_machine_matches": [
+              "HM08"
+            ]
+          },
+          {
+            "donor_move_id": 484,
+            "move": "Heavy Slam",
+            "donor_machine_matches": [
+              "TM120"
+            ]
+          },
+          {
+            "donor_move_id": 417,
+            "move": "Nasty Plot",
+            "donor_machine_matches": [
+              "TM132"
+            ]
+          },
+          {
+            "donor_move_id": 410,
+            "move": "Vacuum Wave",
+            "donor_machine_matches": [
+              "TM135"
+            ]
+          },
+          {
+            "donor_move_id": 311,
+            "move": "Weather Ball",
+            "donor_machine_matches": [
+              "TM136"
+            ]
+          },
+          {
+            "donor_move_id": 271,
+            "move": "Trick",
+            "donor_machine_matches": [
+              "TM142"
+            ]
+          },
+          {
+            "donor_move_id": 500,
+            "move": "Stored Power",
+            "donor_machine_matches": [
+              "TM145"
+            ]
+          },
+          {
+            "donor_move_id": 138,
+            "move": "Dream Eater",
+            "donor_machine_matches": [
+              "TM148"
+            ]
+          },
+          {
+            "donor_move_id": 595,
+            "move": "Mystical Fire",
+            "donor_machine_matches": [
+              "TM152"
+            ]
+          },
+          {
+            "donor_move_id": 427,
+            "move": "Psycho Cut",
+            "donor_machine_matches": [
+              "TM153"
+            ]
+          },
+          {
+            "donor_move_id": 423,
+            "move": "Ice Fang",
+            "donor_machine_matches": [
+              "TM125"
+            ]
+          },
+          {
+            "donor_move_id": 174,
+            "move": "Curse",
+            "donor_machine_matches": [
+              "TM134"
+            ]
+          },
+          {
+            "donor_move_id": 737,
+            "move": "Poltergeist",
+            "donor_machine_matches": [
+              "TM140"
+            ]
+          },
+          {
+            "donor_move_id": 350,
+            "move": "Rock Blast",
+            "donor_machine_matches": [
+              "TM144"
+            ]
+          },
+          {
+            "donor_move_id": 34,
+            "move": "Body Slam",
+            "donor_machine_matches": [
+              "TM150"
+            ]
+          },
+          {
+            "donor_move_id": 333,
+            "move": "Icicle Spear",
+            "donor_machine_matches": [
+              "TM151"
+            ]
+          },
+          {
+            "donor_move_id": 329,
+            "move": "Sheer Cold",
+            "donor_machine_matches": [
+              "TM154"
+            ]
+          },
+          {
+            "donor_move_id": 42,
+            "move": "Pin Missile",
+            "donor_machine_matches": [
+              "TM157"
+            ]
+          },
+          {
+            "donor_move_id": 191,
+            "move": "Spikes",
+            "donor_machine_matches": [
+              "TM177"
+            ]
+          },
+          {
+            "donor_move_id": 334,
+            "move": "Iron Defense",
+            "donor_machine_matches": [
+              "TM178"
+            ]
+          },
+          {
+            "donor_move_id": 282,
+            "move": "Knock Off",
+            "donor_machine_matches": [
+              "TM186"
+            ]
+          },
+          {
+            "donor_move_id": 246,
+            "move": "Ancient Power",
+            "donor_machine_matches": [
+              "TM201"
+            ]
+          },
+          {
+            "donor_move_id": 504,
+            "move": "Shell Smash",
+            "donor_machine_matches": [
+              "TM231"
+            ]
+          },
+          {
+            "donor_move_id": 530,
+            "move": "Dual Chop",
+            "donor_machine_matches": [
+              "TM232"
+            ]
+          },
+          {
+            "donor_move_id": 725,
+            "move": "Expanding Force",
+            "donor_machine_matches": [
+              "TM165"
+            ]
+          },
+          {
+            "donor_move_id": 133,
+            "move": "Amnesia",
+            "donor_machine_matches": [
+              "TM166"
+            ]
+          },
+          {
+            "donor_move_id": 740,
+            "move": "Flip Turn",
+            "donor_machine_matches": [
+              "TM167"
+            ]
+          },
+          {
+            "donor_move_id": 196,
+            "move": "Icy Wind",
+            "donor_machine_matches": [
+              "TM168"
+            ]
+          },
+          {
+            "donor_move_id": 100,
+            "move": "Teleport",
+            "donor_machine_matches": [
+              "TM171"
+            ]
+          },
+          {
+            "donor_move_id": 214,
+            "move": "Sleep Talk",
+            "donor_machine_matches": [
+              "TM172"
+            ]
+          },
+          {
+            "donor_move_id": 408,
+            "move": "Power Gem",
+            "donor_machine_matches": [
+              "TM173"
+            ]
+          },
+          {
+            "donor_move_id": 179,
+            "move": "Reversal",
+            "donor_machine_matches": [
+              "TM174"
+            ]
+          },
+          {
+            "donor_move_id": 227,
+            "move": "Encore",
+            "donor_machine_matches": [
+              "TM179"
+            ]
+          },
+          {
+            "donor_move_id": 660,
+            "move": "Psychic Fangs",
+            "donor_machine_matches": [
+              "TM181"
+            ]
+          },
+          {
+            "donor_move_id": 526,
+            "move": "Work Up",
+            "donor_machine_matches": [
+              "TM183"
+            ]
+          },
+          {
+            "donor_move_id": 171,
+            "move": "Nightmare",
+            "donor_machine_matches": [
+              "TM184"
+            ]
+          },
+          {
+            "donor_move_id": 728,
+            "move": "Meteor Beam",
+            "donor_machine_matches": [
+              "TM188"
+            ]
+          },
+          {
+            "donor_move_id": 25,
+            "move": "Mega Kick",
+            "donor_machine_matches": [
+              "TM193"
+            ]
+          },
+          {
+            "donor_move_id": 130,
+            "move": "Skull Bash",
+            "donor_machine_matches": [
+              "TM194"
+            ]
+          },
+          {
+            "donor_move_id": 38,
+            "move": "Double-Edge",
+            "donor_machine_matches": [
+              "TM196"
+            ]
+          },
+          {
+            "donor_move_id": 189,
+            "move": "Mud-Slap",
+            "donor_machine_matches": [
+              "TM198"
+            ]
+          },
+          {
+            "donor_move_id": 56,
+            "move": "Hydro Pump",
+            "donor_machine_matches": [
+              "TM200"
+            ]
+          },
+          {
+            "donor_move_id": 704,
+            "move": "Body Press",
+            "donor_machine_matches": [
+              "TM202"
+            ]
+          },
+          {
+            "donor_move_id": 248,
+            "move": "Future Sight",
+            "donor_machine_matches": [
+              "TM203"
+            ]
+          },
+          {
+            "donor_move_id": 322,
+            "move": "Cosmic Power",
+            "donor_machine_matches": [
+              "TM204"
+            ]
+          },
+          {
+            "donor_move_id": 466,
+            "move": "Ominous Wind",
+            "donor_machine_matches": [
+              "TM206"
+            ]
+          },
+          {
+            "donor_move_id": 203,
+            "move": "Endure",
+            "donor_machine_matches": [
+              "TM207"
+            ]
+          },
+          {
+            "donor_move_id": 305,
+            "move": "Poison Fang",
+            "donor_machine_matches": [
+              "TM211"
+            ]
+          },
+          {
+            "donor_move_id": 151,
+            "move": "Acid Armor",
+            "donor_machine_matches": [
+              "TM213"
+            ]
+          },
+          {
+            "donor_move_id": 392,
+            "move": "Aqua Ring",
+            "donor_machine_matches": [
+              "TM216"
+            ]
+          },
+          {
+            "donor_move_id": 330,
+            "move": "Muddy Water",
+            "donor_machine_matches": [
+              "TM233"
+            ]
+          },
+          {
+            "donor_move_id": 323,
+            "move": "Water Spout",
+            "donor_machine_matches": [
+              "TM237"
+            ]
+          },
+          {
+            "donor_move_id": 493,
+            "move": "Simple Beam",
+            "donor_machine_matches": [
+              "TM238"
+            ]
+          },
+          {
+            "donor_move_id": 341,
+            "move": "Mud Shot",
+            "donor_machine_matches": [
+              "TM240"
+            ]
+          },
+          {
+            "donor_move_id": 117,
+            "move": "Bide",
+            "donor_machine_matches": [
+              "TM242"
+            ]
+          },
+          {
+            "donor_move_id": 267,
+            "move": "Nature Power",
+            "donor_machine_matches": [
+              "TM243"
+            ]
+          }
+        ]
+      },
+      "donor_evolution_rows": []
+    },
+    {
+      "key": "madaamu",
+      "name": "Madaamu",
+      "form": null,
+      "role": "new_opal_dex_candidate",
+      "opal_species_id": null,
+      "donor_species_id": 1618,
+      "donor_dex_number": 1046,
+      "donor_definition_offset": "0x9b04f0",
+      "types": [
+        "Grass",
+        "Flying"
+      ],
+      "base_stats": {
+        "hp": 77,
+        "attack": 145,
+        "defence": 95,
+        "special_attack": 63,
+        "special_defence": 82,
+        "speed": 85
+      },
+      "base_stat_total": 547,
+      "abilities": {
+        "slot_1": {
+          "donor_ability_id": 22,
+          "ability": "Intimidate"
+        },
+        "slot_2": {
+          "donor_ability_id": 105,
+          "ability": "Super Luck"
+        },
+        "hidden": {
+          "donor_ability_id": 292,
+          "ability": "Sharpness"
+        }
+      },
+      "catch_rate": 75,
+      "base_experience_yield": 206,
+      "ev_yield": {
+        "hp": 0,
+        "attack": 1,
+        "defence": 0,
+        "special_attack": 0,
+        "special_defence": 0,
+        "speed": 0
+      },
+      "held_items": {
+        "common_donor_item_id": null,
+        "rare_donor_item_id": null
+      },
+      "gender_ratio_byte": 127,
+      "egg_cycles": 20,
+      "base_friendship": 70,
+      "growth_rate": {
+        "id": 0,
+        "name": "Medium Fast"
+      },
+      "egg_groups": [
+        "Undiscovered",
+        "Undiscovered"
+      ],
+      "pokedex": {
+        "category": "Wild Duck",
+        "height_dm": 13,
+        "weight_hg": 260,
+        "cry_donor_id": 94,
+        "description_paraphrase": "It reacts so quickly that onlookers mistook its anticipation for an ability to see the future."
+      },
+      "learnsets": {
+        "level_up": [
+          {
+            "level": 1,
+            "donor_move_id": 398,
+            "move": "Poison Jab"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 64,
+            "move": "Peck"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 28,
+            "move": "Sand Attack"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 43,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "donor_move_id": 210,
+            "move": "Fury Cutter"
+          },
+          {
+            "level": 7,
+            "donor_move_id": 31,
+            "move": "Fury Attack"
+          },
+          {
+            "level": 9,
+            "donor_move_id": 332,
+            "move": "Aerial Ace"
+          },
+          {
+            "level": 13,
+            "donor_move_id": 282,
+            "move": "Knock Off"
+          },
+          {
+            "level": 19,
+            "donor_move_id": 163,
+            "move": "Slash"
+          },
+          {
+            "level": 21,
+            "donor_move_id": 314,
+            "move": "Air Cutter"
+          },
+          {
+            "level": 25,
+            "donor_move_id": 14,
+            "move": "Swords Dance"
+          },
+          {
+            "level": 31,
+            "donor_move_id": 97,
+            "move": "Agility"
+          },
+          {
+            "level": 33,
+            "donor_move_id": 400,
+            "move": "Night Slash"
+          },
+          {
+            "level": 37,
+            "donor_move_id": 512,
+            "move": "Acrobatics"
+          },
+          {
+            "level": 43,
+            "donor_move_id": 364,
+            "move": "Feint"
+          },
+          {
+            "level": 45,
+            "donor_move_id": 206,
+            "move": "False Swipe"
+          },
+          {
+            "level": 49,
+            "donor_move_id": 403,
+            "move": "Air Slash"
+          },
+          {
+            "level": 55,
+            "donor_move_id": 413,
+            "move": "Brave Bird"
+          },
+          {
+            "level": 72,
+            "donor_move_id": 348,
+            "move": "Leaf Blade"
+          },
+          {
+            "level": 79,
+            "donor_move_id": 821,
+            "move": "Aqua Cutter"
+          },
+          {
+            "level": 92,
+            "donor_move_id": 838,
+            "move": "Mighty Cleave"
+          },
+          {
+            "level": 101,
+            "donor_move_id": 827,
+            "move": "Psyblade"
+          },
+          {
+            "level": 119,
+            "donor_move_id": 623,
+            "move": "First Impression"
+          },
+          {
+            "level": 125,
+            "donor_move_id": 533,
+            "move": "Sacred Sword"
+          },
+          {
+            "level": 137,
+            "donor_move_id": 632,
+            "move": "Solar Blade"
+          },
+          {
+            "level": 150,
+            "donor_move_id": 709,
+            "move": "Behemoth Blade"
+          }
+        ],
+        "egg": [],
+        "egg_pointer_present": false,
+        "teachable": [
+          {
+            "donor_move_id": 92,
+            "move": "Toxic",
+            "donor_machine_matches": [
+              "TM06"
+            ]
+          },
+          {
+            "donor_move_id": 237,
+            "move": "Hidden Power",
+            "donor_machine_matches": [
+              "TM10"
+            ]
+          },
+          {
+            "donor_move_id": 241,
+            "move": "Sunny Day",
+            "donor_machine_matches": [
+              "TM11"
+            ]
+          },
+          {
+            "donor_move_id": 182,
+            "move": "Protect",
+            "donor_machine_matches": [
+              "TM17"
+            ]
+          },
+          {
+            "donor_move_id": 218,
+            "move": "Frustration",
+            "donor_machine_matches": [
+              "TM21"
+            ]
+          },
+          {
+            "donor_move_id": 231,
+            "move": "Iron Tail",
+            "donor_machine_matches": [
+              "TM23"
+            ]
+          },
+          {
+            "donor_move_id": 216,
+            "move": "Return",
+            "donor_machine_matches": [
+              "TM27"
+            ]
+          },
+          {
+            "donor_move_id": 104,
+            "move": "Double Team",
+            "donor_machine_matches": [
+              "TM32"
+            ]
+          },
+          {
+            "donor_move_id": 115,
+            "move": "Reflect",
+            "donor_machine_matches": [
+              "TM33"
+            ]
+          },
+          {
+            "donor_move_id": 332,
+            "move": "Aerial Ace",
+            "donor_machine_matches": [
+              "TM40"
+            ]
+          },
+          {
+            "donor_move_id": 263,
+            "move": "Facade",
+            "donor_machine_matches": [
+              "TM42"
+            ]
+          },
+          {
+            "donor_move_id": 290,
+            "move": "Secret Power",
+            "donor_machine_matches": [
+              "TM43"
+            ]
+          },
+          {
+            "donor_move_id": 156,
+            "move": "Rest",
+            "donor_machine_matches": [
+              "TM44"
+            ]
+          },
+          {
+            "donor_move_id": 213,
+            "move": "Attract",
+            "donor_machine_matches": [
+              "TM45"
+            ]
+          },
+          {
+            "donor_move_id": 168,
+            "move": "Thief",
+            "donor_machine_matches": [
+              "TM46"
+            ]
+          },
+          {
+            "donor_move_id": 211,
+            "move": "Steel Wing",
+            "donor_machine_matches": [
+              "TM47"
+            ]
+          },
+          {
+            "donor_move_id": 512,
+            "move": "Acrobatics",
+            "donor_machine_matches": [
+              "TM52"
+            ]
+          },
+          {
+            "donor_move_id": 355,
+            "move": "Roost",
+            "donor_machine_matches": [
+              "TM61"
+            ]
+          },
+          {
+            "donor_move_id": 206,
+            "move": "False Swipe",
+            "donor_machine_matches": [
+              "TM68"
+            ]
+          },
+          {
+            "donor_move_id": 514,
+            "move": "Retaliate",
+            "donor_machine_matches": [
+              "TM76"
+            ]
+          },
+          {
+            "donor_move_id": 14,
+            "move": "Swords Dance",
+            "donor_machine_matches": [
+              "TM81"
+            ]
+          },
+          {
+            "donor_move_id": 398,
+            "move": "Poison Jab",
+            "donor_machine_matches": [
+              "TM87"
+            ]
+          },
+          {
+            "donor_move_id": 207,
+            "move": "Swagger",
+            "donor_machine_matches": [
+              "TM89"
+            ]
+          },
+          {
+            "donor_move_id": 365,
+            "move": "Pluck",
+            "donor_machine_matches": [
+              "TM90"
+            ]
+          },
+          {
+            "donor_move_id": 369,
+            "move": "U-turn",
+            "donor_machine_matches": [
+              "TM91"
+            ]
+          },
+          {
+            "donor_move_id": 164,
+            "move": "Substitute",
+            "donor_machine_matches": [
+              "TM92"
+            ]
+          },
+          {
+            "donor_move_id": 656,
+            "move": "Brutal Swing",
+            "donor_machine_matches": [
+              "TM101"
+            ]
+          },
+          {
+            "donor_move_id": 143,
+            "move": "Sky Attack",
+            "donor_machine_matches": [
+              "TM110"
+            ]
+          },
+          {
+            "donor_move_id": 366,
+            "move": "Tailwind",
+            "donor_machine_matches": [
+              "TM113"
+            ]
+          },
+          {
+            "donor_move_id": 15,
+            "move": "Cut",
+            "donor_machine_matches": [
+              "HM01"
+            ]
+          },
+          {
+            "donor_move_id": 19,
+            "move": "Fly",
+            "donor_machine_matches": [
+              "HM02"
+            ]
+          },
+          {
+            "donor_move_id": 632,
+            "move": "Solar Blade",
+            "donor_machine_matches": [
+              "TM123"
+            ]
+          },
+          {
+            "donor_move_id": 174,
+            "move": "Curse",
+            "donor_machine_matches": [
+              "TM134"
+            ]
+          },
+          {
+            "donor_move_id": 410,
+            "move": "Vacuum Wave",
+            "donor_machine_matches": [
+              "TM135"
+            ]
+          },
+          {
+            "donor_move_id": 737,
+            "move": "Poltergeist",
+            "donor_machine_matches": [
+              "TM140"
+            ]
+          },
+          {
+            "donor_move_id": 350,
+            "move": "Rock Blast",
+            "donor_machine_matches": [
+              "TM144"
+            ]
+          },
+          {
+            "donor_move_id": 34,
+            "move": "Body Slam",
+            "donor_machine_matches": [
+              "TM150"
+            ]
+          },
+          {
+            "donor_move_id": 427,
+            "move": "Psycho Cut",
+            "donor_machine_matches": [
+              "TM153"
+            ]
+          },
+          {
+            "donor_move_id": 12,
+            "move": "Guillotine",
+            "donor_machine_matches": [
+              "TM156"
+            ]
+          },
+          {
+            "donor_move_id": 492,
+            "move": "Foul Play",
+            "donor_machine_matches": [
+              "TM159"
+            ]
+          },
+          {
+            "donor_move_id": 731,
+            "move": "Grassy Glide",
+            "donor_machine_matches": [
+              "TM163"
+            ]
+          },
+          {
+            "donor_move_id": 742,
+            "move": "Dual Wingbeat",
+            "donor_machine_matches": [
+              "TM169"
+            ]
+          },
+          {
+            "donor_move_id": 214,
+            "move": "Sleep Talk",
+            "donor_machine_matches": [
+              "TM172"
+            ]
+          },
+          {
+            "donor_move_id": 179,
+            "move": "Reversal",
+            "donor_machine_matches": [
+              "TM174"
+            ]
+          },
+          {
+            "donor_move_id": 370,
+            "move": "Close Combat",
+            "donor_machine_matches": [
+              "TM175"
+            ]
+          },
+          {
+            "donor_move_id": 402,
+            "move": "Seed Bomb",
+            "donor_machine_matches": [
+              "TM180"
+            ]
+          },
+          {
+            "donor_move_id": 13,
+            "move": "Razor Wind",
+            "donor_machine_matches": [
+              "TM182"
+            ]
+          },
+          {
+            "donor_move_id": 526,
+            "move": "Work Up",
+            "donor_machine_matches": [
+              "TM183"
+            ]
+          },
+          {
+            "donor_move_id": 282,
+            "move": "Knock Off",
+            "donor_machine_matches": [
+              "TM186"
+            ]
+          },
+          {
+            "donor_move_id": 38,
+            "move": "Double-Edge",
+            "donor_machine_matches": [
+              "TM196"
+            ]
+          },
+          {
+            "donor_move_id": 189,
+            "move": "Mud-Slap",
+            "donor_machine_matches": [
+              "TM198"
+            ]
+          },
+          {
+            "donor_move_id": 97,
+            "move": "Agility",
+            "donor_machine_matches": [
+              "TM199"
+            ]
+          },
+          {
+            "donor_move_id": 704,
+            "move": "Body Press",
+            "donor_machine_matches": [
+              "TM202"
+            ]
+          },
+          {
+            "donor_move_id": 466,
+            "move": "Ominous Wind",
+            "donor_machine_matches": [
+              "TM206"
+            ]
+          },
+          {
+            "donor_move_id": 203,
+            "move": "Endure",
+            "donor_machine_matches": [
+              "TM207"
+            ]
+          },
+          {
+            "donor_move_id": 432,
+            "move": "Defog",
+            "donor_machine_matches": [
+              "TM209"
+            ]
+          },
+          {
+            "donor_move_id": 413,
+            "move": "Brave Bird",
+            "donor_machine_matches": [
+              "TM218"
+            ]
+          },
+          {
+            "donor_move_id": 276,
+            "move": "Superpower",
+            "donor_machine_matches": [
+              "TM227"
+            ]
+          },
+          {
+            "donor_move_id": 348,
+            "move": "Leaf Blade",
+            "donor_machine_matches": [
+              "TM229"
+            ]
+          },
+          {
+            "donor_move_id": 530,
+            "move": "Dual Chop",
+            "donor_machine_matches": [
+              "TM232"
+            ]
+          },
+          {
+            "donor_move_id": 117,
+            "move": "Bide",
+            "donor_machine_matches": [
+              "TM242"
+            ]
+          },
+          {
+            "donor_move_id": 267,
+            "move": "Nature Power",
+            "donor_machine_matches": [
+              "TM243"
+            ]
+          },
+          {
+            "donor_move_id": 533,
+            "move": "Sacred Sword",
+            "donor_machine_matches": [
+              "TM246"
+            ]
+          }
+        ]
+      },
+      "donor_evolution_rows": []
+    }
+  ],
+  "evolution_provenance": {
+    "madaamu": {
+      "pinned_rom": [
+        {
+          "donor_source_species_id": 83,
+          "donor_species": "Farfetch'd",
+          "evolution_offset": "0x9e4828",
+          "method_code": 3,
+          "parameter": 870,
+          "donor_target_species_id": 979,
+          "extra": 0
+        },
+        {
+          "donor_source_species_id": 865,
+          "donor_species": "Sirfetch'd",
+          "evolution_offset": "0x9e46a4",
+          "method_code": 3,
+          "parameter": 870,
+          "donor_target_species_id": 1618,
+          "extra": 0
+        }
+      ],
+      "pinned_rom_interpretation": "The normal Farfetch’d row targets Galarian Farfetch’d, not Madaamu. Sirfetch’d uses donor item 870 (Sacred Stone) for Madaamu.",
+      "source_guide": "The guide describes a Sacred Stone evolution from Farfetch’d without specifying a form, and a charcoal-makers gift in Azalea. The guide and pinned binary do not match on the direct predecessor."
+    },
+    "taaban": {
+      "pinned_rom": [
+        {
+          "donor_source_species_id": 80,
+          "donor_species": "Slowbro",
+          "evolution_offset": "0x9e4ecc",
+          "method_code": 1,
+          "parameter": 105,
+          "donor_target_species_id": 1616,
+          "extra": 0
+        }
+      ],
+      "pinned_rom_interpretation": "Ordinary Slowbro reaches Taaban by level-up at level 105.",
+      "source_guide": "The guide describes using a Sacred Stone on Slowbro and a 1% wild encounter inside Lake of Rage. The guide and pinned binary do not match on the evolution trigger."
+    }
+  },
+  "notes": {
+    "machine_mapping": "Positional matches against the pinned donor move-index array (246 TMs and 8 HMs). Unmatched moves are present in the teachable whitelist but their method or distribution is unverified.",
+    "opal_design": "Different proposed routes and typings are documented in the Gondara dex pipeline. This file records the donor only. The Kantonian Farfetch’d record is a comparison, not a request to replace the stock Opal record.",
+    "assets": "No graphics, ROMs, saves, or exact prose descriptions are embedded. No production IDs, encounters, move remaps, or tutor distribution are assigned."
+  }
+}
