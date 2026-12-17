@@ -18,8 +18,18 @@ Backlog only. No species IDs, encounters, assets or engine changes have been ass
 | Bullgram line | Add separately from Tauros. |
 | Tauros | Include standard Tauros and the Paldean breeds. |
 | Miltank | Include standard Miltank and the three Gondaran forms below. |
+| Unused beta Pokémon | Add the unused beta Pokémon represented in Team Rocket Edition. Audit the exact roster and overlap before assigning Gondara IDs. See the import work below. |
 
 Keep the supplied names Starus, Eggecutive, Noctales and Bullgram as written. Confirm their members or reference assets before assigning IDs. Check roster count and overlap against the existing roughly 250-species target, without dropping any new picks on the basis of this note.
+
+## Team Rocket Edition beta Pokémon
+
+**Status: queued.** Use Team Rocket Edition as the donor for the unused beta Pokémon it includes. The exact donor build and roster have not yet been verified. Do not assume that every Rocket-exclusive species is a beta Pokémon or that every beta design appears in the donor.
+
+1. **Inventory the donor.** Pin the edition, language, version and file hash. For each beta entry record the donor name and species ID, form or evolution family, and what is actually present: front and back battle frames, normal and shiny palettes, party icon, overworld/follower frames, stats, types, abilities, learnsets and evolution links. Flag alternate names and overlaps with entries already queued for Gondara rather than creating duplicate species.
+2. **Extract and preserve the originals.** Save the original sprite frames and palettes unchanged, separately from Gondara working copies. Keep a manifest tying each asset and data record to its donor build and species ID, including known credits. Keep raw extracts private until redistribution rights are checked; do not commit ROMs or saves.
+3. **Fill the gaps.** Mark each entry as sourced, missing or needing adaptation. Draw only the missing or incompatible sprite views and palettes, matching Opal’s Heart & Soul references at native size. Keep verified evolution methods where they fit; propose and document new triggers where Rocket has none or the trigger does not transfer. Do not pass new art or mechanics off as donor data.
+4. **Integrate and verify in Opal.** Assign Gondara IDs after the overlap check. Verify palette and frame formats, front/back placement in battle, party icons and followers where applicable. Test each changed evolution both when its conditions are met and when they are not, then verify the evolved Pokémon survives save and reload. Keep extraction, completion of missing assets, and in-game integration as separate milestones.
 
 ## New designs
 
