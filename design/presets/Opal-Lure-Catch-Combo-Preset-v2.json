@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "lures": true,
+  "catchCombo": true,
+  "lureTiers": [
+    {
+      "key": "lure",
+      "price": 400,
+      "durationSteps": 100,
+      "encounterPercent": 150,
+      "rareWeightPercent": 200,
+      "typedDropPercent": 150,
+      "shinyPercent": 200
+    },
+    {
+      "key": "super_lure",
+      "price": 700,
+      "durationSteps": 200,
+      "encounterPercent": 150,
+      "rareWeightPercent": 200,
+      "typedDropPercent": 150,
+      "shinyPercent": 200
+    },
+    {
+      "key": "max_lure",
+      "price": 900,
+      "durationSteps": 250,
+      "encounterPercent": 150,
+      "rareWeightPercent": 200,
+      "typedDropPercent": 150,
+      "shinyPercent": 200
+    }
+  ],
+  "comboCap": 30,
+  "shinyDenominatorCap": 32,
+  "break": {
+    "defeat": true,
+    "flee": true,
+    "area": true,
+    "blackout": true
+  },
+  "tiers": [
+    {
+      "species": "",
+      "count": 10,
+      "shinyPercent": 200,
+      "perfectIVs": 2
+    },
+    {
+      "species": "",
+      "count": 20,
+      "shinyPercent": 300,
+      "perfectIVs": 3
+    },
+    {
+      "species": "",
+      "count": 30,
+      "shinyPercent": 400,
+      "perfectIVs": 4
+    }
+  ]
+}
